@@ -65,14 +65,14 @@ def smoke(store,research):
         with patch.dict(os.environ,{"STOOQ_API_KEY":"test-key"}),patch("requests.get") as request:
             request.return_value.ok=True
             request.return_value.text="Date,Open,High,Low,Close\n2024-02-08,500,530,480,520\n"
-            rows=list(stooq_online("^spx",date(2024,2,8),date(2024,2,8)))
-            assert request.call_args.kwargs["params"]=={"s":"^spx","i":"d","d1":"20240208","d2":"20240208","apikey":"test-key"}
+            rows=list(stooq_online("xauusd",date(2024,2,8),date(2024,2,8)))
+            assert request.call_args.kwargs["params"]=={"s":"xauusd","i":"d","d1":"20240208","d2":"20240208","apikey":"test-key"}
             assert rows==[{"date":"2024-02-08","open":"500","high":"530","low":"480","close":"520"}]
         with patch.dict(os.environ,{"STOOQ_API_KEY":"  test-key  "}),patch("requests.get") as request:
             header="Date,Open,High,Low,Close\n"
             request.side_effect=[Mock(ok=True,text=header),
                                  Mock(ok=True,text=header+"2024-02-08,500,530,480,520\n")]
-            assert list(stooq_online("^spx",date(2024,2,8),date(2024,2,8)))==rows
+            assert list(stooq_online("xauusd",date(2024,2,8),date(2024,2,8)))==rows
             assert [call.args[0] for call in request.call_args_list]==[
                 "https://stooq.com/q/d/l/","https://stooq.pl/q/d/l/"]
             assert all(call.kwargs["params"]["apikey"]=="test-key" for call in request.call_args_list)

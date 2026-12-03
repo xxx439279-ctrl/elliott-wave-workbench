@@ -20,5 +20,7 @@ py -3.12 -m venv .venv
 
 程序使用打包在 desktop/assets 中的历史行情和冻结策略。需要在线取数时从工作台选择数据源并同步。Stooq 的密钥由本机环境变量 STOOQ_API_KEY 提供。
 
+标普 500 指数使用 Yahoo Finance 的 `^GSPC`。Stooq 当前目录里的 `^USLC` 是美国大盘 CFD，适用不同的行情口径。黄金可使用 Stooq 的 `XAUUSD` 日线，也可从 AkShare 同步。
+
 - [0.9.8 开发验收与交接文档](docs/0.9.8-handoff.docx)
 - [0.9.8 内部验收记录](docs/0.9.8-internal-acceptance.md)

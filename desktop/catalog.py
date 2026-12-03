@@ -37,7 +37,7 @@ ITEMS = (
     china("000933.SH", "中证医药", "sh000933", "000933.SS"),
     china("000932.SH", "中证消费", "sh000932", "000932.SS"),
     global_index("HSI.HK", "恒生指数", "全球指数", "Asia/Hong_Kong", "16:10", "^HSI", "^hsi"),
-    global_index("SPX.US", "标普 500", "全球指数", "America/New_York", "16:00", "^GSPC", "^spx"),
+    global_index("SPX.US", "标普 500", "全球指数", "America/New_York", "16:00", "^GSPC"),
     global_index("IXIC.US", "纳斯达克综合指数", "全球指数", "America/New_York", "16:00", "^IXIC", "^ndq"),
     global_index("N225.JP", "日经 225", "全球指数", "Asia/Tokyo", "15:30", "^N225", "^nkx"),
     Instrument("XAU.USD", "伦敦现货黄金", "大宗", "America/New_York", "17:00", {"stooq":"xauusd","ak":"XAU"}),
