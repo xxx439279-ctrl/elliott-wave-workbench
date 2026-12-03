@@ -1,0 +1,7 @@
+{
+  "adaptation": "Manual impulse stage-dependent Fibonacci price targets and invalidation boundaries in geometry.py",
+  "license": "MIT",
+  "commit": "3b6420b8b748ec2aa9a02095a371a63ad6713d2a",
+  "source": "backend/src/ElliotWaveAnalyzer.Api/Application/ProjectionService.cs",
+  "repository": "https://github.com/NexusHero/ElliotWaveAnalyzer"
+}

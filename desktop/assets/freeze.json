@@ -1,0 +1,48 @@
+{
+  "version": "0.9.8",
+  "policy_sha256": "6ad25c6da1e14cb5b6ed72db5549873731e217a9b2c35d081befe48fbf272441",
+  "policy_json_sha256": "63183dfd6b5e1b4c22cabffca86e0cdd1136e9c79f8910380e88e3232072f502",
+  "engine_modules": {
+    "pit_forecast.py": "4ac3a178f4b9a6d396c2c3eb6a7ef75297373703b1f99a5ec240a22e0af7bef7",
+    "pit_policy.py": "efb1db4e83d6f658e96cfe06d993b7154c372799bac8859faad791ee3b664c28",
+    "pit_ranking.py": "7a736e62827d7a8cc032434619c2149a8572219c0455e4a385095dbccfb565d3",
+    "pit_boundaries.py": "8ea06773bcc4cc705edcefa9b4c4cd41e407dd51c006d3e2f6ceb58f19d70da1",
+    "pit_holdout.py": "1b09b2869ece02d5cdd966dee9a233400400126373372b5c168293323065f540",
+    "pit_market.py": "977becc84ea716a9b52a66c77890eb3c891858d3d006b027791dd564e4dab32b",
+    "pit_replay.py": "93ec0856ab2fe474ec1aa54e0ea86d827f425ee722035698389ea2913ca05c81",
+    "pit_upgrade.py": "e993bec660f84db4a9cfb9946e5212adb056d78369cc29fab3c5c10abdf184b3",
+    "analyzer.py": "2dedb6c1884bbc6df12b27f6b80cf5a370c16e83d35cc385391b0e042ca8296c",
+    "validator.py": "512b50f2a8bab3d8849897bd8dd5596a839a87032aef7893d0265c92e4e0b1e0",
+    "pivots.py": "bacae67d5633ae6cc1389c2406ea9436862d8e23f12d9a4c80a8bfdea81b449e",
+    "features.py": "c09479911d32c113283bbf3b1a45847535eb6f57bca2d2d491475e2ff8805dff",
+    "patterns.py": "cf51c3b92c84efc57caf664ea96ee4e68f18c33c430dde43f5f9b98ced34bc26",
+    "ranking.py": "56f156a0f9b49a4b5bb848ab0862fd845efbb081815398f2520f3895af8d7056",
+    "geometry.py": "f15e988833a7ee59efdbab8bc24f628a753e4a2268735035dfe031325ed8cf37",
+    "grammar.py": "e932570874e2cc6ac3efff7cdb37bee5e0bea7381c7991759ab396939cc90cba",
+    "time_models.py": "1d71491c41df2beef3610cef6d480c97a13a6faa9a784fe82485d4995ee94535",
+    "impulse_evidence.py": "4159b87dc7ff2c74e74ba020150985b8376e1a28b96c29c4429785b30d26a075",
+    "extensions.py": "d9d930b8669235cc7e202018d053c5a1c31755104327d771a520f7bccf73c8e4",
+    "structure.py": "dd978c57a8073410a824abbd579bdf144ab8acecd3e590a0bbd0be24eb749d6e",
+    "spacetime.py": "36c1f8cfaab4a8950fe0b206bbf3b1cbc43e1a83c08ba049e3404273724717b0"
+  },
+  "internal_sha256": "b4b6ecc1469679a64a06d9209799d8031ebd68fa93e36c98ec6e954d6b3a0223",
+  "robustness_sha256": "59fd05f9c60b8d5e3100594bb3071603ee1306429be6069682eb274582d421d9",
+  "development_ids": [
+    "sse-2014-09-03",
+    "sse-2015-01-05",
+    "sse-2015-04-29",
+    "sse-2015-07-15",
+    "sse-2016-02-20",
+    "sse-2024-02-12",
+    "sse-2024-06-24",
+    "szse-2014-08-16",
+    "szse-2024-02-03"
+  ],
+  "acceptance": {
+    "minimum_distinct_scoreable_wave_samples": 5,
+    "direction_majority": true,
+    "direction_matched_exact_one_sided_p": 0.05,
+    "same_degree_top10_minimum": 0.6
+  },
+  "holdout_status": "eligible_after_fresh_source_ledgers_are_locked"
+}

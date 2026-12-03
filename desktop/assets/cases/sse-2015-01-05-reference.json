@@ -1,0 +1,55 @@
+{
+  "schedule": {
+    "id": "sse-2015-01-05",
+    "published": "2015-01-05",
+    "period": "month",
+    "periods": 6,
+    "top_k": 10,
+    "symbol": "000001.SH"
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/3235442958?pid=62607696085#62607696085"
+  ],
+  "disagreement": "作者把 1664 起的上涨看成大 B，提出突破 3478 后仍有上涨空间；备选给的是目标梯度。",
+  "anchors": [
+    {
+      "label": "大 A 起点",
+      "date": "2007-10-16",
+      "price": 6124.04,
+      "kind": "high"
+    },
+    {
+      "label": "大 A 终点／大 B 起点",
+      "date": "2008-10-28",
+      "price": 1664.93,
+      "kind": "low"
+    },
+    {
+      "label": "大 B 首次反弹高点",
+      "date": "2009-08-04",
+      "price": 3478.01,
+      "kind": "high"
+    }
+  ],
+  "main": {
+    "families": [
+      "zigzag"
+    ],
+    "wave": "B",
+    "direction": "up",
+    "context_start": "2007-10-16"
+  },
+  "invalidation": null,
+  "alternatives": [],
+  "target_levels": [
+    3800,
+    3900,
+    4600,
+    5000
+  ],
+  "no_alternative": "作者给的是多个目标位，没有给同级别替代数浪。",
+  "no_level": "5000 是估计极限幅度，5100 的条件到 4 月才明确。"
+}

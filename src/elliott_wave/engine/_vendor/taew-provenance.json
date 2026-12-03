@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/DrEdwardPCB/python-taew",
+  "license": "MIT",
+  "source": "taew/ew.py",
+  "adaptation": "Direction-symmetric wave2..wave5 Fibonacci leg conformance checks for constrained branching (taew_fib.py)"
+}

@@ -1,0 +1,73 @@
+{
+  "schedule": {
+    "id": "sse-2015-04-29",
+    "published": "2015-04-29",
+    "period": "month",
+    "periods": 6,
+    "top_k": 10,
+    "symbol": "000001.SH"
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/3235442958?pid=67681282070#67681282070",
+    "https://tieba.baidu.com/p/3235442958?pid=67680524409#67680524409",
+    "https://tieba.baidu.com/p/3235442958?pid=62607696085#62607696085"
+  ],
+  "disagreement": "同日有人提出大 C 可能已经开始，作者仍维持向上的 B 浪目标。作者给出 5100 点作为其锯齿解释的适用条件。",
+  "anchors": [
+    {
+      "label": "大 A 起点",
+      "date": "2007-10-16",
+      "price": 6124.04,
+      "kind": "high"
+    },
+    {
+      "label": "大 A 终点／大 B 起点",
+      "date": "2008-10-28",
+      "price": 1664.93,
+      "kind": "low"
+    },
+    {
+      "label": "大 B 首次反弹高点",
+      "date": "2009-08-04",
+      "price": 3478.01,
+      "kind": "high"
+    }
+  ],
+  "main": {
+    "families": [
+      "zigzag"
+    ],
+    "wave": "B",
+    "direction": "up",
+    "context_start": "2007-10-16"
+  },
+  "invalidation": {
+    "price": 5100,
+    "operator": ">",
+    "basis": "extreme",
+    "source": "https://tieba.baidu.com/p/3235442958?pid=67681282070#67681282070",
+    "scope": "author_preferred_zigzag",
+    "basis_note": "原帖未要求收盘确认，主检验严格越线，收盘越线另列。"
+  },
+  "alternatives": [],
+  "target_levels": [
+    4996,
+    5009
+  ],
+  "target_time_window": [
+    "2015-09",
+    "2015-10"
+  ],
+  "third_party_alternatives": [
+    {
+      "wave": "C",
+      "direction": "down",
+      "speaker": "wuqi1157",
+      "authored": false
+    }
+  ],
+  "no_alternative": "当天未找到作者明示的替代主浪，提前启动 C 来自跟帖者。跟帖写 1644，既有图和 1 月正文使用 1664，保留原帖差异。"
+}

@@ -1,0 +1,50 @@
+{
+  "schedule": {
+    "id": "sse-2015-07-15",
+    "symbol": "000001.SH",
+    "published": "2015-07-15",
+    "period": "month",
+    "periods": 3,
+    "top_k": 10
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/3235442958?pid=71460143952#71460143952"
+  ],
+  "anchors": [
+    {
+      "label": "大A起点",
+      "date": "2007-10-16",
+      "kind": "high",
+      "price": 6124.044
+    },
+    {
+      "label": "大A终点",
+      "date": "2008-10-28",
+      "kind": "low",
+      "price": 1664.925
+    }
+  ],
+  "tentative_anchors": [
+    {
+      "label": "B候选终点",
+      "date": "2015-06-12",
+      "kind": "high",
+      "price": 5178.191
+    }
+  ],
+  "main": {
+    "families": [
+      "zigzag"
+    ],
+    "wave": "C",
+    "direction": "down",
+    "context_start": "2007-10-16"
+  },
+  "invalidation": null,
+  "alternatives": [],
+  "direction_only": false,
+  "note": "原楼日期为 7 月 13 日，作者说行情初呈大 C 下跌特征的楼中楼发于 7 月 15 日，并强调仍需后续确认。5178 用于匹配当时已经出现的潜在 B 终点，属暂定点，不与成熟硬标签混合解读。"
+}

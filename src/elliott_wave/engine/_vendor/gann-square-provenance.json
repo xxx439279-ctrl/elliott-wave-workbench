@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/Galarius/gann-square",
+  "commit": "cbcd0b3759b40675235c14632e08c40599422217",
+  "original_path": "gann/core.py",
+  "local_path": "gann_square.py",
+  "license": "MIT",
+  "copyright": "2015 Ilya Shoshin",
+  "changes": "Source retained with a provenance header; SVG rendering and the CLI were not included.",
+  "use": "Nine-square integer coordinate and date mapping. North-axis choice and scoring policies belong to this workbench, not the upstream project."
+}

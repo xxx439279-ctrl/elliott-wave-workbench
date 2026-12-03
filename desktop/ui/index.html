@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'">
+<title>黄金波浪研究台</title>
+<style>/*DESKTOP_STYLE*/</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true">≋</span><span>黄金波浪研究台<small>PIT RESEARCH · 0.9.8</small></span></div>
+  <label class="inline">数据源<select id="source"></select></label>
+  <label class="inline search">标的<input id="symbol" list="symbols" placeholder="指数名称或代码" autocomplete="off"><datalist id="symbols"></datalist></label>
+  <div class="seg" id="period" aria-label="大周期"><button data-value="week">周</button><button data-value="month">月</button><button data-value="quarter" class="on">季</button></div>
+  <div class="seg" id="scale" aria-label="坐标"><button data-value="arithmetic" class="on">算术</button><button data-value="log">对数</button></div>
+  <label class="inline">PIT<input id="asof" type="date"></label><button id="latest">最新</button>
+  <div class="tools"><button id="sync">同步</button><button id="compare">比对</button><button id="line">画失效线</button><button id="seal" class="primary">封存</button></div>
+</header>
+<main>
+  <nav class="left" aria-label="目录">
+    <div class="section-title"><span>目录</span><button id="leftToggle" aria-label="收起目录">‹</button></div>
+    <div class="tabs" id="navTabs"><button data-value="universe" class="on">指数库</button><button data-value="cases">历史锚点</button></div>
+    <div class="scrolly" id="directory"></div><button id="import" class="import">＋ 导入日线</button>
+  </nav>
+  <section class="central">
+    <div class="instrument"><div><span id="instrumentSymbol">000001.SH</span><h1 id="title">上证指数</h1></div><div class="quote"><strong id="close">—</strong><small id="move"></small></div><span id="quoteDate"></span></div>
+    <div class="strip" id="metadata" aria-live="polite"></div>
+    <div class="chart-tools"><label><input type="checkbox" id="pivots">拐点池</label><label><input type="checkbox" id="reference" checked>参考标注</label><label><input type="checkbox" id="ghost">幽灵 K 线</label><button id="referenceImport">导入标注</button><button id="adjustImport" hidden>局部复权</button><button id="zoom">全景</button><span id="ohlc"></span></div>
+    <div id="canvasPane"><div id="chart"></div><canvas id="overlay"></canvas><div id="hover" hidden></div><div id="empty" hidden></div></div>
+    <footer class="chartLegend"><span class="legend confirmed">历史骨架</span><span class="legend provisional">暂定</span><span class="legend future">目标路径</span><span class="legend risk">自动预警</span><span class="legend hard">硬失效</span><i id="busy" role="status"></i></footer>
+  </section>
+  <aside class="right" aria-label="候选与目标推演">
+    <div class="section-title"><span>候选榜单</span><select id="limit" aria-label="候选数量"><option>10</option><option selected>15</option><option>25</option></select></div>
+    <div class="list-label"><span>名次 / 浪型</span><span>分数</span></div><div id="candidates" class="scrolly"></div>
+    <div class="section-title lower"><span>目标浪型推演</span><span class="muted" id="selectedRank"></span></div><div id="targets" class="scrolly"></div>
+  </aside>
+  <section class="dock" aria-label="诊断与回放">
+    <div class="dock-head"><button id="dockToggle" aria-label="收起诊断">⌄</button><div class="tabs" id="dockTabs"><button class="on" data-value="pair">成对分差</button><button data-value="play">PIT 时间滑块</button><button data-value="cross">跨源比对</button><button data-value="trial">扰动与封存</button></div><span id="alerts" aria-live="polite"></span></div>
+    <div id="pair" class="tool-tab"><div class="tab-description" id="pairText">在榜单中勾选两个候选查看分差。</div><div id="pairChart" class="plot"></div></div>
+    <div id="play" class="tool-tab" hidden><div class="play-controls"><button id="playButton">播放</button><select id="step" aria-label="播放步长"><option value="day">日</option><option value="week">周</option><option value="month">月</option></select><input type="range" id="timeline" min="0" value="0" aria-label="历史时间滑块"><span id="timelineDate"></span><button id="track">追踪当前候选</button></div><div id="timelineChart" class="plot"></div></div>
+    <div id="cross" class="tool-tab" hidden><div id="crossResults" class="scrolly tab-description">从顶部“比对”选择至少两个有缓存的数据源。</div></div>
+    <div id="trial" class="tool-tab" hidden><div class="form-line"><label>平台底线<input id="flat_floor" type="number" step="0.005"></label><label>幅度饱和拐点<input id="amplitude_knee" type="number" step="0.01"></label><label>枚举权重<input id="enumeration_weight" type="number" step="0.5"></label><label>起点偏移交易日<input id="start_skip" type="number" step="1"></label><button id="trialRun" class="primary">单次试算</button><button id="trialReset">恢复冻结参数</button><button id="trialSeal">封存快照</button></div><div id="ruleRows"></div></div>
+  </section>
+</main>
+<dialog id="modal"><form method="dialog"><header><strong id="modalTitle"></strong><button value="cancel" aria-label="关闭">×</button></header><div id="modalBody"></div><footer><button value="cancel">取消</button><button id="modalOk" value="ok" class="primary">确定</button></footer></form></dialog>
+<script>/*LIGHTWEIGHT*/</script><script>/*ECHARTS*/</script><script>/*APP*/</script>
+</body></html>

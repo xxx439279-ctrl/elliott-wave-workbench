@@ -1,0 +1,68 @@
+{
+  "schedule": {
+    "id": "szse-2014-08-16",
+    "symbol": "399001.SZ",
+    "published": "2014-08-16",
+    "period": "month",
+    "periods": 3,
+    "top_k": 10
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/3235442958?pid=55791290758#55791290758",
+    "https://imgsrc.baidu.com/forum/pic/item/f2828f8ba61ea8d3b0c0d422940a304e241f58aa.jpg"
+  ],
+  "anchors": [
+    {
+      "label": "0",
+      "date": "2009-08-05",
+      "kind": "high",
+      "price": 13943.443
+    },
+    {
+      "label": "A",
+      "date": "2010-07-02",
+      "kind": "low",
+      "price": 8945.204
+    },
+    {
+      "label": "B",
+      "date": "2010-11-11",
+      "kind": "high",
+      "price": 13936.88
+    },
+    {
+      "label": "C",
+      "date": "2012-01-06",
+      "kind": "low",
+      "price": 8486.576
+    },
+    {
+      "label": "D",
+      "date": "2013-02-08",
+      "kind": "high",
+      "price": 10057.972
+    },
+    {
+      "label": "E",
+      "date": "2014-03-21",
+      "kind": "low",
+      "price": 6959.249
+    }
+  ],
+  "tentative_anchors": [],
+  "main": {
+    "families": [
+      "contracting_triangle"
+    ],
+    "wave": "post-E",
+    "direction": "up",
+    "context_start": "2009-08-05"
+  },
+  "invalidation": null,
+  "alternatives": [],
+  "direction_only": false,
+  "note": "深证成指月线原图有 A–E、收敛边界与向上虚拟路径。原图无完整横轴日期，端点按形状与月箱顺序定位。2014 年 8 月 18 日作者回帖讨论形态倾斜，后者不作为 8 月 16 日的标签输入。"
+}

@@ -1,0 +1,12 @@
+{
+  "project": "ThomasWangWeiHong/Time-Series-Directional-Change-Analysis",
+  "repository": "https://github.com/ThomasWangWeiHong/Time-Series-Directional-Change-Analysis",
+  "commit": "646cb5019e125e4797afb8764ba8b6e792e41f0b",
+  "source_file": "dc.py",
+  "source_sha256": "cc37fd1b8403703576175ff6d073ca6288fb50dc28daed440902a00532f84019",
+  "license": "MIT",
+  "license_file": "DC-LICENSE",
+  "local_file": "directional_change.py",
+  "adaptation": "Extracted and adapted reversal state machine from dc_calculator.compute_dc_variables. Removed plotting, CSV, smoothing and retrospective labels. Added neutral initialization, OHLC extrema with close-only confirmation, explicit event/confirmation indices, positive finite price checks, and no same-bar extrema confirmation. Extrema between event and confirmation are retained; within-event-bar opposite extremes are excluded because OHLC order is unknown.",
+  "reviewed": "2026-11-12"
+}

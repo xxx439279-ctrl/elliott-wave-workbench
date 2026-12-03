@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>艾略特波浪研究台</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ELLIOTT WAVE WORKBENCH</p>
+        <h1>艾略特波浪研究台</h1>
+      </div>
+      <div id="connection-state" class="connection-state">正在连接本地服务…</div>
+    </header>
+
+    <main>
+      <section class="control-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MARKET DATA</p>
+            <h2>行情与周期</h2>
+          </div>
+          <span id="quality-pill" class="pill muted">等待数据</span>
+        </div>
+        <div class="control-grid">
+          <label>行情来源
+            <select id="provider">
+              <option value="sina">新浪 COMEX 黄金</option>
+              <option value="yahoo">Yahoo Finance · yfinance</option>
+              <option value="databento">Databento · 需密钥</option>
+              <option value="csv">导入 CSV / Parquet</option>
+              <option value="demo">合成演示数据</option>
+            </select>
+          </label>
+          <label>标的
+            <select id="symbol"><option value="GC.SINA">COMEX 黄金 · 新浪连续序列</option></select>
+          </label>
+          <label>级别
+            <select id="interval">
+              <option value="1d">日线</option>
+              <option value="4h">4 小时</option>
+              <option value="1h">1 小时</option>
+            </select>
+          </label>
+          <label>转折点提取
+            <select id="pivot-method">
+              <option value="stable">历史浪点锁定（反向确认）</option>
+              <option value="directional_change">方向变化（百分比反转）</option>
+              <option value="scipy">SciPy 多尺度极值</option>
+              <option value="fractal">多尺度分型</option>
+            </select>
+          </label>
+          <label>开始日期
+            <input id="start-date" type="date" value="2023-01-01" />
+          </label>
+          <label>结束日期
+            <input id="end-date" type="date" />
+          </label>
+          <label class="file-control">行情文件
+            <input id="csv-file" type="file" accept=".csv,.parquet,.pq" />
+          </label>
+          <div class="actions">
+            <button id="fetch-button" class="button primary">拉取 / 导入</button>
+            <button id="analyze-button" class="button secondary">分析候选浪</button>
+          </div>
+        </div>
+        <p id="provider-description" class="tiny-note">正在读取数据源能力…</p>
+        <div class="cache-controls"><select id="cached-series" aria-label="本机已存行情"><option value="">本机已存行情</option></select><button id="load-cache" class="button small">载入缓存</button></div>
+        <div id="status-message" class="status-message" role="status">选择行情来源并载入已完成 K 线。</div>
+      </section>
+
+      <section class="control-panel wave-settings">
+        <div class="section-heading"><h2>数浪设置与图层</h2><span class="tiny-note">主/子级别表示候选嵌套关系</span></div>
+        <div class="control-grid">
+          <label>提取窗口（逗号分隔）<input id="pivot-windows" value="2,5,13" aria-label="转折窗口" /></label>
+          <label>方向变化阈值（%，逗号分隔）<input id="dc-thresholds" value="0.5,1,2" aria-label="方向变化百分比阈值" /></label>
+          <label>候选评分<select id="ranking-mode"><option value="relative">价格50%＋时间50%</option><option value="price_only">仅价格（对照）</option><option value="spatiotemporal">价格40%＋时间40%＋路径20%</option></select></label>
+          <label>分析K线数量<input id="lookback" type="number" min="12" max="20000" value="600" /></label>
+          <label>固定历史起点（日线默认取缓存首日）<input id="history-start" type="date" /></label>
+          <label>引导斜纹子浪约定<select id="leading-convention"><option value="33333">3–3–3–3–3（默认）</option><option value="53535">5–3–5–3–5（另一约定）</option></select></label>
+          <label>时间模型<select id="time-model"><option value="fibonacci">斐波那契（默认）</option><option value="hybrid">斐波那契 + 江恩</option><option value="gann">江恩周期与时间分割</option></select></label>
+          <label>时间计量<select id="time-basis"><option value="calendar_days">日历时长（24h/天，含休市）</option><option value="bars">已完成K线根数</option></select></label>
+          <label>价格尺度<select id="price-scale"><option value="arithmetic">算术</option><option value="log">对数</option><option value="auto">自动（全段最高价达到最低价的 1.5 倍时用对数）</option></select></label>
+          <label class="check-label"><input id="include-progress" type="checkbox" checked />包含进行中计数</label>
+          <label class="check-label"><input id="show-projections" type="checkbox" checked />目标与失效线</label>
+          <label class="check-label"><input id="show-channels" type="checkbox" checked />价格通道</label>
+          <label class="check-label"><input id="show-children" type="checkbox" checked />子浪与复合浪分解</label>
+        </div>
+        <p class="tiny-note">指定历史起点时，从该日起使用完整缓存分析（最多20000根），K线数量仅控制初始显示范围；留空使用滚动分析。时间模型改动需重新分析后生效。</p>
+        <p class="tiny-note">方向变化使用百分比反转阈值，其他提取方法使用窗口。路径分比较实际收盘价与候选浪点连线；三种评分可对照，分数均未做预测概率校准。</p>
+      </section>
+
+      <section class="workspace">
+        <div class="chart-card">
+          <div class="card-heading">
+            <div>
+              <p class="eyebrow">GC · COMEX GOLD</p>
+              <h2 id="chart-title">价格与候选浪型</h2>
+            </div>
+            <div class="chart-actions">
+              <select id="history-select" aria-label="历史分析快照">
+                <option value="">历史快照</option>
+              </select>
+              <button id="history-button" class="button small">载入</button>
+            </div>
+          </div>
+          <div id="chart" class="chart"></div>
+          <div class="replay-controls">
+            <button id="replay-back" class="button small" aria-label="回放上一步">−1</button>
+            <input id="replay-slider" type="range" min="11" max="11" value="11" aria-label="历史回放截止K线" disabled />
+            <button id="replay-next" class="button small" aria-label="回放下一步">+1</button>
+            <button id="replay-run" class="button small">按此时点重算</button>
+            <span id="replay-label" class="tiny-note">分析后可逐根回放</span>
+          </div>
+          <p id="replay-changes" class="tiny-note"></p>
+          <div class="timeframe-controls">
+            <label>同一时点查看另一周期<select id="linked-interval" aria-label="联动周期"><option value="4h">4小时</option><option value="1h">1小时</option></select></label>
+            <label>对照K线数量<input id="linked-lookback" type="number" min="12" max="20000" value="5000" /></label>
+            <button id="linked-open" class="button small">建立 / 载入对照</button>
+            <button id="linked-back" class="button small" disabled>返回原周期</button>
+          </div>
+          <p id="timeframe-summary" class="tiny-note">分析后可从同一来源的缓存建立跨周期对照；首次建立后冻结保存。</p>
+          <p id="timeframe-evidence" class="tiny-note"></p>
+          <div class="chart-footer">
+            <span id="chart-summary">尚未分析</span>
+            <a href="https://www.tradingview.com/lightweight-charts/" target="_blank" rel="noreferrer">Charts by TradingView</a>
+          </div>
+          <div class="candidate-filters">
+            <select id="candidate-scope" aria-label="候选时间范围"><option value="current">当前计数</option><option value="all">全部历史路径</option><option value="developing">进行中</option><option value="complete">端点完成</option><option value="invalidated">已失效</option></select>
+            <select id="pattern-filter" aria-label="浪型筛选"><option value="">所有浪型</option></select>
+            <select id="scale-filter" aria-label="尺度筛选"><option value="">所有尺度</option></select>
+          </div>
+        </div>
+
+        <aside class="candidate-card">
+          <div class="card-heading">
+            <div>
+              <p class="eyebrow">ALTERNATIVE COUNTS</p>
+              <h2>候选浪型</h2>
+            </div>
+            <span id="candidate-count" class="count-badge">0</span>
+          </div>
+          <div id="candidate-list" class="candidate-list empty-state">载入行情后运行分析。</div>
+          <div class="annotation-box">
+            <label for="annotation-note">标注说明</label>
+            <textarea id="annotation-note" rows="2" placeholder="记录你接受、否定或修正此候选的依据"></textarea>
+            <details><summary class="tiny-note">候选端点数据</summary><textarea id="corrected-payload" rows="5" spellcheck="false" readonly aria-label="当前候选端点数据"></textarea></details>
+            <div class="annotation-actions">
+              <button data-verdict="accepted" class="button small accept">接受</button>
+              <button data-verdict="rejected" class="button small reject">否定</button>
+              <button data-verdict="corrected" class="button small secondary">已修正</button>
+            </div>
+            <p class="tiny-note">人工标注会保存在本机数据库，不会触发自动训练。</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="explanation-card editor-card">
+        <div class="card-heading"><h2>浪点编辑与手工计数</h2><span id="drawing-state" class="tiny-note">选择候选后编辑，或点击绘制新计数</span></div>
+        <div class="editor-toolbar">
+          <select id="manual-pattern" aria-label="手工浪型"><option value="impulse">推动浪 0–5</option><option value="zigzag">锯齿 0–A–B–C</option><option value="flat">平台 0–A–B–C</option><option value="leading_diagonal">引导斜纹 0–5</option><option value="ending_diagonal">终结斜纹 0–5</option><option value="contracting_triangle">收敛三角形 0–E</option><option value="expanding_triangle">扩散三角形 0–E</option><option value="double_zigzag">双锯齿 0–W–X–Y</option><option value="triple_zigzag">三锯齿 0–W–X–Y–X–Z</option><option value="double_flat">双平台 0–W–X–Y</option><option value="triple_flat">三平台 0–W–X–Y–X–Z</option></select>
+          <button id="draw-count" class="button small">点击绘制新计数</button><button id="cancel-draw" class="button small">结束选点</button>
+          <button id="preview-count" class="button small">校验并推演后续浪</button><button id="save-count" class="button small accept">保存并锁定浪点</button><button id="unlock-count" class="button small">解除锁定</button>
+          <select id="saved-counts" aria-label="已保存人工计数"><option value="">已保存人工计数</option></select><button id="load-saved-count" class="button small">载入</button>
+        </div>
+        <p id="adopted-plan-status" class="tiny-note" aria-live="polite"></p>
+        <div class="table-scroll"><table class="data-table"><thead><tr><th>浪点</th><th>K线索引</th><th>时间</th><th>调整后价格</th><th>操作</th></tr></thead><tbody id="point-editor"><tr><td colspan="5">选择候选或绘制新计数</td></tr></tbody></table></div>
+        <p class="tiny-note">点击图表时吸附到最近K线高/低价；修改索引后可重新选价。投射点使用虚线，不能保存成已观察浪点。</p>
+      </section>
+
+      <section class="explanation-card">
+        <div class="card-heading">
+          <div>
+            <p class="eyebrow">WHY THIS RANKING</p>
+            <h2>评分与规则说明</h2>
+          </div>
+          <span id="run-meta" class="tiny-note"></span>
+        </div>
+        <div id="explanation" class="explanation-grid">
+          <p class="empty-state">选择一个候选浪型后查看价格、时间特征与规则状态。</p>
+        </div>
+        <div id="target-summary" class="target-summary"></div>
+        <div id="count-evidence"></div>
+        <p id="selection-summary" class="tiny-note"></p>
+        <details><summary>时间、幅度与路径效率</summary><div id="spacetime-evidence" class="table-scroll"></div></details>
+        <div class="editor-toolbar">
+          <button id="load-analogs" class="button small" disabled>查找历史相似结构</button>
+          <button id="export-analogs" class="button small" disabled>导出检索记录</button>
+        </div>
+        <p id="analog-summary" class="tiny-note">选择候选后，可查找其开始之前已确认的历史相似结构。</p>
+        <div id="analog-results"></div>
+        <p id="time-model-summary" class="tiny-note"></p>
+        <details><summary>江恩周期与九方格时间参考</summary><div id="time-reference-table" class="table-scroll"></div></details>
+        <p id="subdivision-summary" class="tiny-note"></p>
+        <details><summary>逐腿子浪证据</summary><div id="subdivision-table" class="table-scroll"></div></details>
+        <details><summary>价格与时间比率明细</summary><div id="ratio-evidence" class="table-scroll"></div></details>
+        <div class="table-scroll"><table class="data-table"><thead><tr><th>规则</th><th>结果</th><th>观测值</th><th>判定依据</th></tr></thead><tbody id="rule-table"></tbody></table></div>
+        <p class="disclaimer">评分权重按当前分析设置记录，未做概率校准。端点规则通过与内部子浪核验分别记录；虚线目标为条件投射。</p>
+      </section>
+    </main>
+
+    <script type="module" src="/static/app.js?v=7.2"></script>
+  </body>
+</html>

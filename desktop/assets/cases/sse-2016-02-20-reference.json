@@ -1,0 +1,89 @@
+{
+  "schedule": {
+    "id": "sse-2016-02-20",
+    "published": "2016-02-20",
+    "period": "month",
+    "periods": 6,
+    "top_k": 10,
+    "symbol": "000001.SH"
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/3235442958?pid=84326449799#84326449799",
+    "https://tieba.baidu.com/p/3235442958?pid=84325960975#84325960975",
+    "https://tieba.baidu.com/p/3235442958?pid=84333409986#84333409986"
+  ],
+  "disagreement": "作者讨论大型箱体、小 C 或连接 X 的可能性上升，同时保留跌破 1664 的大 C 分支，正式细分仍待确认。",
+  "anchors": [
+    {
+      "label": "大 A 起点",
+      "date": "2007-10-16",
+      "price": 6124.04,
+      "kind": "high"
+    },
+    {
+      "label": "大 A 终点／大 B 起点",
+      "date": "2008-10-28",
+      "price": 1664.93,
+      "kind": "low"
+    },
+    {
+      "label": "5178，后续下跌起点",
+      "date": "2015-06-12",
+      "price": 5178.19,
+      "kind": "high"
+    }
+  ],
+  "main": {
+    "families": [
+      "wxy"
+    ],
+    "wave": "Y-C",
+    "direction": "down",
+    "context_start": "2015-06-12",
+    "mapping": "proxy_small_C_terminal_leg"
+  },
+  "invalidation": {
+    "price": 1664,
+    "operator": "<",
+    "basis": "extreme",
+    "source": "https://tieba.baidu.com/p/3235442958?pid=84333409986#84333409986",
+    "scope": "author_small_C_scenario",
+    "basis_note": "原帖未要求收盘确认，主检验严格越线，收盘越线另列。"
+  },
+  "alternatives": [
+    {
+      "families": [
+        "zigzag"
+      ],
+      "wave": "C",
+      "direction": "down",
+      "context_start": "2007-10-16",
+      "id": "大C"
+    },
+    {
+      "families": [
+        "wxy",
+        "wxyxz"
+      ],
+      "wave": "X",
+      "direction": "down",
+      "context_start": null,
+      "id": "大型组合连接X"
+    }
+  ],
+  "proxy_main": true,
+  "target_ranges": {
+    "small_C": [
+      2000,
+      2200
+    ],
+    "large_C": [
+      1450,
+      1600
+    ]
+  },
+  "anchor_note": "1664 和 5178 为作者讨论的父浪边界，月线口径为研究映射。小 C 暂以双重三终段 Y-C 作为可计算代理，严格汇总单列。"
+}

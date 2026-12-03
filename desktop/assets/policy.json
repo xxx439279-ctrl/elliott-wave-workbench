@@ -1,0 +1,26 @@
+{
+  "flat": {
+    "floor": 0.8,
+    "no_penalty_at": 0.9,
+    "max_penalty": 12.0
+  },
+  "reversal_thresholds": [
+    0.075,
+    0.125,
+    0.2
+  ],
+  "coarse_thresholds": [
+    0.125,
+    0.2
+  ],
+  "edge_confirmation_sessions": 2,
+  "edge_penalty": 4.0,
+  "ceiling_penalty": 45.0,
+  "ceiling_ratios": [
+    0.786,
+    0.809
+  ],
+  "price_scale": "arithmetic",
+  "turn_omission_weight": 12.0,
+  "version": "0.9.8"
+}

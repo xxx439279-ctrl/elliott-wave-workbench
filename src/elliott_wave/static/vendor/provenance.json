@@ -1,0 +1,16 @@
+{
+  "package": "lightweight-charts",
+  "version": "5.2.1",
+  "source": "https://registry.npmjs.org/lightweight-charts/-/lightweight-charts-5.2.1.tgz",
+  "integrity": "sha512-IVwoK1RLFiLPubaKIjNbtjWLnpPMqiABSrTay6whmNa8L1+19292VtHJ+BWyPUuLCwF0tcQlhEWd1CLB2a1nsQ==",
+  "files": [
+    {
+      "filename": "lightweight-charts-5.2.1.mjs",
+      "bytes": 197827
+    },
+    {
+      "filename": "lightweight-charts-LICENSE",
+      "bytes": 11347
+    }
+  ]
+}

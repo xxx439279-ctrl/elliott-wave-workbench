@@ -1,0 +1,12 @@
+{
+  "lightweight.js": {
+    "version": "5.2.1",
+    "url": "https://registry.npmjs.org/lightweight-charts/-/lightweight-charts-5.2.1.tgz",
+    "sha256": "e21cc5caa0226ef30bd8549c50b9ef926615f2a4ee6b4e486353477a55f598cf"
+  },
+  "echarts.js": {
+    "version": "6.0.0",
+    "url": "https://registry.npmjs.org/echarts/-/echarts-6.0.0.tgz",
+    "sha256": "baa8dfe7e1d9336b98e8986ba7e20ea15e7cdbea1ef42a59d59478632fa45a1d"
+  }
+}

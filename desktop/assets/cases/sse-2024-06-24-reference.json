@@ -1,0 +1,85 @@
+{
+  "schedule": {
+    "id": "sse-2024-06-24",
+    "published": "2024-06-24",
+    "period": "week",
+    "periods": 12,
+    "top_k": 10,
+    "symbol": "000001.SH"
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/8881742079?pid=150335942593#150335942593",
+    "https://tieba.baidu.com/p/8881742079?pid=149769441638#149769441638"
+  ],
+  "disagreement": "质疑者问为什么 2440 不会跌破。作者在 6 月 24 日答复，跌破的话他无法维持当时对走势的解释。",
+  "anchors": [
+    {
+      "label": "0",
+      "date": "2008-10-28",
+      "price": 1664.93,
+      "kind": "low"
+    },
+    {
+      "label": "W-A",
+      "date": "2009-08-04",
+      "price": 3478.01,
+      "kind": "high"
+    },
+    {
+      "label": "W-B",
+      "date": "2013-06-25",
+      "price": 1849.65,
+      "kind": "low"
+    },
+    {
+      "label": "W-C",
+      "date": "2015-06-12",
+      "price": 5178.19,
+      "kind": "high"
+    },
+    {
+      "label": "X-A",
+      "date": "2016-01-27",
+      "price": 2638.3,
+      "kind": "low"
+    },
+    {
+      "label": "X-B",
+      "date": "2018-01-29",
+      "price": 3587.03,
+      "kind": "high"
+    },
+    {
+      "label": "X-C",
+      "date": "2019-01-04",
+      "price": 2440.91,
+      "kind": "low"
+    },
+    {
+      "label": "Y-A",
+      "date": "2021-02-18",
+      "price": 3731.69,
+      "kind": "high"
+    },
+    {
+      "label": "Y-B",
+      "date": "2024-02-05",
+      "price": 2635.09,
+      "kind": "low"
+    }
+  ],
+  "main": null,
+  "invalidation": {
+    "price": 2440,
+    "operator": "<",
+    "basis": "extreme",
+    "source": "https://tieba.baidu.com/p/8881742079?pid=150335942593#150335942593",
+    "scope": "author_preferred_non_break_scenario",
+    "basis_note": "原帖未要求收盘确认，主检验严格越线，收盘越线另列。"
+  },
+  "alternatives": [],
+  "no_alternative": "作者明确表示跌破后暂不能识别浪型。6 月这条答复只给判断边界，未重述当下浪位。2 月原图端点作为当时已公开的历史参照，不计为本条新发的预测。"
+}

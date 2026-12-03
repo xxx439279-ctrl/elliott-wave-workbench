@@ -1,0 +1,7 @@
+pywebview==6.2.1
+akshare==1.20.73
+baostock==0.9.4
+pytdx==1.72
+yfinance==1.8.0
+pyinstaller==6.22.3
+tzdata==2026.6

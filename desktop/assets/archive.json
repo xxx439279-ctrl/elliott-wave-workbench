@@ -1,0 +1,187 @@
+{
+  "long": {
+    "000001.SH": {
+      "file": "market/000001.SH.csv",
+      "sha256": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+    },
+    "399001.SZ": {
+      "file": "market/399001.SZ.csv",
+      "sha256": "16cbf07861c418d6df51b626fde51456bc3fe0c51f5de59bca9f075673bf4abe"
+    },
+    "399006.SZ": {
+      "file": "market/399006.SZ.csv",
+      "sha256": "9c3f35a71672cc26317d566af74d414671194ae4a84d20f8cf1c5ff1aa61edca"
+    },
+    "000905.SH": {
+      "file": "market/000905.SH.csv",
+      "sha256": "3cf30c9db4b7b9ee171cb44db741504257f39ed6959cc3272184f2ea2283a0cd"
+    }
+  },
+  "cases": {
+    "sse-2015-01-05": {
+      "id": "sse-2015-01-05",
+      "published": "2015-01-05",
+      "period": "month",
+      "periods": 6,
+      "top_k": 10,
+      "symbol": "000001.SH",
+      "group": "Dev-1",
+      "market": {
+        "file": "cases/sse-2015-01-05.csv",
+        "sha256": "90abc89840797f840da759a2e716244b1635f1a09ffe48d757b200c3174606eb"
+      },
+      "truth": {
+        "file": "cases/sse-2015-01-05-reference.json",
+        "sha256": "09616c0a2086ed02e2ff18328fa46d70ada82995da73a559ecc797e706296506"
+      }
+    },
+    "sse-2015-04-29": {
+      "id": "sse-2015-04-29",
+      "published": "2015-04-29",
+      "period": "month",
+      "periods": 6,
+      "top_k": 10,
+      "symbol": "000001.SH",
+      "group": "Dev-1",
+      "market": {
+        "file": "cases/sse-2015-04-29.csv",
+        "sha256": "7c22dc1e0da98f4d9af4e7b5459ebaea3346c7eb603304b2b9ee1ef9cb6f465f"
+      },
+      "truth": {
+        "file": "cases/sse-2015-04-29-reference.json",
+        "sha256": "8bc068f0b3551d2c8ba2cdb1ea57f7711567e9ade28701d72e1f4e8bf6935f78"
+      }
+    },
+    "sse-2016-02-20": {
+      "id": "sse-2016-02-20",
+      "published": "2016-02-20",
+      "period": "month",
+      "periods": 6,
+      "top_k": 10,
+      "symbol": "000001.SH",
+      "group": "Dev-1",
+      "market": {
+        "file": "cases/sse-2016-02-20.csv",
+        "sha256": "a0d1c976e0a2f165cbeaf26410de9b55b313960fa1efd08d3cafa216a522c833"
+      },
+      "truth": {
+        "file": "cases/sse-2016-02-20-reference.json",
+        "sha256": "efc0395b31d8eec1878536e631595d4a70d157ded7f70fa33453a1b1a97f0d3b"
+      }
+    },
+    "sse-2024-02-12": {
+      "id": "sse-2024-02-12",
+      "published": "2024-02-12",
+      "period": "quarter",
+      "periods": 8,
+      "top_k": 10,
+      "symbol": "000001.SH",
+      "group": "Dev-1",
+      "market": {
+        "file": "cases/sse-2024-02-12.csv",
+        "sha256": "4f0d68b3438f188cd49fcb49c00cce46f91a6be92ec0a26b80e00ac40a420193"
+      },
+      "truth": {
+        "file": "cases/sse-2024-02-12-reference.json",
+        "sha256": "a07359f0bda2096a37d51f7a0c06f36bde60259ec2eaf1b6f67b81df72c4e873"
+      }
+    },
+    "sse-2024-06-24": {
+      "id": "sse-2024-06-24",
+      "published": "2024-06-24",
+      "period": "week",
+      "periods": 12,
+      "top_k": 10,
+      "symbol": "000001.SH",
+      "group": "Dev-1",
+      "market": {
+        "file": "cases/sse-2024-06-24.csv",
+        "sha256": "6d80f2897dbf1b7456f6ed79c782b33de1e92b7bace966f9f8dd339d527d6fb5"
+      },
+      "truth": {
+        "file": "cases/sse-2024-06-24-reference.json",
+        "sha256": "be15b67ea81c93f0048a0860ec85bae9a184016f411d171b883dcfd4c256829a"
+      }
+    },
+    "sse-2014-09-03": {
+      "id": "sse-2014-09-03",
+      "symbol": "000001.SH",
+      "published": "2014-09-03",
+      "period": "month",
+      "periods": 3,
+      "top_k": 10,
+      "group": "Dev-2",
+      "market": {
+        "file": "cases/sse-2014-09-03.csv",
+        "sha256": "9cfac3ff0b698a6292f410d854c2808a5399a5e3e5a7c8e2de022913ff6c3869"
+      },
+      "truth": {
+        "file": "cases/sse-2014-09-03-reference.json",
+        "sha256": "bb911db7c6d062fe559e0bf586e49df623b6d0200435864ce11e03621485fa2c"
+      }
+    },
+    "sse-2015-07-15": {
+      "id": "sse-2015-07-15",
+      "symbol": "000001.SH",
+      "published": "2015-07-15",
+      "period": "month",
+      "periods": 3,
+      "top_k": 10,
+      "group": "Dev-2",
+      "market": {
+        "file": "cases/sse-2015-07-15.csv",
+        "sha256": "e415f2db1c3ad71ac2db5af9478a3a7434ea65fc857b477be59e0fabb8c83a58"
+      },
+      "truth": {
+        "file": "cases/sse-2015-07-15-reference.json",
+        "sha256": "146211ce3c295df8f86434cf9cd2ef3e63510c70f5dcdce373026eb66fae63c8"
+      }
+    },
+    "szse-2014-08-16": {
+      "id": "szse-2014-08-16",
+      "symbol": "399001.SZ",
+      "published": "2014-08-16",
+      "period": "month",
+      "periods": 3,
+      "top_k": 10,
+      "group": "Dev-2",
+      "market": {
+        "file": "cases/szse-2014-08-16.csv",
+        "sha256": "6c0cdeefea3af41dc6847b2fb69f60748eedd790a073344a96e1f1f8f22418a7"
+      },
+      "truth": {
+        "file": "cases/szse-2014-08-16-reference.json",
+        "sha256": "3b0e9b46b8afcadc5cc9fa1b017ead39cdda1ac11c244237c361ee3f5147a98f"
+      }
+    },
+    "szse-2024-02-03": {
+      "id": "szse-2024-02-03",
+      "symbol": "399001.SZ",
+      "published": "2024-02-03",
+      "period": "week",
+      "periods": 3,
+      "top_k": 10,
+      "group": "Dev-2",
+      "market": {
+        "file": "cases/szse-2024-02-03.csv",
+        "sha256": "51b8f9501e57601548c50b73c7662057a3b67b821f757d2567e4e6dee84bb7ad"
+      },
+      "truth": {
+        "file": "cases/szse-2024-02-03-reference.json",
+        "sha256": "2236c4aa96409807fa8fcb9543c19ee12ab590d4c3f06797911640d18ce00c4f"
+      }
+    },
+    "sse-2015-06-08-replay": {
+      "id": "sse-2015-06-08-replay",
+      "symbol": "000001.SH",
+      "period": "month",
+      "published": "2015-06-08T15:00:00+08:00",
+      "group": "预警回放",
+      "market": {
+        "file": "market/000001.SH.csv",
+        "sha256": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "truth": null
+    }
+  }
+}

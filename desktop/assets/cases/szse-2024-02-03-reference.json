@@ -1,0 +1,47 @@
+{
+  "schedule": {
+    "id": "szse-2024-02-03",
+    "symbol": "399001.SZ",
+    "published": "2024-02-03",
+    "period": "week",
+    "periods": 3,
+    "top_k": 10
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/8881742079?pid=149726234779#149726234779",
+    "https://tieba.baidu.com/p/8881742079?pid=149722492327#149722492327",
+    "https://tieba.baidu.com/p/8881742079?pid=149711531149#149711531149"
+  ],
+  "anchors": [
+    {
+      "label": "16293父运动起点",
+      "date": "2021-02-18",
+      "kind": "high",
+      "price": 16293.088
+    }
+  ],
+  "tentative_anchors": [
+    {
+      "label": "当前下跌段已出现的低点",
+      "date": "2024-02-02",
+      "kind": "low",
+      "price": 7840.621
+    }
+  ],
+  "main": {
+    "families": [
+      "contracting_triangle",
+      "expanding_triangle"
+    ],
+    "wave": "post-E",
+    "direction": "down",
+    "context_start": null
+  },
+  "invalidation": null,
+  "alternatives": [],
+  "direction_only": false,
+  "note": "作者以 2023 年 8 月附近三角形为条件，判断其后至 2024 年 2 月为该级别最后一段，保留三浪或五浪内部划法。周线和 post-E 为研究归一。7840 是未确认终点，原帖允许离极限尚有距离，按已见参考点另记。"
+}

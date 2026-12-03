@@ -1,0 +1,107 @@
+{
+  "schedule": {
+    "id": "sse-2024-02-12",
+    "published": "2024-02-12",
+    "period": "quarter",
+    "periods": 8,
+    "top_k": 10,
+    "symbol": "000001.SH"
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/8881742079?pid=149769441638#149769441638",
+    "https://tieba.baidu.com/p/8881742079?pn=2&see_lz=1"
+  ],
+  "disagreement": "图画为双重三向上 Y-C，图内注记三重三的小概率分支。同楼有人询问后面是否还有大 C。",
+  "anchors": [
+    {
+      "label": "0",
+      "date": "2008-10-28",
+      "price": 1664.93,
+      "kind": "low"
+    },
+    {
+      "label": "W-A",
+      "date": "2009-08-04",
+      "price": 3478.01,
+      "kind": "high"
+    },
+    {
+      "label": "W-B",
+      "date": "2013-06-25",
+      "price": 1849.65,
+      "kind": "low"
+    },
+    {
+      "label": "W-C",
+      "date": "2015-06-12",
+      "price": 5178.19,
+      "kind": "high"
+    },
+    {
+      "label": "X-A",
+      "date": "2016-01-27",
+      "price": 2638.3,
+      "kind": "low"
+    },
+    {
+      "label": "X-B",
+      "date": "2018-01-29",
+      "price": 3587.03,
+      "kind": "high"
+    },
+    {
+      "label": "X-C",
+      "date": "2019-01-04",
+      "price": 2440.91,
+      "kind": "low"
+    },
+    {
+      "label": "Y-A",
+      "date": "2021-02-18",
+      "price": 3731.69,
+      "kind": "high"
+    },
+    {
+      "label": "Y-B",
+      "date": "2024-02-05",
+      "price": 2635.09,
+      "kind": "low"
+    }
+  ],
+  "main": {
+    "families": [
+      "wxy"
+    ],
+    "wave": "Y-C",
+    "direction": "up",
+    "context_start": "2008-10-28",
+    "components": [
+      "flat",
+      "zigzag",
+      "flat"
+    ]
+  },
+  "invalidation": null,
+  "alternatives": [
+    {
+      "families": [
+        "wxyxz"
+      ],
+      "wave": "Y-C",
+      "direction": "up",
+      "context_start": "2008-10-28",
+      "id": "图中小概率三重三"
+    }
+  ],
+  "future_annotation": {
+    "label": "Y-C",
+    "kind": "projected",
+    "direction": "up",
+    "target_period": "2026Q1"
+  },
+  "no_level": "图中 Y-B 为历史端点，无数值失效声明。后续回复中谈到 Y-C 完成后可能出现大 C 或 XX，日期晚于本截面。",
+  "anchor_note": "按原图标记与日线极值定位。季线是由图中 X 大约 44 个月跨约 14～15 根蜡烛推定。"
+}

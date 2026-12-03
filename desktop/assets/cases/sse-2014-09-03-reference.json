@@ -1,0 +1,41 @@
+{
+  "schedule": {
+    "id": "sse-2014-09-03",
+    "symbol": "000001.SH",
+    "published": "2014-09-03",
+    "period": "month",
+    "periods": 3,
+    "top_k": 10
+  },
+  "price_basis": "index_raw",
+  "author": "滴水003",
+  "publication_precision": "date_only_cst",
+  "sources": [
+    "https://tieba.baidu.com/p/3235442958?pid=56863288506#56863288506"
+  ],
+  "anchors": [
+    {
+      "label": "1849低点",
+      "date": "2013-06-25",
+      "kind": "low",
+      "price": 1849.653
+    },
+    {
+      "label": "2270前高",
+      "date": "2013-09-12",
+      "kind": "high",
+      "price": 2270.268
+    }
+  ],
+  "tentative_anchors": [],
+  "main": {
+    "families": [],
+    "wave": "unspecified",
+    "direction": "up",
+    "context_start": null
+  },
+  "invalidation": null,
+  "alternatives": [],
+  "direction_only": true,
+  "note": "作者将上证突破 2270 解读为较大周期高点与低点抬升，讨论者持反弹观点。作者说短期已接近通道上轨。没有明示当前浪位，故只评分大方向。原帖提到的同日已越线信息不能从盘前冻结日线取得。"
+}

@@ -1,0 +1,24 @@
+# 黄金波浪研究台
+
+Windows 本地桌面应用，用于艾略特波浪数浪、PIT 历史回放、候选评分拆解和跨源行情核对。此仓库包含 0.9.8 冻结引擎、桌面层、归档样本及回归测试。
+
+## 使用
+
+从 GitHub Releases 下载 Windows 压缩包并解压整个目录，再打开 WaveWorkbench.exe。Windows 需要 Microsoft Edge WebView2 Runtime。操作说明见 [桌面版使用说明](desktop/quickstart.md)。
+
+## 从源码启动与打包
+
+在 Windows 的 PowerShell 中运行。推荐 Python 3.12。
+
+~~~powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[test]" -r desktop\requirements.txt
+.\.venv\Scripts\python.exe desktop\desktop.py
+.\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\python.exe -m PyInstaller --distpath dist desktop\desktop.spec
+~~~
+
+程序使用打包在 desktop/assets 中的历史行情和冻结策略。需要在线取数时从工作台选择数据源并同步。Stooq 的密钥由本机环境变量 STOOQ_API_KEY 提供。
+
+- [0.9.8 开发验收与交接文档](docs/0.9.8-handoff.docx)
+- [0.9.8 内部验收记录](docs/0.9.8-internal-acceptance.md)
