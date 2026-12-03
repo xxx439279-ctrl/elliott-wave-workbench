@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta
 from hashlib import sha256
 from io import RawIOBase, StringIO
+from itertools import chain
 from math import isfinite
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -286,7 +287,7 @@ def stooq_online(code, start, end):
     import requests
 
     params={"s":code,"i":"d","d1":start.strftime("%Y%m%d"),"d2":end.strftime("%Y%m%d")}
-    if key:=os.environ.get("STOOQ_API_KEY"):
+    if key:=os.environ.get("STOOQ_API_KEY", "").strip():
         params["apikey"]=key
     for domain in ("stooq.com","stooq.pl"):
         try:
@@ -294,7 +295,10 @@ def stooq_online(code, start, end):
             if response.ok:
                 reader=csv.DictReader(StringIO(response.text))
                 if reader.fieldnames and {"Date","Open","High","Low","Close"}<=set(reader.fieldnames):
-                    yield from ({k.lower():v for k,v in row.items() if k} for row in reader)
+                    first=next(reader,None)
+                    if first is None:
+                        continue
+                    yield from ({k.lower():v for k,v in row.items() if k} for row in chain((first,),reader))
                     return
         except requests.RequestException:
             continue
