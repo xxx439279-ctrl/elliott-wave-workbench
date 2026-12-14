@@ -122,6 +122,10 @@ def verify_window(store, research, page, bridge_type):
             js("$('playButton').click()")
             ready("000001.SH","2015-06-08")
             js("$('playButton').click()")
+            assert js("state.view.scenario.previous && state.switches.length>=2 && $('followScenario').checked")
+            js("$('switchLog').click()")
+            wait("$('modal').open && document.querySelectorAll('.caseHistory details').length>=2","动态记录")
+            js("$('modalOk').click()")
             assert js("timelinePlot.getOption().series[1].data.includes(11) && timelinePlot.getOption().series[2].data.includes(1)")
             js("$('referenceImport').click()")
             wait("state.manualRef?.[0].label==='QA 参考' && $('reference').checked","参考真值导入")
@@ -174,7 +178,7 @@ def verify_window(store, research, page, bridge_type):
                 assert not output["ghost"] and max(output["days"])=="2015-06-12"
             assert not blocked.is_set()
             result.update({"no_local_http_server":True,"no_network_sources_called":True,"quarter_high":2976.268,
-                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,11],"pairwise_order":True,"nested_expansion":True,"forests":True,"casebook":True,
+                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,11],"pairwise_order":True,"nested_expansion":True,"forests":True,"casebook":True,"switch_history":True,
                            "pit_playback":True,"reference_import":True,"chart_condition":True,"csv_mapping":True,"cross_source_alert":True,
                            "trial_and_reset":True,"seal_hashes":True,"ghost_isolation":True})
         except Exception as error:

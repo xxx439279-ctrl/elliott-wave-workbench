@@ -1,0 +1,6071 @@
+{
+  "vote_sha256": "0818cabef7ddf3f3693eec23c162f254857f9c95a44c3807ef88674773a003c1",
+  "results": {
+    "month": {
+      "metrics": {
+        "20": {
+          "n": 82,
+          "hits": {
+            "old": 38,
+            "joint": 38,
+            "contrast": 38,
+            "static": 38,
+            "production": 40,
+            "momentum": 41,
+            "classic": 34
+          },
+          "missing": 3
+        },
+        "63": {
+          "n": 80,
+          "hits": {
+            "old": 43,
+            "joint": 43,
+            "contrast": 43,
+            "static": 43,
+            "production": 43,
+            "momentum": 46,
+            "classic": 42
+          },
+          "missing": 3
+        },
+        "126": {
+          "n": 77,
+          "hits": {
+            "old": 42,
+            "joint": 42,
+            "contrast": 42,
+            "static": 42,
+            "production": 44,
+            "momentum": 45,
+            "classic": 33
+          },
+          "missing": 3
+        }
+      },
+      "month_ends": [
+        {
+          "day": "2020-01-23",
+          "predictions": {
+            "old": null,
+            "joint": null,
+            "contrast": null,
+            "static": null,
+            "production": null,
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": null,
+          "outcomes": {
+            "20": {
+              "end": "2020-02-28",
+              "change": 0.1065873,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-04-30",
+              "change": 0.0624282,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-08-04",
+              "change": 0.6749541,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-02-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/5/up/2019-01-04/2019-03-06/2019-05-09/2019-11-20/2019-12-03",
+          "outcomes": {
+            "20": {
+              "end": "2020-03-27",
+              "change": -0.1198113,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2020-06-02",
+              "change": 0.0301887,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-09-01",
+              "change": 0.4264549,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-03-31",
+          "predictions": {
+            "old": null,
+            "joint": null,
+            "contrast": null,
+            "static": null,
+            "production": null,
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": null,
+          "outcomes": {
+            "20": {
+              "end": "2020-04-29",
+              "change": 0.1330534,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-07-06",
+              "change": 0.4586669,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-10-09",
+              "change": 0.6090337,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-04-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/4/down/2019-01-04/2019-03-06/2019-05-09/2020-03-06",
+          "outcomes": {
+            "20": {
+              "end": "2020-06-02",
+              "change": 0.0730078,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-08-04",
+              "change": 0.5765339,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-11-09",
+              "change": 0.6481443,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-05-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2018-08-20/2018-09-12/2019-01-04/2019-03-06/2019-05-09/2019-11-20/2019-12-03/2020-03-06/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2020-06-30",
+              "change": 0.2736684,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-08-28",
+              "change": 0.463532,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-12-03",
+              "change": 0.45127,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2018-08-20/2018-09-12/2019-01-04/2019-03-06/2019-05-09/2019-11-20/2019-12-03/2020-03-06/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2020-07-28",
+              "change": 0.1273292,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-09-25",
+              "change": 0.0141822,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-12-31",
+              "change": 0.394617,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2018-08-20/2018-09-12/2019-01-04/2019-03-06/2019-05-09/2019-11-20/2019-12-03/2020-03-06/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2020-08-28",
+              "change": -0.0176991,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2020-11-05",
+              "change": 0.0345133,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-02-03",
+              "change": 0.5821239,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-08-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/5/up/2019-01-04/2019-03-06/2019-05-09/2019-11-20/2020-03-19",
+          "outcomes": {
+            "20": {
+              "end": "2020-09-28",
+              "change": -0.1210991,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2020-12-04",
+              "change": 0.0096443,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-03-11",
+              "change": 0.2692203,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-09-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2020-04-01/2020-08-05",
+          "outcomes": {
+            "20": {
+              "end": "2020-11-05",
+              "change": 0.1517241,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-01-06",
+              "change": 0.4161576,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-04-13",
+              "change": 0.3251232,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-10-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/C/up/2018-05-08/2018-06-04/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2020-11-27",
+              "change": -0.0877395,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-01-28",
+              "change": 0.4638041,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-05-10",
+              "change": 0.2987935,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-11-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/C/up/2018-05-08/2018-06-04/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2020-12-28",
+              "change": 0.2469757,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-03-05",
+              "change": 0.3121068,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-06-08",
+              "change": 0.6874087,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-12-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2019-01-04/2019-03-06/2019-05-09/2019-11-20/2019-12-03/2020-03-06/2020-04-01/2020-08-05/2020-09-17",
+          "outcomes": {
+            "20": {
+              "end": "2021-01-29",
+              "change": 0.234709,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-04-08",
+              "change": 0.0852138,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-07-12",
+              "change": 0.4343744,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-01-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/C/up/2018-05-08/2018-06-04/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2021-03-05",
+              "change": -0.1849224,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-05-11",
+              "change": -0.0983528,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2021-08-09",
+              "change": 0.0321656,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-02-26",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/C/up/2018-05-08/2018-06-04/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2021-03-26",
+              "change": -0.0523385,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-06-01",
+              "change": 0.2235523,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-08-30",
+              "change": 0.0917583,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-03-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/C/up/2018-05-08/2018-06-04/2020-04-01",
+          "outcomes": {
+            "20": {
+              "end": "2021-04-29",
+              "change": 0.1412268,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-07-05",
+              "change": 0.3198145,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-10-11",
+              "change": 0.21672,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-04-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-02-18/2021-03-22",
+          "outcomes": {
+            "20": {
+              "end": "2021-06-02",
+              "change": 0.1082205,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-08-03",
+              "change": 0.2034671,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-11-09",
+              "change": -0.0381656,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-05-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-02-18/2021-03-22",
+          "outcomes": {
+            "20": {
+              "end": "2021-06-29",
+              "change": 0.1361013,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-08-27",
+              "change": -0.0654871,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2021-12-03",
+              "change": 0.0198086,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2019-05-09/2019-11-20/2019-12-03/2020-03-06/2020-04-01/2020-08-05/2020-09-17/2021-02-18/2021-03-22",
+          "outcomes": {
+            "20": {
+              "end": "2021-07-28",
+              "change": -0.0242033,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-09-29",
+              "change": -0.0414458,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-01-04",
+              "change": -0.3051919,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-07-30",
+          "predictions": {
+            "old": null,
+            "joint": null,
+            "contrast": null,
+            "static": null,
+            "production": null,
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": null,
+          "outcomes": {
+            "20": {
+              "end": "2021-08-27",
+              "change": -0.1337333,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-11-05",
+              "change": -0.1573333,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-02-10",
+              "change": -0.4276,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-08-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "flat/C/down/2021-02-18/2021-03-22/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2021-09-30",
+              "change": 0.1506024,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-12-07",
+              "change": 0.0292169,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2022-03-14",
+              "change": -0.2723645,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2021-08-20",
+          "outcomes": {
+            "20": {
+              "end": "2021-11-04",
+              "change": -0.1721859,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-01-05",
+              "change": -0.2816754,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-04-13",
+              "change": -0.3339005,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-10-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "flat/C/down/2021-02-18/2021-03-22/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2021-11-26",
+              "change": 0.0119557,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2022-01-27",
+              "change": -0.2520832,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-05-10",
+              "change": -0.2936744,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-11-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2021-03-22/2021-07-16/2021-08-20",
+          "outcomes": {
+            "20": {
+              "end": "2021-12-28",
+              "change": -0.1729167,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-03-07",
+              "change": -0.3118056,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-06-10",
+              "change": -0.2823666,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-12-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/C/down/2021-07-16/2021-08-20/2021-09-22",
+          "outcomes": {
+            "20": {
+              "end": "2022-02-07",
+              "change": -0.1187384,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-04-11",
+              "change": -0.1248103,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-07-13",
+              "change": -0.1021705,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-01-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2019-05-09/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2022-03-04",
+              "change": -0.0275763,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-05-11",
+              "change": -0.0395992,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-08-09",
+              "change": -0.101009,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-02-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2019-05-09/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2022-03-28",
+              "change": 0.0715866,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2022-06-02",
+              "change": -0.1278745,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-08-31",
+              "change": -0.1331286,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-03-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "down",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/down/2018-08-20/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2022-05-05",
+              "change": -0.1275138,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-07-06",
+              "change": 0.010854,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2022-10-11",
+              "change": -0.3793943,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-04-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/4/up/2021-07-16/2021-08-20/2021-09-22/2022-02-11",
+          "outcomes": {
+            "20": {
+              "end": "2022-06-01",
+              "change": -0.0947399,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-08-02",
+              "change": -0.1041782,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-11-07",
+              "change": -0.161031,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-05-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/5/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24",
+          "outcomes": {
+            "20": {
+              "end": "2022-06-29",
+              "change": 0.0694815,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2022-08-29",
+              "change": -0.066642,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-12-02",
+              "change": -0.1807284,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/5/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24",
+          "outcomes": {
+            "20": {
+              "end": "2022-07-28",
+              "change": -0.0750072,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-09-28",
+              "change": -0.3191653,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-01-03",
+              "change": -0.2144437,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-07-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/B/down/2018-08-20/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2022-08-26",
+              "change": -0.0412206,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-11-03",
+              "change": -0.1302998,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-02-08",
+              "change": -0.0285867,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-08-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2018-08-20/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2022-09-29",
+              "change": -0.1907418,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-12-06",
+              "change": -0.1276074,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-03-13",
+              "change": -0.1191299,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-09-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2022-11-04",
+              "change": 0.1717115,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-01-05",
+              "change": 0.2270889,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-04-12",
+              "change": 0.1567862,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2022-10-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2022-11-28",
+              "change": -0.0043194,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-02-03",
+              "change": 0.2277487,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-05-09",
+              "change": -0.129712,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-11-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/C/down/2021-09-22/2022-02-11/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2022-12-28",
+              "change": 0.0144872,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-03-07",
+              "change": 0.0410256,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-06-08",
+              "change": -0.1780769,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-12-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/C/down/2021-09-22/2022-02-11/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2023-02-06",
+              "change": 0.1288889,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-04-07",
+              "change": 0.0348148,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-07-12",
+              "change": -0.2069965,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-01-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "flat/C/up/2022-05-26/2022-07-06/2022-10-11",
+          "outcomes": {
+            "20": {
+              "end": "2023-02-28",
+              "change": -0.1133512,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-05-04",
+              "change": -0.2787131,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-08-03",
+              "change": -0.1628666,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-02-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-02-18/2021-03-22/2021-07-16/2022-02-11/2022-07-06/2022-10-11",
+          "outcomes": {
+            "20": {
+              "end": "2023-03-28",
+              "change": -0.0176584,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-06-01",
+              "change": -0.1884373,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-08-31",
+              "change": -0.0013161,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-03-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-05-04",
+              "change": -0.1539623,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-07-06",
+              "change": -0.1910146,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-10-11",
+              "change": 0.1233784,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-04-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-05-31",
+              "change": -0.0374648,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-08-02",
+              "change": 0.1072113,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-11-07",
+              "change": 0.3465069,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-05-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-06-30",
+              "change": -0.0287852,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-08-30",
+              "change": 0.2803014,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-12-05",
+              "change": 0.1643355,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-06-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-07-28",
+              "change": 0.1118601,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-09-27",
+              "change": 0.4069973,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2024-01-03",
+              "change": 0.1250201,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-08-28",
+              "change": 0.1053439,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-11-03",
+              "change": 0.2127808,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2024-02-01",
+              "change": -0.2214316,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-08-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-09-28",
+              "change": 0.0574233,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-12-06",
+              "change": -0.0655215,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-03-13",
+              "change": -0.303681,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-09-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-11-03",
+              "change": 0.0085867,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2024-01-04",
+              "change": -0.1974936,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-04-12",
+              "change": -0.5023207,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-10-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-11-28",
+              "change": -0.0262397,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-01-29",
+              "change": -0.3138366,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-05-10",
+              "change": -0.4815628,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-11-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-12-28",
+              "change": -0.1107748,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-03-07",
+              "change": -0.3600484,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-06-12",
+              "change": -0.4506053,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-12-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-01-29",
+              "change": -0.1841671,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-04-09",
+              "change": -0.3551402,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-07-11",
+              "change": -0.4530965,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-01-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-03-07",
+              "change": -0.0247232,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-05-14",
+              "change": -0.1302583,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-08-12",
+              "change": -0.2174015,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-02-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-03-28",
+              "change": -0.1367474,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-06-04",
+              "change": -0.20558,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-09-02",
+              "change": -0.2899113,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-03-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-04-30",
+              "change": -0.0543525,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-07-04",
+              "change": -0.1653935,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-10-10",
+              "change": 0.2192801,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-04-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-05-31",
+              "change": -0.0357225,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-08-01",
+              "change": -0.0071012,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-11-07",
+              "change": 0.3313764,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-05-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-07-01",
+              "change": -0.0589246,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-08-29",
+              "change": -0.0577075,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-12-05",
+              "change": 0.2514404,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-06-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-07-26",
+              "change": 0.0089308,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2024-09-27",
+              "change": 0.2145956,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-01-02",
+              "change": 0.3539168,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-07-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/3/down/2024-03-04/2024-04-16/2024-05-13",
+          "outcomes": {
+            "20": {
+              "end": "2024-08-28",
+              "change": -0.0996709,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-11-06",
+              "change": 0.2905501,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-02-12",
+              "change": 0.354725,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-08-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/3/down/2024-03-04/2024-04-16/2024-05-13",
+          "outcomes": {
+            "20": {
+              "end": "2024-10-08",
+              "change": 0.4701378,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2024-12-06",
+              "change": 0.4093925,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-03-14",
+              "change": 0.6311894,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2024-11-04",
+              "change": -0.0076394,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-01-03",
+              "change": 0.000191,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-04-11",
+              "change": -0.0049656,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-10-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2024-11-28",
+              "change": -0.05,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-02-06",
+              "change": 0.1163462,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-05-12",
+              "change": 0.1425,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-11-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2024-12-27",
+              "change": 0.0927403,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-03-07",
+              "change": 0.2467092,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-06-11",
+              "change": 0.3255057,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-12-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "contracting_triangle/post-E/up/2021-09-22/2022-02-11/2022-07-06/2022-10-11/2023-01-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-02-06",
+              "change": 0.0546875,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-04-09",
+              "change": -0.068859,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2025-07-11",
+              "change": 0.4321092,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-01-27",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/up/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30/2023-06-29/2023-10-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-03-04",
+              "change": 0.0906792,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-05-08",
+              "change": 0.0653902,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-08-06",
+              "change": 0.7270527,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-02-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2022-03-24/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-03-28",
+              "change": 0.1089481,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-06-04",
+              "change": 0.0883752,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-09-01",
+              "change": 0.8648787,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-03-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2022-03-24/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-04-29",
+              "change": -0.1020499,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-07-03",
+              "change": 0.0732892,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-09-30",
+              "change": 0.7057946,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-04-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2022-03-24/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-06-03",
+              "change": 0.1132039,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-08-01",
+              "change": 0.6058316,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-11-06",
+              "change": 0.657683,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-05-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2022-07-06/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-06-30",
+              "change": 0.0951031,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-08-28",
+              "change": 0.5066919,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-12-03",
+              "change": 0.3841368,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2023-01-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-07-28",
+              "change": 0.3173257,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-09-25",
+              "change": 0.5439252,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-12-31",
+              "change": 0.3074968,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-08-28",
+              "change": -0.0060247,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-11-05",
+              "change": -0.0171559,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-02-04",
+              "change": -0.003608,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2025-08-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-09-26",
+              "change": -0.0004205,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-12-04",
+              "change": -0.1298841,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-03-13",
+              "change": -0.1174525,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2025-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-11-05",
+              "change": -0.1581719,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-01-07",
+              "change": -0.1248773,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-04-15",
+              "change": -0.0464161,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2025-10-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-11-28",
+              "change": -0.0825956,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-01-30",
+              "change": -0.0422535,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-05-13",
+              "change": 0.0957746,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-11-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-12-26",
+              "change": 0.0165588,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-03-09",
+              "change": -0.000987,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-06-10",
+              "change": 0.0810896,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-12-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-01-30",
+              "change": 0.0503089,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-04-10",
+              "change": 0.1731024,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-07-14",
+              "change": 0.4291653,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-01-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-03-09",
+              "change": -0.0430672,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-05-13",
+              "change": 0.1441176,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-08-11",
+              "change": 0.7096641,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-02-27",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "flat/C/up/2018-08-20/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-03-27",
+              "change": -0.0103051,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-06-02",
+              "change": 0.0339526,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-08-31",
+              "change": 0.6043627,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-03-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+          "outcomes": {
+            "20": {
+              "end": "2026-04-29",
+              "change": 0.1333333,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-07-03",
+              "change": 0.285378,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-10-08",
+              "change": 0.6831411,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-04-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-06-02",
+              "change": -0.074964,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-08-03",
+              "change": 0.1916504,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-11-06",
+              "change": 0.3676642,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-05-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-06-29",
+              "change": 0.2418307,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-08-27",
+              "change": 0.5742126,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-12-02",
+              "change": 0.4792259,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-07-28",
+              "change": -0.0119669,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-09-28",
+              "change": 0.3037391,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+          "outcomes": {
+            "20": {
+              "end": "2026-08-28",
+              "change": 0.2255703,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-11-05",
+              "change": 0.2066073,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-08-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2024-07-09/2025-03-19/2025-04-09/2025-09-02/2025-12-03/2026-01-14/2026-03-23/2026-04-29/2026-06-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-09-29",
+              "change": 0.0413802,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-12-04",
+              "change": -0.0124843,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2026-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+          "outcomes": {
+            "20": {
+              "end": "2026-11-04",
+              "change": -0.1107326,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2026-10-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+          "outcomes": {
+            "20": {
+              "end": "2026-11-27",
+              "change": 0.0843603,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-11-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+          "outcomes": {}
+        }
+      ],
+      "history_days": 1684,
+      "reasons": {
+        "initial": 5,
+        "hold": 1408,
+        "empty": 83,
+        "unavailable": 50,
+        "breakout": 12,
+        "pending": 38,
+        "confirmed": 24,
+        "narrow": 64
+      },
+      "joint_changes": 1125,
+      "contrast_days": 74,
+      "leader_tests": {
+        "open": 159,
+        "C": 20
+      },
+      "switches": 94,
+      "static_switches": 112,
+      "latest": {
+        "day": "2026-12-14",
+        "previous": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+        "current": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+        "direction": "up",
+        "leader": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+        "pending": null,
+        "reason": "hold",
+        "gap": 0.0,
+        "breakout": null,
+        "close": 147.61,
+        "score": 72.6052058,
+        "ties": [
+          "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+          "zigzag/C/up/2024-07-09/2025-09-02/2026-03-23"
+        ],
+        "old": "impulse/3/up/2024-07-09/2025-09-02/2026-03-23",
+        "changed": 3,
+        "resolved": 0,
+        "contrast": {
+          "preference": "open",
+          "votes": {
+            "failed_break": -1
+          },
+          "challenged": true,
+          "motive": [],
+          "corrective": [
+            "day",
+            "week",
+            "month"
+          ],
+          "peak_day": "2026-08-20",
+          "margin": 0.0,
+          "extension": 0.59809,
+          "overlap": 113.23447,
+          "prior": 158.19358
+        }
+      },
+      "focus": [
+        {
+          "day": "2026-03-31",
+          "previous": "zigzag/B/down/2024-07-09/2025-09-02",
+          "current": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+          "direction": "down",
+          "leader": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+          "pending": null,
+          "reason": "unavailable",
+          "gap": null,
+          "breakout": "up",
+          "close": 98.1,
+          "score": 76.8657515,
+          "ties": [],
+          "old": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+          "changed": 6,
+          "resolved": 1,
+          "contrast": null,
+          "restart": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+          "original_score": 76.8657515,
+          "original_rank": 1
+        },
+        {
+          "day": "2026-04-01",
+          "previous": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "breakout",
+          "gap": 5.2609201,
+          "breakout": "up",
+          "close": 103.81,
+          "score": 76.2435237,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 70.9826036,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-02",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 103.19,
+          "score": 76.2268488,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.0296685,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-03",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 99.99,
+          "score": 76.1407847,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.2725842,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-07",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 101.3,
+          "score": 76.1760172,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.1731406,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-08",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 103.74,
+          "score": 76.241641,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 70.9879174,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-09",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": "up",
+          "close": 106.19,
+          "score": 76.3635338,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-10",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 106.33,
+          "score": 76.3672991,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-13",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 105.71,
+          "score": 76.3506242,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-14",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 106.55,
+          "score": 76.373216,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-15",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 106.83,
+          "score": 76.3807466,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-16",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 105.66,
+          "score": 76.3492795,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-17",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": "down",
+          "close": 99.39,
+          "score": 76.1806477,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.3081309,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-20",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 99.76,
+          "score": 76.1905988,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.2800437,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-21",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 98.55,
+          "score": 76.1580559,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.3718962,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-22",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 99.25,
+          "score": 76.1768824,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.3187584,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-23",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 100.19,
+          "score": 76.2021637,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.247402,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-24",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 100.08,
+          "score": 76.1992052,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.2557522,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-27",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 100.52,
+          "score": 76.2110391,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 6,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": 71.2223513,
+          "original_rank": 3
+        },
+        {
+          "day": "2026-04-28",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": "up",
+          "close": 110.57,
+          "score": 76.425334,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-29",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": "up",
+          "close": 111.18,
+          "score": 76.44174,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 1,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-04-30",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 109.55,
+          "score": 84.1087015,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 3,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-05-06",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 109.0,
+          "score": 83.9756969,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 3,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        },
+        {
+          "day": "2026-05-07",
+          "previous": "zigzag/B/up/2021-07-16/2024-07-09",
+          "current": "zigzag/B/up/2021-07-16/2024-07-09",
+          "direction": "up",
+          "leader": "zigzag/B/up/2021-07-16/2024-07-09",
+          "pending": null,
+          "reason": "hold",
+          "gap": 0.0,
+          "breakout": null,
+          "close": 111.28,
+          "score": 84.0553672,
+          "ties": [],
+          "old": "zigzag/B/up/2021-07-16/2024-07-09",
+          "changed": 3,
+          "resolved": 0,
+          "contrast": null,
+          "restart": "zigzag/B/up/2021-07-16/2024-07-09",
+          "original_score": null,
+          "original_rank": null
+        }
+      ],
+      "explanations": {
+        "2026-03-31": [
+          {
+            "id": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+            "score": 76.8657515,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 9.434764418003958,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 11.848431982776944,
+              "same_degree_balance": 8.119378141953039,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 3.4642183265300215,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1763335000000001,
+              "nested_support": 4.912195286693334,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 1.3604298722320163,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "zigzag/B/up/2021-07-16/2024-07-09",
+            "score": 76.1616198,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 15.214567428544598,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.401044263846988,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": 0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.535067,
+              "nested_support": 0.0,
+              "duration_conflict": -1.0390589233519156,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.0,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "zigzag/C/down/2025-09-02/2025-12-03/2026-01-14",
+            "score": 72.7044702,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 6.031577380539729,
+              "price_time_fit": 14.562099723741557,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 6.955951016903667,
+              "local_recency": 3.110477386934674,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 0.564,
+              "nested_support": 0.0,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.6303647413359293,
+              "third_c": 0.0
+            },
+            "test": {
+              "preference": "C",
+              "votes": {
+                "countertrend": -1,
+                "overlap": -1,
+                "fade": -1
+              },
+              "challenged": false,
+              "motive": [],
+              "corrective": [],
+              "peak_day": "2026-03-23",
+              "margin": 1.5,
+              "extension": 0.73357,
+              "overlap": 87.18,
+              "prior": 47.29618
+            }
+          },
+          {
+            "id": "wxyxz/Z-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30/2024-07-09/2024-11-12/2024-12-02/2025-03-19/2025-04-09/2025-09-02",
+            "score": 72.2355009,
+            "terms": {
+              "origin_extreme": 16.496511872461543,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 6.876569788598284,
+              "price_time_fit": 16.05353560634596,
+              "same_degree_balance": 8.49700960184708,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 3.4642183265300215,
+              "shape_support": 0.9950151763001543,
+              "segment_excursion": -0.0,
+              "flat_band": -0.13005453482365698,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1270933333333333,
+              "nested_support": 0.0,
+              "duration_conflict": -1.8851667901509344,
+              "peer_timing": -0.42190421876711054,
+              "extra_links": -1,
+              "cross_frame": 0.6626727713914902,
+              "third_c": 0.0
+            },
+            "test": null
+          }
+        ],
+        "2026-04-01": [
+          {
+            "id": "zigzag/B/up/2021-07-16/2024-07-09",
+            "score": 76.2435237,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 15.214567428544598,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.4829481620952483,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": 0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.535067,
+              "nested_support": 0.0,
+              "duration_conflict": -1.0390589233519156,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.0,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "wxyxz/Z-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30/2024-07-09/2024-11-12/2024-12-02/2025-03-19/2025-04-09/2025-09-02",
+            "score": 71.2645483,
+            "terms": {
+              "origin_extreme": 16.496511872461543,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 6.876569788598284,
+              "price_time_fit": 16.05353560634596,
+              "same_degree_balance": 8.49700960184708,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.4932657056840997,
+              "shape_support": 0.9950151763001543,
+              "segment_excursion": -0.0,
+              "flat_band": -0.13005453482365698,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1270933333333333,
+              "nested_support": 0.0,
+              "duration_conflict": -1.8851667901509344,
+              "peer_timing": -0.42190421876711054,
+              "extra_links": -1,
+              "cross_frame": 0.6626727713914902,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+            "score": 70.9826036,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 9.434764418003958,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 11.848431982776944,
+              "same_degree_balance": 8.119378141953039,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.4932657056840997,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1763335000000001,
+              "nested_support": 0.0,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 1.3604298722320163,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "flat/C/up/2018-08-20/2021-07-16/2024-07-09",
+            "score": 70.6303802,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 2.5983800763418445,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 18.748118588569575,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.4829481620952483,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": -0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.6509333333333334,
+              "nested_support": 0.0,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.0,
+              "third_c": 0.0
+            },
+            "test": null
+          }
+        ],
+        "2026-04-02": [
+          {
+            "id": "zigzag/B/up/2021-07-16/2024-07-09",
+            "score": 76.2268488,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 15.214567428544598,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.4662732496176205,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": 0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.535067,
+              "nested_support": 0.0,
+              "duration_conflict": -1.0390589233519156,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.0,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "wxyxz/Z-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30/2024-07-09/2024-11-12/2024-12-02/2025-03-19/2025-04-09/2025-09-02",
+            "score": 71.3116132,
+            "terms": {
+              "origin_extreme": 16.496511872461543,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 6.876569788598284,
+              "price_time_fit": 16.05353560634596,
+              "same_degree_balance": 8.49700960184708,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.540330613726915,
+              "shape_support": 0.9950151763001543,
+              "segment_excursion": -0.0,
+              "flat_band": -0.13005453482365698,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1270933333333333,
+              "nested_support": 0.0,
+              "duration_conflict": -1.8851667901509344,
+              "peer_timing": -0.42190421876711054,
+              "extra_links": -1,
+              "cross_frame": 0.6626727713914902,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+            "score": 71.0296685,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 9.434764418003958,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 11.848431982776944,
+              "same_degree_balance": 8.119378141953039,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.540330613726915,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1763335000000001,
+              "nested_support": 0.0,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 1.3604298722320163,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "flat/C/up/2018-08-20/2021-07-16/2024-07-09",
+            "score": 70.6137052,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 2.5983800763418445,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 18.748118588569575,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.4662732496176205,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": -0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.6509333333333334,
+              "nested_support": 0.0,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.0,
+              "third_c": 0.0
+            },
+            "test": null
+          }
+        ],
+        "2026-04-03": [
+          {
+            "id": "zigzag/B/up/2021-07-16/2024-07-09",
+            "score": 76.1407847,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 15.214567428544598,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.3802091852169607,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": 0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.535067,
+              "nested_support": 0.0,
+              "duration_conflict": -1.0390589233519156,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.0,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "wxyxz/Z-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16/2022-12-20/2023-01-30/2023-06-29/2023-10-30/2024-07-09/2024-11-12/2024-12-02/2025-03-19/2025-04-09/2025-09-02",
+            "score": 71.5545289,
+            "terms": {
+              "origin_extreme": 16.496511872461543,
+              "preceding_swing": 12.9,
+              "first_leg_strength": 6.876569788598284,
+              "price_time_fit": 16.05353560634596,
+              "same_degree_balance": 8.49700960184708,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.7832462681414416,
+              "shape_support": 0.9950151763001543,
+              "segment_excursion": -0.0,
+              "flat_band": -0.13005453482365698,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1270933333333333,
+              "nested_support": 0.0,
+              "duration_conflict": -1.8851667901509344,
+              "peer_timing": -0.42190421876711054,
+              "extra_links": -1,
+              "cross_frame": 0.6626727713914902,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "impulse/4/down/2024-07-09/2025-03-19/2025-04-09/2025-09-02",
+            "score": 71.2725842,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 9.434764418003958,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 11.848431982776944,
+              "same_degree_balance": 8.119378141953039,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.7832462681414416,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": 0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.1763335000000001,
+              "nested_support": 0.0,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 1.3604298722320163,
+              "third_c": 0.0
+            },
+            "test": null
+          },
+          {
+            "id": "flat/C/up/2018-08-20/2021-07-16/2024-07-09",
+            "score": 70.5276412,
+            "terms": {
+              "origin_extreme": 17.200000000000003,
+              "preceding_swing": 2.5983800763418445,
+              "first_leg_strength": 8.600000000000001,
+              "price_time_fit": 18.748118588569575,
+              "same_degree_balance": 8.600000000000001,
+              "bounded_leg_prominence": 8.600000000000001,
+              "local_recency": 2.3802091852169607,
+              "shape_support": 2.1500000000000004,
+              "segment_excursion": -0.0,
+              "flat_band": -0.0,
+              "missed_role_extrema": -0.0,
+              "right_edge_buffer": -0.0,
+              "soft_ceiling": 0.0,
+              "risk_decay": -0.0,
+              "child_structure": 1.6509333333333334,
+              "nested_support": 0.0,
+              "duration_conflict": -0.0,
+              "peer_timing": -0.0,
+              "extra_links": 0,
+              "cross_frame": 0.0,
+              "third_c": 0.0
+            },
+            "test": null
+          }
+        ]
+      },
+      "first": {
+        "current": "2026-04-01",
+        "old": "2026-04-01",
+        "restart": "2026-04-01",
+        "leader": "2026-04-01"
+      },
+      "first_absent": "2026-04-09",
+      "first_two": "2026-04-02"
+    },
+    "week": {
+      "metrics": {
+        "20": {
+          "n": 82,
+          "hits": {
+            "old": 39,
+            "joint": 39,
+            "contrast": 39,
+            "static": 39,
+            "production": 38,
+            "momentum": 41,
+            "classic": 30
+          },
+          "missing": 0
+        },
+        "63": {
+          "n": 80,
+          "hits": {
+            "old": 44,
+            "joint": 44,
+            "contrast": 44,
+            "static": 44,
+            "production": 46,
+            "momentum": 46,
+            "classic": 34
+          },
+          "missing": 0
+        },
+        "126": {
+          "n": 77,
+          "hits": {
+            "old": 40,
+            "joint": 40,
+            "contrast": 40,
+            "static": 40,
+            "production": 42,
+            "momentum": 45,
+            "classic": 25
+          },
+          "missing": 0
+        }
+      },
+      "month_ends": [
+        {
+          "day": "2020-01-23",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "flat/C/up/2019-12-03/2019-12-17/2020-01-06",
+          "outcomes": {
+            "20": {
+              "end": "2020-02-28",
+              "change": 0.1065873,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-04-30",
+              "change": 0.0624282,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-08-04",
+              "change": 0.6749541,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-02-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "contracting_triangle/post-E/up/2019-10-14/2019-10-24/2019-11-20/2019-12-03/2019-12-17/2020-01-06",
+          "outcomes": {
+            "20": {
+              "end": "2020-03-27",
+              "change": -0.1198113,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2020-06-02",
+              "change": 0.0301887,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-09-01",
+              "change": 0.4264549,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-03-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/B/down/2019-01-04/2020-03-06",
+          "outcomes": {
+            "20": {
+              "end": "2020-04-29",
+              "change": 0.1330534,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-07-06",
+              "change": 0.4586669,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-10-09",
+              "change": 0.6090337,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-04-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/B/up/2020-03-06/2020-03-19",
+          "outcomes": {
+            "20": {
+              "end": "2020-06-02",
+              "change": 0.0730078,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-08-04",
+              "change": 0.5765339,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-11-09",
+              "change": 0.6481443,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-05-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2019-11-20/2019-12-03/2019-12-17/2020-01-06/2020-03-06/2020-03-19/2020-04-28/2020-05-06/2020-05-19",
+          "outcomes": {
+            "20": {
+              "end": "2020-06-30",
+              "change": 0.2736684,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-08-28",
+              "change": 0.463532,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-12-03",
+              "change": 0.45127,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/C/up/2018-05-08/2018-06-04/2020-03-19",
+          "outcomes": {
+            "20": {
+              "end": "2020-07-28",
+              "change": 0.1273292,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2020-09-25",
+              "change": 0.0141822,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2020-12-31",
+              "change": 0.394617,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/C/up/2018-05-08/2018-06-04/2020-03-19",
+          "outcomes": {
+            "20": {
+              "end": "2020-08-28",
+              "change": -0.0176991,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2020-11-05",
+              "change": 0.0345133,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-02-03",
+              "change": 0.5821239,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-08-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2020-08-05/2020-08-14",
+          "outcomes": {
+            "20": {
+              "end": "2020-09-28",
+              "change": -0.1210991,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2020-12-04",
+              "change": 0.0096443,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-03-11",
+              "change": 0.2692203,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-09-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2020-03-19/2020-08-05",
+          "outcomes": {
+            "20": {
+              "end": "2020-11-05",
+              "change": 0.1517241,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-01-06",
+              "change": 0.4161576,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-04-13",
+              "change": 0.3251232,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-10-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2020-03-19/2020-08-05/2020-09-17",
+          "outcomes": {
+            "20": {
+              "end": "2020-11-27",
+              "change": -0.0877395,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-01-28",
+              "change": 0.4638041,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-05-10",
+              "change": 0.2987935,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-11-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2020-09-17/2020-11-11",
+          "outcomes": {
+            "20": {
+              "end": "2020-12-28",
+              "change": 0.2469757,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-03-05",
+              "change": 0.3121068,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-06-08",
+              "change": 0.6874087,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2020-12-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2020-09-17/2020-11-11/2020-11-30",
+          "outcomes": {
+            "20": {
+              "end": "2021-01-29",
+              "change": 0.234709,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-04-08",
+              "change": 0.0852138,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-07-12",
+              "change": 0.4343744,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-01-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "wxy/Y-C/up/2019-01-04/2019-03-06/2019-05-09/2020-03-06/2020-03-19/2020-08-05/2020-09-17/2020-11-11/2020-11-30",
+          "outcomes": {
+            "20": {
+              "end": "2021-03-05",
+              "change": -0.1849224,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-05-11",
+              "change": -0.0983528,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2021-08-09",
+              "change": 0.0321656,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-02-26",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "flat/C/down/2021-01-25/2021-02-02/2021-02-18",
+          "outcomes": {
+            "20": {
+              "end": "2021-03-26",
+              "change": -0.0523385,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-06-01",
+              "change": 0.2235523,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-08-30",
+              "change": 0.0917583,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-03-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2020-09-17/2021-02-18",
+          "outcomes": {
+            "20": {
+              "end": "2021-04-29",
+              "change": 0.1412268,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-07-05",
+              "change": 0.3198145,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-10-11",
+              "change": 0.21672,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-04-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-02-18/2021-03-22",
+          "outcomes": {
+            "20": {
+              "end": "2021-06-02",
+              "change": 0.1082205,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-08-03",
+              "change": 0.2034671,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2021-11-09",
+              "change": -0.0381656,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-05-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2021-03-22/2021-04-30/2021-05-10",
+          "outcomes": {
+            "20": {
+              "end": "2021-06-29",
+              "change": 0.1361013,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-08-27",
+              "change": -0.0654871,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2021-12-03",
+              "change": 0.0198086,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2021-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2018-08-20/2018-09-12/2019-01-04/2019-03-06/2019-05-09/2020-03-06/2020-03-19/2021-02-18/2021-03-22",
+          "outcomes": {
+            "20": {
+              "end": "2021-07-28",
+              "change": -0.0242033,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-09-29",
+              "change": -0.0414458,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-01-04",
+              "change": -0.3051919,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-07-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "flat/C/down/2021-07-01/2021-07-06/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2021-08-27",
+              "change": -0.1337333,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2021-11-05",
+              "change": -0.1573333,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-02-10",
+              "change": -0.4276,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-08-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "flat/C/down/2021-02-18/2021-03-22/2021-07-16",
+          "outcomes": {
+            "20": {
+              "end": "2021-09-30",
+              "change": 0.1506024,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2021-12-07",
+              "change": 0.0292169,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2022-03-14",
+              "change": -0.2723645,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/B/up/2021-07-16/2021-08-20",
+          "outcomes": {
+            "20": {
+              "end": "2021-11-04",
+              "change": -0.1721859,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-01-05",
+              "change": -0.2816754,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-04-13",
+              "change": -0.3339005,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-10-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/3/down/2021-07-16/2021-08-20/2021-09-22",
+          "outcomes": {
+            "20": {
+              "end": "2021-11-26",
+              "change": 0.0119557,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2022-01-27",
+              "change": -0.2520832,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-05-10",
+              "change": -0.2936744,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-11-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2021-04-14/2021-04-30/2021-05-10/2021-07-01/2021-07-06/2021-07-16/2021-08-20/2021-09-22/2021-11-08",
+          "outcomes": {
+            "20": {
+              "end": "2021-12-28",
+              "change": -0.1729167,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-03-07",
+              "change": -0.3118056,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-06-10",
+              "change": -0.2823666,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2021-12-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "contracting_triangle/post-E/down/2021-05-10/2021-07-16/2021-08-20/2021-09-22/2021-11-08/2021-12-01",
+          "outcomes": {
+            "20": {
+              "end": "2022-02-07",
+              "change": -0.1187384,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-04-11",
+              "change": -0.1248103,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-07-13",
+              "change": -0.1021705,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-01-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "contracting_triangle/post-E/down/2021-05-10/2021-07-16/2021-08-20/2021-09-22/2021-11-08/2021-12-01",
+          "outcomes": {
+            "20": {
+              "end": "2022-03-04",
+              "change": -0.0275763,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-05-11",
+              "change": -0.0395992,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-08-09",
+              "change": -0.101009,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-02-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "impulse/4/up/2021-07-16/2021-08-20/2021-09-22/2022-02-11",
+          "outcomes": {
+            "20": {
+              "end": "2022-03-28",
+              "change": 0.0715866,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2022-06-02",
+              "change": -0.1278745,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-08-31",
+              "change": -0.1331286,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-03-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/4/up/2021-07-16/2021-08-20/2021-09-22/2022-02-11",
+          "outcomes": {
+            "20": {
+              "end": "2022-05-05",
+              "change": -0.1275138,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-07-06",
+              "change": 0.010854,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2022-10-11",
+              "change": -0.3793943,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-04-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2021-08-20/2021-09-22/2021-11-08/2021-12-01/2022-02-11/2022-03-24",
+          "outcomes": {
+            "20": {
+              "end": "2022-06-01",
+              "change": -0.0947399,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-08-02",
+              "change": -0.1041782,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-11-07",
+              "change": -0.161031,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-05-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/5/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24",
+          "outcomes": {
+            "20": {
+              "end": "2022-06-29",
+              "change": 0.0694815,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2022-08-29",
+              "change": -0.066642,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2022-12-02",
+              "change": -0.1807284,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "down",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "impulse/5/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24",
+          "outcomes": {
+            "20": {
+              "end": "2022-07-28",
+              "change": -0.0750072,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-09-28",
+              "change": -0.3191653,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-01-03",
+              "change": -0.2144437,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-07-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2022-08-26",
+              "change": -0.0412206,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-11-03",
+              "change": -0.1302998,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-02-08",
+              "change": -0.0285867,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-08-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/C/down/2021-09-22/2022-02-11/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2022-09-29",
+              "change": -0.1907418,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2022-12-06",
+              "change": -0.1276074,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-03-13",
+              "change": -0.1191299,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-09-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/C/down/2021-09-22/2022-02-11/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2022-11-04",
+              "change": 0.1717115,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-01-05",
+              "change": 0.2270889,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-04-12",
+              "change": 0.1567862,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2022-10-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/C/down/2021-09-22/2022-02-11/2022-07-06",
+          "outcomes": {
+            "20": {
+              "end": "2022-11-28",
+              "change": -0.0043194,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-02-03",
+              "change": 0.2277487,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-05-09",
+              "change": -0.129712,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-11-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/3/down/2022-07-06/2022-10-11/2022-11-16",
+          "outcomes": {
+            "20": {
+              "end": "2022-12-28",
+              "change": 0.0144872,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-03-07",
+              "change": 0.0410256,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-06-08",
+              "change": -0.1780769,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2022-12-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-09-22/2021-11-08/2021-12-01/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2022-11-16",
+          "outcomes": {
+            "20": {
+              "end": "2023-02-06",
+              "change": 0.1288889,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-04-07",
+              "change": 0.0348148,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-07-12",
+              "change": -0.2069965,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-01-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "flat/C/up/2022-02-11/2022-03-24/2022-10-11",
+          "outcomes": {
+            "20": {
+              "end": "2023-02-28",
+              "change": -0.1133512,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-05-04",
+              "change": -0.2787131,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-08-03",
+              "change": -0.1628666,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-02-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-03-28",
+              "change": -0.0176584,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-06-01",
+              "change": -0.1884373,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-08-31",
+              "change": -0.0013161,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-03-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-05-04",
+              "change": -0.1539623,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-07-06",
+              "change": -0.1910146,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2023-10-11",
+              "change": 0.1233784,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-04-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-05-31",
+              "change": -0.0374648,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-08-02",
+              "change": 0.1072113,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-11-07",
+              "change": 0.3465069,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-05-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/C/down/2022-03-24/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-06-30",
+              "change": -0.0287852,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2023-08-30",
+              "change": 0.2803014,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2023-12-05",
+              "change": 0.1643355,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-06-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-07-16/2021-08-20/2021-09-22/2022-02-11/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30",
+          "outcomes": {
+            "20": {
+              "end": "2023-07-28",
+              "change": 0.1118601,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-09-27",
+              "change": 0.4069973,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2024-01-03",
+              "change": 0.1250201,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2023-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "contracting_triangle/post-E/up/2021-12-01/2022-02-11/2022-07-06/2022-11-28/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-08-28",
+              "change": 0.1053439,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-11-03",
+              "change": 0.2127808,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2024-02-01",
+              "change": -0.2214316,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-08-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "flat/C/up/2022-10-11/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-09-28",
+              "change": 0.0574233,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2023-12-06",
+              "change": -0.0655215,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-03-13",
+              "change": -0.303681,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-09-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-11-03",
+              "change": 0.0085867,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2024-01-04",
+              "change": -0.1974936,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-04-12",
+              "change": -0.5023207,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-10-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "flat/C/up/2022-10-11/2023-01-30/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-11-28",
+              "change": -0.0262397,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-01-29",
+              "change": -0.3138366,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-05-10",
+              "change": -0.4815628,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-11-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2022-07-06/2023-06-29",
+          "outcomes": {
+            "20": {
+              "end": "2023-12-28",
+              "change": -0.1107748,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-03-07",
+              "change": -0.3600484,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-06-12",
+              "change": -0.4506053,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2023-12-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/B/down/2023-06-29/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-01-29",
+              "change": -0.1841671,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-04-09",
+              "change": -0.3551402,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-07-11",
+              "change": -0.4530965,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-01-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/C/down/2023-01-30/2023-06-08/2023-10-30",
+          "outcomes": {
+            "20": {
+              "end": "2024-03-07",
+              "change": -0.0247232,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-05-14",
+              "change": -0.1302583,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-08-12",
+              "change": -0.2174015,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-02-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2023-06-08/2023-06-16/2023-06-29/2023-10-30/2024-01-10/2024-01-22",
+          "outcomes": {
+            "20": {
+              "end": "2024-03-28",
+              "change": -0.1367474,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-06-04",
+              "change": -0.20558,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-09-02",
+              "change": -0.2899113,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-03-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30/2023-06-29/2023-10-30/2024-02-05/2024-03-04",
+          "outcomes": {
+            "20": {
+              "end": "2024-04-30",
+              "change": -0.0543525,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-07-04",
+              "change": -0.1653935,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-10-10",
+              "change": 0.2192801,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-04-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2022-03-24/2022-05-26/2022-07-06/2022-10-11/2023-01-30/2023-06-29/2023-10-30/2024-02-05/2024-03-04",
+          "outcomes": {
+            "20": {
+              "end": "2024-05-31",
+              "change": -0.0357225,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-08-01",
+              "change": -0.0071012,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-11-07",
+              "change": 0.3313764,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-05-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/3/down/2024-03-04/2024-04-16/2024-05-13",
+          "outcomes": {
+            "20": {
+              "end": "2024-07-01",
+              "change": -0.0589246,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-08-29",
+              "change": -0.0577075,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2024-12-05",
+              "change": 0.2514404,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-06-28",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "impulse/3/down/2024-05-13/2024-05-27/2024-06-12",
+          "outcomes": {
+            "20": {
+              "end": "2024-07-26",
+              "change": 0.0089308,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2024-09-27",
+              "change": 0.2145956,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-01-02",
+              "change": 0.3539168,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "flat/C/up/2024-04-16/2024-05-13/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2024-08-28",
+              "change": -0.0996709,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2024-11-06",
+              "change": 0.2905501,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-02-12",
+              "change": 0.354725,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-08-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/down/2021-02-18/2021-03-22/2021-07-16/2022-10-11/2023-01-30/2024-02-05/2024-03-04/2024-07-09/2024-08-02",
+          "outcomes": {
+            "20": {
+              "end": "2024-10-08",
+              "change": 0.4701378,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2024-12-06",
+              "change": 0.4093925,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-03-14",
+              "change": 0.6311894,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2024-03-04/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2024-11-04",
+              "change": -0.0076394,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-01-03",
+              "change": 0.000191,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-04-11",
+              "change": -0.0049656,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2024-10-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "flat/C/up/2023-06-29/2023-10-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2024-11-28",
+              "change": -0.05,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-02-06",
+              "change": 0.1163462,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-05-12",
+              "change": 0.1425,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-11-29",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2024-07-09/2024-11-12",
+          "outcomes": {
+            "20": {
+              "end": "2024-12-27",
+              "change": 0.0927403,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-03-07",
+              "change": 0.2467092,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-06-11",
+              "change": 0.3255057,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2024-12-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "flat/C/down/2024-11-12/2024-11-25/2024-12-10",
+          "outcomes": {
+            "20": {
+              "end": "2025-02-06",
+              "change": 0.0546875,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-04-09",
+              "change": -0.068859,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2025-07-11",
+              "change": 0.4321092,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-01-27",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2024-11-25/2024-12-10/2025-01-08",
+          "outcomes": {
+            "20": {
+              "end": "2025-03-04",
+              "change": 0.0906792,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-05-08",
+              "change": 0.0653902,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-08-06",
+              "change": 0.7270527,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-02-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "wxy/Y-C/up/2024-07-09/2024-08-02/2024-09-10/2024-10-09/2024-10-18/2024-11-12/2024-11-25/2024-12-10/2025-01-08",
+          "outcomes": {
+            "20": {
+              "end": "2025-03-28",
+              "change": 0.1089481,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-06-04",
+              "change": 0.0883752,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-09-01",
+              "change": 0.8648787,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-03-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "wxy/Y-C/up/2024-09-10/2024-10-09/2024-10-18/2024-11-12/2024-11-25/2024-12-10/2025-01-08/2025-02-21/2025-03-05",
+          "outcomes": {
+            "20": {
+              "end": "2025-04-29",
+              "change": -0.1020499,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-07-03",
+              "change": 0.0732892,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-09-30",
+              "change": 0.7057946,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-04-30",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/C/down/2023-10-30/2024-07-09/2025-03-19",
+          "outcomes": {
+            "20": {
+              "end": "2025-06-03",
+              "change": 0.1132039,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-08-01",
+              "change": 0.6058316,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-11-06",
+              "change": 0.657683,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-05-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/B/up/2023-01-30/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-06-30",
+              "change": 0.0951031,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-08-28",
+              "change": 0.5066919,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-12-03",
+              "change": 0.3841368,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "zigzag/B/up/2022-07-06/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-07-28",
+              "change": 0.3173257,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2025-09-25",
+              "change": 0.5439252,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2025-12-31",
+              "change": 0.3074968,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-08-28",
+              "change": -0.0060247,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-11-05",
+              "change": -0.0171559,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-02-04",
+              "change": -0.003608,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2025-08-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-09-26",
+              "change": -0.0004205,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2025-12-04",
+              "change": -0.1298841,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-03-13",
+              "change": -0.1174525,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2025-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-11-05",
+              "change": -0.1581719,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-01-07",
+              "change": -0.1248773,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-04-15",
+              "change": -0.0464161,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2025-10-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-11-28",
+              "change": -0.0825956,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-01-30",
+              "change": -0.0422535,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-05-13",
+              "change": 0.0957746,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-11-28",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": null
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2025-12-26",
+              "change": 0.0165588,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-03-09",
+              "change": -0.000987,
+              "direction": "down"
+            },
+            "126": {
+              "end": "2026-06-10",
+              "change": 0.0810896,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2025-12-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-01-30",
+              "change": 0.0503089,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-04-10",
+              "change": 0.1731024,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-07-14",
+              "change": 0.4291653,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-01-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-03-09",
+              "change": -0.0430672,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-05-13",
+              "change": 0.1441176,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-08-11",
+              "change": 0.7096641,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-02-27",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-03-27",
+              "change": -0.0103051,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-06-02",
+              "change": 0.0339526,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-08-31",
+              "change": 0.6043627,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-03-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-04-29",
+              "change": 0.1333333,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-07-03",
+              "change": 0.285378,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-10-08",
+              "change": 0.6831411,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-04-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": null
+          },
+          "selected": "flat/C/up/2025-12-03/2026-01-14/2026-03-23",
+          "outcomes": {
+            "20": {
+              "end": "2026-06-02",
+              "change": -0.074964,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-08-03",
+              "change": 0.1916504,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-11-06",
+              "change": 0.3676642,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-05-29",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-06-29",
+              "change": 0.2418307,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-08-27",
+              "change": 0.5742126,
+              "direction": "up"
+            },
+            "126": {
+              "end": "2026-12-02",
+              "change": 0.4792259,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-06-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2021-07-16/2024-07-09",
+          "outcomes": {
+            "20": {
+              "end": "2026-07-28",
+              "change": -0.0119669,
+              "direction": "down"
+            },
+            "63": {
+              "end": "2026-09-28",
+              "change": 0.3037391,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-07-31",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/C/up/2024-07-09/2025-09-02/2026-03-23",
+          "outcomes": {
+            "20": {
+              "end": "2026-08-28",
+              "change": 0.2255703,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-11-05",
+              "change": 0.2066073,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-08-31",
+          "predictions": {
+            "old": "down",
+            "joint": "down",
+            "contrast": "down",
+            "static": "down",
+            "production": "down",
+            "momentum": "up",
+            "classic": "down"
+          },
+          "selected": "zigzag/B/down/2026-07-20/2026-08-20",
+          "outcomes": {
+            "20": {
+              "end": "2026-09-29",
+              "change": 0.0413802,
+              "direction": "up"
+            },
+            "63": {
+              "end": "2026-12-04",
+              "change": -0.0124843,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2026-09-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "impulse/3/up/2026-07-20/2026-08-20/2026-09-11",
+          "outcomes": {
+            "20": {
+              "end": "2026-11-04",
+              "change": -0.1107326,
+              "direction": "down"
+            }
+          }
+        },
+        {
+          "day": "2026-10-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "down",
+            "momentum": "up",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/down/2026-03-23/2026-08-20",
+          "outcomes": {
+            "20": {
+              "end": "2026-11-27",
+              "change": 0.0843603,
+              "direction": "up"
+            }
+          }
+        },
+        {
+          "day": "2026-11-30",
+          "predictions": {
+            "old": "up",
+            "joint": "up",
+            "contrast": "up",
+            "static": "up",
+            "production": "up",
+            "momentum": "down",
+            "classic": "up"
+          },
+          "selected": "zigzag/B/up/2026-08-20/2026-11-03",
+          "outcomes": {}
+        }
+      ],
+      "history_days": 1684,
+      "reasons": {
+        "initial": 3,
+        "hold": 1327,
+        "unavailable": 99,
+        "breakout": 24,
+        "narrow": 112,
+        "pending": 72,
+        "empty": 10,
+        "confirmed": 37
+      },
+      "joint_changes": 0,
+      "contrast_days": 61,
+      "leader_tests": {
+        "open": 165,
+        "C": 1,
+        "3": 4
+      },
+      "switches": 164,
+      "static_switches": 212,
+      "latest": {
+        "day": "2026-12-14",
+        "previous": "wxy/Y-C/up/2023-06-29/2023-10-30/2024-07-09/2025-09-02/2025-12-03/2026-04-29/2026-06-09/2026-08-20/2026-11-03",
+        "current": "impulse/3/up/2026-06-09/2026-08-20/2026-11-03",
+        "direction": "up",
+        "leader": "impulse/3/up/2026-06-09/2026-08-20/2026-11-03",
+        "pending": null,
+        "reason": "unavailable",
+        "gap": null,
+        "breakout": null,
+        "close": 147.61,
+        "score": 71.2399429,
+        "ties": [
+          "impulse/3/up/2026-06-09/2026-08-20/2026-11-03",
+          "zigzag/C/up/2026-06-09/2026-08-20/2026-11-03"
+        ],
+        "old": "impulse/3/up/2026-06-09/2026-08-20/2026-11-03",
+        "changed": 0,
+        "resolved": 0,
+        "contrast": {
+          "preference": "open",
+          "votes": {},
+          "challenged": false,
+          "motive": [],
+          "corrective": [
+            "day"
+          ],
+          "peak_day": "2026-12-08",
+          "margin": 0.0,
+          "extension": 0.27511,
+          "overlap": 173.03474,
+          "prior": 113.23447
+        }
+      }
+    }
+  }
+}

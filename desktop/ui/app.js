@@ -25,7 +25,7 @@ function status(text='') {$('busy').textContent=text;}
 function active(group,value) {$(group).querySelectorAll('[data-value]').forEach(b=>b.classList.toggle('on',b.dataset.value===value));}
 function api(){ return window.pywebview.api; }
 function requestSettings() {
-  return {source:state.source,symbol:state.symbol,period:state.period,scale:state.scale,case_id:state.caseId,date:state.date,
+  return {predecessor:state.view?.fitId,source:state.source,symbol:state.symbol,period:state.period,scale:state.scale,case_id:state.caseId,date:state.date,
     top:Number($('limit').value),ghost:$('ghost').checked,conditions:state.conditions,trial:state.trial,
     adjust:state.source==='csv'&&state.adjustSymbol===state.symbol,track_key:state.tracked};
 }
@@ -120,7 +120,7 @@ window.waveResponse = reply => {
   const value=reply.value;
   switch(reply.kind) {
     case 'fit':
-      state.fittedId=reply.id; $('seal').disabled=false; applyFit(value); break;
+      state.fittedId=reply.id; value.fitId=reply.id; $('seal').disabled=false; applyFit(value); break;
     case 'sync':
       if(state.source===value.source && state.symbol===value.symbol){
         status(`已同步 ${value.count} 个已收盘交易日 · ${value.through}`);fit();
@@ -155,7 +155,14 @@ function updateCandles(data) {
 }
 function applyFit(data) {
   const prior=state.view; state.view=data;
-  const currentRow=data.engine.find(row=>row.key===state.selected)||data.engine[0];
+  const follow=$('followScenario').checked;
+  const currentRow=data.engine.find(row=>row.key===(follow?data.scenario.current:state.selected))||data.engine[0];
+  if(!prior||data.scenario.previous!==prior.scenario.current||data.scenario.day<=prior.scenario.day){
+    if(data.scenario.day!==prior?.scenario.day||data.scenario.current!==prior?.scenario.current)state.switches=[];
+  }
+  state.switches=(state.switches||[]).filter(s=>s.day<data.scenario.day);
+  state.switches.push(data.scenario);
+  $('switchLog').textContent='切换记录 · '+state.switches.length;
   state.selected=currentRow?.key||null;
   state.paired=state.paired.filter(key=>data.engine.some(row=>row.key===key));
   $('empty').hidden=!!data.engine.length; $('empty').textContent='截面暂无满足结构规则的候选';
@@ -264,19 +271,39 @@ function drawForest(row){
     section.append(group);
   }
   if(!row.forest.links.length)section.append(node('div','暂无同端点、同角色的低级别方案'));
+  if(row.forest.missing?.length)section.append(node('div','缺少严格子段 · '+row.forest.missing.join('、')));
   for(const link of row.forest.links){
     const group=node('details');
     group.append(node('summary',`${link.leg} 浪 · ${link.count} 种匹配，最多展示 3 种`));
-    for(const a of link.alternatives)group.append(branch(a));
+    link.alternatives.forEach((a,i)=>group.append(branch(a,i?'备选 · ':'联合选择 · ')));
     section.append(group);
   }
   section.append(node('div','行为特征 · 仅观察，未计入得分'));
   for(const [k,v] of Object.entries(row.forest.signals))section.append(node('div',signals[k]+' '+plus(v)));
   $('targets').append(section);
 }
+const switchNames={initial:'起始截面',empty:'无可用方案',ambiguous:'反向同分，暂停选择',hold:'保留原方案',unavailable:'原路径离开活跃池',breakout:'五日突破且领先至少 3 分',confirmed:'连续两日领先至少 1 分',pending:'等待第二日确认',narrow:'分差小于 1 分，保留原案'};
+function shortPath(value){
+  if(!value)return '待定';
+  const [f,w,d,...dates]=value.split('/');
+  const label={impulse:'推动',zigzag:'锯齿',flat:'平台',contracting_triangle:'三角形'}[f]||f.toUpperCase();
+  return label+' '+w+(d==='up'?' ↗':' ↘')+' · '+dates[0];
+}
 function renderChoice(row) {
   const rival=state.view.engine[row.rank===1?1:0];
   const box=node('section','','waveTree choice');
+  const s=state.view.scenario;
+  box.append(node('strong','动态主案 · '+shortPath(s.current)),node('div',switchNames[s.reason]));
+  if(s.current&&!state.view.engine.some(r=>r.key===s.current))box.append(node('div','主案在展示范围外，下方为选中候选'));
+  if(s.ties.length>1)box.append(node('div','同分路径 '+s.ties.length+' 条，保留备选'));
+  if(row.contrast){
+    const c=row.contrast;
+    const words={prior_break:'站上前段极值',failed_break:'突破前段后回落',countertrend:'仍受前段压制',extension:'延长',overlap:'回入首段区域',acceleration:'速度扩张',fade:'速度减弱',terminal_reversal:'五段后深度回撤'};
+    box.append(node('strong',c.preference==='open'?'第 3 浪 / C 浪 · 证据不足':'结构倾向 · '+c.preference+' 浪'));
+    if(c.challenged)box.append(node('div','多个周期只找到调整结构，驱动细分待确认'));
+    if(c.peak_day)box.append(node('div',`阶段极值 ${c.peak_day} · 对数幅度比 ${fmt(c.extension)}`));
+    for(const [name,v] of Object.entries(c.votes))box.append(node('div',words[name]+' · 支持 '+(v>0?'3':'C')));
+  }
   box.append(node('strong','方案取舍'));
   if(row.support){
     const s=row.support;
@@ -638,6 +665,17 @@ $('adjustImport').onclick=async()=>{
   if(state.adjustSymbol===state.symbol){state.adjustSymbol=null;fit();return;}
   try{const file=await api().open_file('csv');if(file){state.adjustPending=state.symbol;await api().import_adjustment(next('adjustment'),file,state.symbol);}}
   catch(error){status(String(error));}
+};
+$('followScenario').onchange=()=>{if($('followScenario').checked&&state.view?.engine.some(r=>r.key===state.view.scenario.current)){state.selected=state.view.scenario.current;renderCandidates();renderSelected();}};
+$('switchLog').onclick=()=>{
+  const box=node('section','','caseHistory');
+  for(const s of (state.switches||[]).slice().reverse()){
+    const d=node('details');
+    d.append(node('summary',s.day+' · '+shortPath(s.current)+' · '+switchNames[s.reason]));
+    d.append(node('p','上日 '+(s.previous||'—')),node('p','当日榜首 '+(s.leader||'—')),node('p','动态主案 '+(s.current||'—')),node('p','领先原案 '+fmt(s.gap)+' · 收盘 '+fmt(s.close)));
+    box.append(d);
+  }
+  modal('连续交易日切换记录 · 跳日重新开始',[box],()=>{});
 };
 $('track').onclick=()=>{
   const row=selected();if(!row)return;

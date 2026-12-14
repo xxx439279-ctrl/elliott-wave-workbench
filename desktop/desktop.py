@@ -13,7 +13,7 @@ import threading
 import webview
 
 from market import MarketStore, csv_rows
-from research import Research, seal
+from research import Research, seal, continue_scenario
 
 
 ROOT = Path(__file__).resolve().parent
@@ -79,7 +79,13 @@ class Bridge:
         return self._store.catalog()
 
     def fit(self, stamp, request):
-        self._send("fit",stamp,lambda:self._research.analyze(request))
+        with self._lock:
+            previous=self._winner[1] if self._winner and self._winner[0]==request.get("predecessor") else None
+        def resolve():
+            packet,observed=self._research.analyze(request)
+            continue_scenario(packet,previous)
+            return packet,observed
+        self._send("fit",stamp,resolve)
 
     def compare(self, stamp, request, sources):
         self._send("compare",stamp,lambda:self._research.compare(request,sources))
@@ -157,13 +163,27 @@ def main():
     modes.add_argument("--self-test",type=Path)
     modes.add_argument("--ui-self-test",type=Path)
     parser.add_argument("--data",type=Path, default=Path(os.environ.get("LOCALAPPDATA",Path.cwd()))/"ElliottWaveResearch")
+    parser.add_argument("--replay-from")
+    parser.add_argument("--replay-through")
     args=parser.parse_args()
     args.data.mkdir(parents=True,exist_ok=True)
     logging.basicConfig(filename=args.data/"desktop.log",level=logging.INFO,encoding="utf-8")
     if args.equity_check:
         store=MarketStore(ROOT/"assets",args.data)
-        store.sync("equity","603259.SH")
-        result,_=Research(store).analyze(dict(source="equity",symbol="603259.SH",period="month"))
+        series=store.sync("equity","603259.SH")
+        engine=Research(store)
+        spec=dict(source="equity",symbol="603259.SH",period="month")
+        result,_=engine.analyze(spec)
+        if args.replay_from:
+            previous=None
+            history=[]
+            for day in sorted(series.rows):
+                if args.replay_from<=str(day)<=(args.replay_through or str(max(series.rows))):
+                    packet,_=engine.analyze(dict(spec,date=str(day)))
+                    continue_scenario(packet,previous)
+                    history.append(packet["scenario"])
+                    previous=packet
+            result["history"]=history
         args.equity_check.write_text(json.dumps(result,ensure_ascii=False,allow_nan=False),encoding="utf-8")
         return
     if report:=args.self_test or args.ui_self_test:
@@ -181,7 +201,7 @@ def main():
     store=MarketStore(ROOT/"assets",args.data)
     research=Research(store)
     bridge=Bridge(store,research)
-    bridge._window=webview.create_window("黄金波浪研究台 · 0.12.0",html=html(ROOT/"ui"),js_api=bridge,
+    bridge._window=webview.create_window("黄金波浪研究台 · 0.13.0",html=html(ROOT/"ui"),js_api=bridge,
                                         width=1510,height=960,min_size=(1030,690),background_color="#101824")
     bridge._window.events.closed+=bridge._close
     webview.start(gui="edgechromium" if sys.platform=="win32" else None,http_server=False)

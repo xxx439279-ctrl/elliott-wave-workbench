@@ -26,7 +26,8 @@ from elliott_wave.engine.pit_policy import AuthorVeto, retracement_level
 from ranking import ranked, unified_pool
 from subdivision import recursive_pool
 from selection import choose
-from forest import VERSION, attach, forests, rescore
+from forest import attach, forests, rescore
+from scenarios import VERSION, advance, ballot, evaluate
 from equity import aligned
 from elliott_wave.engine.pit_upgrade import read_policy
 
@@ -35,7 +36,7 @@ PERIODS = {"week":"周线", "month":"月线", "quarter":"季线"}
 FAMILIES = {"impulse":"推动浪", "flat":"平台", "zigzag":"锯齿", "wxy":"联合 W–X–Y", "wxyxz":"联合 W–X–Y–X–Z",
             "contracting_triangle":"收敛三角形", "expanding_triangle":"扩散三角形", "leading_diagonal":"引导斜纹",
             "ending_diagonal":"终结斜纹"}
-TERMS = {"cross_frame":"跨周期结构","nested_support":"跨级路径印证","duration_conflict":"子浪时间失衡",
+TERMS = {"third_c":"第 3 浪与 C 浪辨别","cross_frame":"跨周期结构","nested_support":"跨级路径印证","duration_conflict":"子浪时间失衡",
          "peer_timing":"同级时间失衡","extra_links":"额外连接浪","price_time_fit":"价时比例拟合", "same_degree_balance":"同级比例均衡", "same_role_component_balance":"组合的同级平衡",
          "bounded_leg_prominence":"幅度饱和", "local_recency":"近端活跃度", "right_edge_buffer":"右侧确认缓冲",
          "soft_ceiling":"收盘确认罚分", "risk_decay":"连续预警扣分", "origin_extreme":"起点极值覆盖",
@@ -167,6 +168,26 @@ def relabel(row, bars, risk_ranks, observed, period, scale):
             "projection":projection(row,observed,bars,scale,period)}
 
 
+def continue_scenario(packet,previous):
+    # Carry state only over an adjacent session on the identical tape and policy.
+    if not previous:
+        return
+    keys=("source","symbol","period","scale","trial","adjust","conditions")
+    if (previous["file_sha256"]!=packet["file_sha256"] or
+            any(previous["request"].get(k)!=packet["request"].get(k) for k in keys)):
+        return
+    prev=previous["scenario"]
+    tape=packet["election"]
+    if tape["day"]==prev["day"] and previous["election"]==tape:
+        packet["scenario"]=prev
+        return
+    if tape["day"] not in packet["days"]:
+        return
+    i=packet["days"].index(tape["day"])
+    if i>0 and packet["days"][i-1]==prev["day"]:
+        packet["scenario"]=advance(prev,tape)
+
+
 class Research:
     def __init__(self, store):
         self.store = store
@@ -217,10 +238,13 @@ class Research:
         adjusted = aligned(observed,actions)
         local = choose(recursive_pool(unified_pool(bars, pool, saturation, scale), adjusted, scale), adjusted)
         levels,summary = forests(adjusted,known)
-        scored = rescore(attach(local,levels,period),enabled=())
+        preliminary = rescore(attach(local,levels,period),enabled=())
+        scored = evaluate(preliminary,adjusted,levels,period)
         result["frames"] = summary
         active = [row for row in scored if row["status"] == "ACTIVE"]
         ordered = ranked(active)
+        result["election"] = ballot(ordered,adjusted)
+        result["scenario"] = advance(None,result["election"])
         no_band = score_rank_map(active)
         result["ranking_version"] = VERSION
         result["engine"] = [relabel(row, bars, no_band, observed, period, scale) for row in ordered[:top]]
