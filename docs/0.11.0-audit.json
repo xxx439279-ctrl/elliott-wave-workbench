@@ -1,0 +1,469 @@
+{
+  "sha256": "880a727e25ffdb94b70f2a529fa51c536b356d45809816f4f155555008dfef49",
+  "development": {
+    "sse-2015-01-05": {
+      "previous": 3,
+      "selected": 1,
+      "winner_score": 84.4633754,
+      "other": "flat C",
+      "gap": 5.6426604,
+      "support": {
+        "mode": "nested",
+        "family": "zigzag",
+        "wave": "C",
+        "start": "2008-10-28",
+        "confidence": 0.8791796682528
+      },
+      "differences": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -3.779724,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -2.389344,
+        "shape_support": 0.0,
+        "segment_excursion": 0.0,
+        "flat_band": 0.001665,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.018267,
+        "nested_support": 8.791797,
+        "duration_conflict": 3.0,
+        "peer_timing": 0.0,
+        "extra_links": 0
+      },
+      "without": {
+        "nested_support": 3,
+        "duration_conflict": 1,
+        "peer_timing": 1,
+        "extra_links": 1
+      },
+      "worst": 1,
+      "first": 30,
+      "trials": 30
+    },
+    "sse-2015-04-29": {
+      "previous": 3,
+      "selected": 1,
+      "winner_score": 89.5202229,
+      "other": "flat C",
+      "gap": 7.8635883,
+      "support": {
+        "mode": "nested",
+        "family": "zigzag",
+        "wave": "C",
+        "start": "2008-10-28",
+        "confidence": 0.8787145479471999
+      },
+      "differences": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -1.048204,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.004937,
+        "shape_support": 0.0,
+        "segment_excursion": 0.0,
+        "flat_band": 0.001665,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.006133,
+        "nested_support": 8.787145,
+        "duration_conflict": 0.124178,
+        "peer_timing": 0.0,
+        "extra_links": 0
+      },
+      "without": {
+        "nested_support": 2,
+        "duration_conflict": 1,
+        "peer_timing": 1,
+        "extra_links": 1
+      },
+      "worst": 1,
+      "first": 30,
+      "trials": 30
+    },
+    "sse-2024-02-12": {
+      "previous": 3,
+      "selected": 1,
+      "winner_score": 81.7790831,
+      "other": "zigzag C",
+      "gap": 4.2848543,
+      "support": {
+        "mode": "component",
+        "family": "zigzag",
+        "wave": "C",
+        "start": "2019-01-04",
+        "confidence": 0.5113054394859999
+      },
+      "differences": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.067534,
+        "same_degree_balance": -0.027868,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0,
+        "shape_support": -0.379445,
+        "segment_excursion": 0.0,
+        "flat_band": -0.000555,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.380444,
+        "nested_support": 5.113054,
+        "duration_conflict": -0.733244,
+        "peer_timing": 0.0,
+        "extra_links": 0
+      },
+      "without": {
+        "nested_support": 3,
+        "duration_conflict": 1,
+        "peer_timing": 1,
+        "extra_links": 1
+      },
+      "worst": 1,
+      "first": 30,
+      "trials": 30
+    },
+    "szse-2014-08-16": {
+      "previous": 2,
+      "selected": 2,
+      "winner_score": 77.1570298,
+      "other": "wxy Y-C",
+      "gap": -0.0011155,
+      "support": null,
+      "differences": {
+        "origin_extreme": -0.378314,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.420715,
+        "same_degree_balance": -0.596214,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 2.484143,
+        "shape_support": 2.15882,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": -2.643061,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.023244,
+        "nested_support": 0.0,
+        "duration_conflict": 0.0,
+        "peer_timing": -0.629018,
+        "extra_links": 0
+      },
+      "without": {
+        "nested_support": 2,
+        "duration_conflict": 2,
+        "peer_timing": 4,
+        "extra_links": 2
+      },
+      "worst": 5,
+      "first": 0,
+      "trials": 30
+    },
+    "sse-2015-07-15": {
+      "previous": 2,
+      "selected": 1,
+      "winner_score": 77.9455289,
+      "other": "zigzag B",
+      "gap": 2.2156247,
+      "support": null,
+      "differences": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.648908,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0,
+        "shape_support": 0.0,
+        "segment_excursion": 0.0,
+        "flat_band": -0.0,
+        "missed_role_extrema": -0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.135467,
+        "nested_support": 0.0,
+        "duration_conflict": 3.0,
+        "peer_timing": 0.0,
+        "extra_links": 0
+      },
+      "without": {
+        "nested_support": 1,
+        "duration_conflict": 2,
+        "peer_timing": 1,
+        "extra_links": 1
+      },
+      "worst": 1,
+      "first": 30,
+      "trials": 30
+    }
+  },
+  "direction": {
+    "hits": {
+      "3": {
+        "selected": 3,
+        "previous": 2,
+        "classic": 3
+      },
+      "9": {
+        "selected": 6,
+        "previous": 7,
+        "classic": 4
+      }
+    },
+    "cases": [
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2020-03-31",
+        "month": 3,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "up",
+        "end": "2020-07-06"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2020-09-30",
+        "month": 9,
+        "selected": "down",
+        "previous": "up",
+        "classic": "down",
+        "actual": "up",
+        "end": "2021-01-06"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2021-03-31",
+        "month": 3,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "up",
+        "end": "2021-07-05"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2021-09-30",
+        "month": 9,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "down",
+        "end": "2022-01-05"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2022-03-31",
+        "month": 3,
+        "selected": "down",
+        "previous": "down",
+        "classic": null,
+        "actual": "up",
+        "end": "2022-07-06"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2022-09-30",
+        "month": 9,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "up",
+        "end": "2023-01-05"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2023-03-31",
+        "month": 3,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "down",
+        "end": "2023-07-06"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2023-09-30",
+        "month": 9,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "down",
+        "end": "2024-01-04"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2024-03-31",
+        "month": 3,
+        "selected": "up",
+        "previous": "up",
+        "classic": "up",
+        "actual": "down",
+        "end": "2024-07-04"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2024-09-30",
+        "month": 9,
+        "selected": "up",
+        "previous": "up",
+        "classic": "up",
+        "actual": "down",
+        "end": "2025-01-03"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2025-03-31",
+        "month": 3,
+        "selected": "up",
+        "previous": "down",
+        "classic": "up",
+        "actual": "up",
+        "end": "2025-07-03"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2025-09-30",
+        "month": 9,
+        "selected": "up",
+        "previous": "up",
+        "classic": null,
+        "actual": "up",
+        "end": "2026-01-07"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2020-03-31",
+        "month": 3,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "up",
+        "end": "2020-07-06"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2020-09-30",
+        "month": 9,
+        "selected": "up",
+        "previous": "up",
+        "classic": "down",
+        "actual": "up",
+        "end": "2021-01-06"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2021-03-31",
+        "month": 3,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "up",
+        "end": "2021-07-05"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2021-09-30",
+        "month": 9,
+        "selected": "down",
+        "previous": "down",
+        "classic": "up",
+        "actual": "up",
+        "end": "2022-01-05"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2022-03-31",
+        "month": 3,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "up",
+        "end": "2022-07-06"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2022-09-30",
+        "month": 9,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "up",
+        "end": "2023-01-05"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2023-03-31",
+        "month": 3,
+        "selected": "up",
+        "previous": "up",
+        "classic": "up",
+        "actual": "down",
+        "end": "2023-07-06"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2023-09-30",
+        "month": 9,
+        "selected": "down",
+        "previous": "down",
+        "classic": "down",
+        "actual": "down",
+        "end": "2024-01-04"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2024-03-31",
+        "month": 3,
+        "selected": "up",
+        "previous": "up",
+        "classic": "up",
+        "actual": "down",
+        "end": "2024-07-04"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2024-09-30",
+        "month": 9,
+        "selected": "up",
+        "previous": "up",
+        "classic": null,
+        "actual": "down",
+        "end": "2025-01-03"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2025-03-31",
+        "month": 3,
+        "selected": "up",
+        "previous": "up",
+        "classic": "up",
+        "actual": "up",
+        "end": "2025-07-03"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2025-09-30",
+        "month": 9,
+        "selected": "up",
+        "previous": "up",
+        "classic": null,
+        "actual": "up",
+        "end": "2026-01-07"
+      }
+    ]
+  }
+}

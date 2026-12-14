@@ -107,19 +107,19 @@ def verify_window(store, research, page, bridge_type):
             assert js("state.view.symbol==='000001.SH' && $('instrumentSymbol').textContent==='000001.SH' && candle.data().at(-1).high===2976.268")
             js("$('timeline').value=1000; $('timeline').dispatchEvent(new Event('input')); document.querySelector('[data-case=\"sse-2015-06-08-replay\"]').click()")
             ready("000001.SH","2015-06-08")
-            assert js("state.view.engine[11].risk_deduction>18.11 && state.view.engine[11].without_band_rank===1")
-            js("document.querySelectorAll('#candidates .candidate')[11].click(); document.querySelectorAll('#candidates input')[11].click(); document.querySelectorAll('#candidates input')[0].click()")
-            assert js("selected().rank===12 && $('targets').textContent.includes('18.12') && pairPlot.getOption().series[0].data.length>3")
+            assert js("state.view.engine[10].risk_deduction>18.11 && state.view.engine[10].without_band_rank===1")
+            js("document.querySelectorAll('#candidates .candidate')[10].click(); document.querySelectorAll('#candidates input')[10].click(); document.querySelectorAll('#candidates input')[0].click()")
+            assert js("selected().rank===11 && $('targets').textContent.includes('18.12') && pairPlot.getOption().series[0].data.length>3")
             assert js("pairPlot.getOption().series[0].data.every((d,i,a)=>!i||Math.abs(a[i-1].value)>=Math.abs(d.value))")
             js("document.querySelector('#dockTabs [data-value=play]').click(); $('track').click(); $('timeline').value=state.timeline.indexOf('2015-06-05'); $('timeline').dispatchEvent(new Event('input'))")
             ready("000001.SH","2015-06-05")
             js("$('playButton').click()")
             ready("000001.SH","2015-06-08")
             js("$('playButton').click()")
-            assert js("timelinePlot.getOption().series[1].data.includes(12) && timelinePlot.getOption().series[2].data.includes(1)")
+            assert js("timelinePlot.getOption().series[1].data.includes(11) && timelinePlot.getOption().series[2].data.includes(1)")
             js("$('referenceImport').click()")
             wait("state.manualRef?.[0].label==='QA 参考' && $('reference').checked","参考真值导入")
-            js("document.querySelectorAll('#candidates .candidate')[11].click(); $('line').click(); showInvalidation({point:{y:candle.priceToCoordinate(5100)}})")
+            js("document.querySelectorAll('#candidates .candidate')[10].click(); $('line').click(); showInvalidation({point:{y:candle.priceToCoordinate(5100)}})")
             wait("$('modal').open && $('modalTitle').textContent.includes('外挂')","图上外挂条件")
             js("$('modalBody').querySelector('input[type=number]').value='5100'; $('modalBody').querySelector('select').value='>'; $('modalOk').click()")
             wait("state.fittedId && state.view.hard_veto_events.some(e=>e.boundary.source==='desktop_manual' && e.event_day==='2015-06-08')","外挂失效响应")
@@ -131,7 +131,8 @@ def verify_window(store, research, page, bridge_type):
             wait("state.fittedId && state.view.request.source==='csv'","导入后自动拟合")
             case("sse-2015-04-29")
             ready("000001.SH","2015-04-29")
-            js("document.querySelectorAll('#candidates .candidate')[2].click()")
+            js("document.querySelectorAll('#candidates .candidate')[0].click()")
+            assert js("document.querySelector('.choice').textContent.includes('端点一致') && selected().rank===1")
             js("document.querySelectorAll('.waveTree > details > summary')[1].click()")
             assert js("document.querySelector('.waveTree details[open] details').textContent.includes('2009-08-04')")
             js("document.querySelector('.waveTree details[open] details summary').click()")
@@ -167,7 +168,7 @@ def verify_window(store, research, page, bridge_type):
                 assert not output["ghost"] and max(output["days"])=="2015-06-12"
             assert not blocked.is_set()
             result.update({"no_local_http_server":True,"no_network_sources_called":True,"quarter_high":2976.268,
-                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,12],"pairwise_order":True,"nested_expansion":True,
+                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,11],"pairwise_order":True,"nested_expansion":True,
                            "pit_playback":True,"reference_import":True,"chart_condition":True,"csv_mapping":True,"cross_source_alert":True,
                            "trial_and_reset":True,"seal_hashes":True,"ghost_isolation":True})
         except Exception as error:

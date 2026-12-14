@@ -223,6 +223,28 @@ function renderCandidates() {
     wrap.append(check,entry); items.append(wrap);
   }
 }
+function renderChoice(row) {
+  const rival=state.view.engine[row.rank===1?1:0];
+  const box=node('section','','waveTree choice');
+  box.append(node('strong','方案取舍'));
+  if(row.support){
+    const s=row.support;
+    box.append(node('div',`${s.mode==='nested'?'末浪细分':'末组结构'}与 ${s.start} 起的 ${s.family} ${s.wave} 端点一致 · +${fmt(row.score_terms.nested_support)}`));
+  }
+  if(row.score_terms.duration_conflict<0)box.append(node('div',`${row.timing.leg} 内同类子浪最长与最短相差 ${fmt(row.timing.ratio)} 倍`));
+  if(row.score_terms.peer_timing<0)box.append(node('div',`同级同向段时长比 ${fmt(row.timing.peer_ratio)} 倍`));
+  if(rival){
+    const gap=row.score-rival.score;
+    const margin=Math.abs(gap)<.01?gap.toFixed(5):plus(gap);
+    const diff=Object.entries(row.score_terms).map(([k,v])=>[k,v-rival.score_terms[k]]);
+    const signed=diff.sort((a,b)=>b[1]-a[1]);
+    box.append(node('div',`对比 #${rival.rank} ${rival.family_label} ${rival.wave} · ${margin} 分`));
+    if(Math.abs(gap)<1)box.append(node('strong','分差不足 1 分 · 保留两案'));
+    for(const [k,v] of [signed[0],signed.at(-1)])if(Math.abs(v)>=.005)
+      box.append(node('div',`${v>0?'优势':'劣势'} · ${state.view.terms[k]||k} ${plus(v)}`));
+  }
+  $('targets').append(box);
+}
 function renderTree(row) {
   const reason={pending:'等待方向确认',short:'日线不足',outside:'区间越界',limit:'已到深度上限',unresolved:'无合规细分'};
   const pattern={impulse:'五浪推动',flat:'平台',zigzag:'锯齿'};
@@ -247,6 +269,7 @@ function renderSelected() {
   const row=selected();$('targets').replaceChildren();$('selectedRank').textContent=row?`#${row.rank} · ${row.projection.stage}`:'';
   candle.applyOptions({autoscaleInfoProvider:forecastAutoscale});
   if(!row){draw();return;}
+  renderChoice(row);
   renderTree(row);
   for(const target of row.projection.targets) {
     const box=node('div','','target-row');

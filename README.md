@@ -1,4 +1,6 @@
-# 黄金波浪研究台 0.10.0
+# 黄金波浪研究台 0.11.0
+
+[多方案取舍与消融验证](docs/0.11.0-selection.md) · [Windows 研究预览版](https://github.com/xxx439279-ctrl/elliott-wave-workbench/releases/tag/v0.11.0)
 
 [递归子浪、评分和独立复验](docs/0.10.0-recursion.md) · [Windows x64](https://github.com/xxx439279-ctrl/elliott-wave-workbench/releases/tag/v0.10.0)
 
