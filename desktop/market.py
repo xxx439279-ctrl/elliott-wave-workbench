@@ -16,6 +16,7 @@ import sqlite3
 import struct
 import threading
 
+import equity
 from catalog import Instrument, SOURCES, SYMBOLS, describe
 from elliott_wave.engine.pit_market import Adjustment, Session, load_adjustments
 from elliott_wave.engine.reference_cases import MARKET_TZ
@@ -317,6 +318,7 @@ class Series:
     origin: str
     basis: str = "index_raw"
     notes: str = ""
+    ledger: tuple = ()
 
     def sessions(self, days):
         return tuple(Session(datetime.combine(day, time(9, 30), MARKET_TZ), *self.rows[day],
@@ -336,6 +338,7 @@ class MarketStore:
             db.execute("""CREATE TABLE IF NOT EXISTS history (
                 source TEXT, symbol TEXT, csv BLOB, sha TEXT, origin TEXT, label TEXT, basis TEXT,
                 PRIMARY KEY(source,symbol))""")
+            db.execute("CREATE TABLE IF NOT EXISTS equity_cache (symbol TEXT PRIMARY KEY, csv BLOB, events TEXT, sha TEXT)")
             db.execute("CREATE TABLE IF NOT EXISTS actions (symbol TEXT PRIMARY KEY, ledger TEXT NOT NULL)")
 
     def _connect(self):
@@ -364,6 +367,16 @@ class MarketStore:
 
     def load(self, source, symbol, case_id=None):
         instrument = self.instruments()[symbol]
+        if source=="equity":
+            with closing(self._connect()) as db:
+                saved=db.execute("SELECT csv,events,sha FROM equity_cache WHERE symbol=?",(symbol,)).fetchone()
+            if not saved:
+                raise ValueError("请先同步个股日线及复权因子。")
+            data,events,fingerprint=saved
+            if digest(data+events.encode())!=fingerprint:
+                raise ValueError("个股行情或因子校验失败")
+            return Series(instrument,source,parse_csv(data),fingerprint,"新浪日线与后复权因子","equity_raw",
+                          ledger=equity.decode(json.loads(events)))
         if source == "archive":
             if case_id:
                 case = self.archives["cases"][case_id]
@@ -433,6 +446,17 @@ class MarketStore:
     def sync(self, source, symbol, *, full=False):
         instrument = self.instruments()[symbol]
         code = instrument.codes.get(source)
+        if code and source=="equity":
+            with self.sync_lock:
+                end=last_trading_bound(instrument)
+                prices,factors=equity.download(code,end)
+                rows={d:v for d,v in normalized(prices).items() if d<=end}
+                data=csv_bytes(rows)
+                events=json.dumps(equity.ledger(factors,rows))
+                with closing(self._connect()) as db,db:
+                    db.execute("INSERT OR REPLACE INTO equity_cache VALUES (?,?,?,?)",
+                               (symbol,data,events,digest(data+events.encode())))
+                return self.load(source,symbol)
         if not code or source not in ONLINE:
             raise ValueError("该标的没有此在线适配器。")
         with self.sync_lock:

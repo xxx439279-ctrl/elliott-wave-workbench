@@ -9,3 +9,7 @@
 .waveTree summary:hover,.waveTree details[open]>summary{color:#75dfd2}
 .waveTree details details{border-left:1px solid #385361;padding-left:6px}
 .waveTree details div{color:#a8bbcf;font-variant-numeric:tabular-nums}
+
+.caseHistory{max-height:55vh;overflow:auto;overflow-wrap:anywhere;color:#c8daeb}
+.caseHistory summary{padding:8px 3px;cursor:pointer;border-bottom:1px solid #364961}
+.caseHistory p{line-height:1.6;margin:5px 8px}

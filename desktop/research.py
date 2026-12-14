@@ -25,7 +25,9 @@ from elliott_wave.engine.pit_market import aggregate, cutoff_time, freeze_sessio
 from elliott_wave.engine.pit_policy import AuthorVeto, retracement_level
 from ranking import ranked, unified_pool
 from subdivision import recursive_pool
-from selection import VERSION, choose
+from selection import choose
+from forest import VERSION, attach, forests, rescore
+from equity import aligned
 from elliott_wave.engine.pit_upgrade import read_policy
 
 
@@ -33,7 +35,7 @@ PERIODS = {"week":"周线", "month":"月线", "quarter":"季线"}
 FAMILIES = {"impulse":"推动浪", "flat":"平台", "zigzag":"锯齿", "wxy":"联合 W–X–Y", "wxyxz":"联合 W–X–Y–X–Z",
             "contracting_triangle":"收敛三角形", "expanding_triangle":"扩散三角形", "leading_diagonal":"引导斜纹",
             "ending_diagonal":"终结斜纹"}
-TERMS = {"nested_support":"跨级路径印证","duration_conflict":"子浪时间失衡",
+TERMS = {"cross_frame":"跨周期结构","nested_support":"跨级路径印证","duration_conflict":"子浪时间失衡",
          "peer_timing":"同级时间失衡","extra_links":"额外连接浪","price_time_fit":"价时比例拟合", "same_degree_balance":"同级比例均衡", "same_role_component_balance":"组合的同级平衡",
          "bounded_leg_prominence":"幅度饱和", "local_recency":"近端活跃度", "right_edge_buffer":"右侧确认缓冲",
          "soft_ceiling":"收盘确认罚分", "risk_decay":"连续预警扣分", "origin_extreme":"起点极值覆盖",
@@ -194,7 +196,7 @@ class Research:
             raise ValueError("起点偏移须是非负交易日数。")
         left=bisect_right(days,nonpositive[-1]) if nonpositive else 0
         daily=series.sessions(days[left+bump:])
-        ledger=store.adjustments(symbol) if request.get("adjust") else ()
+        ledger=series.ledger or (store.adjustments(symbol) if request.get("adjust") else ())
         observed,actions=freeze_sessions(daily,known,series.basis,ledger)
         bars=aggregate(observed,period,known,actions)
         if len(bars)<8:
@@ -212,7 +214,11 @@ class Research:
         if not 1<=top<=25:
             raise ValueError("候选数量须为 1–25。")
         result,layers,pool=trace_engine(bars,observed,actions,top,policy,symbol,known,vetoes)
-        scored = choose(recursive_pool(unified_pool(bars, pool, saturation, scale), observed, scale), observed)
+        adjusted = aligned(observed,actions)
+        local = choose(recursive_pool(unified_pool(bars, pool, saturation, scale), adjusted, scale), adjusted)
+        levels,summary = forests(adjusted,known)
+        scored = rescore(attach(local,levels,period),enabled=())
+        result["frames"] = summary
         active = [row for row in scored if row["status"] == "ACTIVE"]
         ordered = ranked(active)
         no_band = score_rank_map(active)

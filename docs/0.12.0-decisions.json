@@ -1,0 +1,1387 @@
+{
+  "records": [
+    {
+      "id": "szse-2014-08-16",
+      "author": "滴水003",
+      "symbol": "399001.SZ",
+      "published": "2014-08-16",
+      "scope": "anchors",
+      "previous_id": null,
+      "observation": {
+        "main": {
+          "families": [
+            "contracting_triangle"
+          ],
+          "wave": "post-E",
+          "direction": "up",
+          "context_start": "2009-08-05"
+        },
+        "anchors": [
+          {
+            "label": "0",
+            "date": "2009-08-05",
+            "kind": "high",
+            "price": 13943.443
+          },
+          {
+            "label": "A",
+            "date": "2010-07-02",
+            "kind": "low",
+            "price": 8945.204
+          },
+          {
+            "label": "B",
+            "date": "2010-11-11",
+            "kind": "high",
+            "price": 13936.88
+          },
+          {
+            "label": "C",
+            "date": "2012-01-06",
+            "kind": "low",
+            "price": 8486.576
+          },
+          {
+            "label": "D",
+            "date": "2013-02-08",
+            "kind": "high",
+            "price": 10057.972
+          },
+          {
+            "label": "E",
+            "date": "2014-03-21",
+            "kind": "low",
+            "price": 6959.249
+          }
+        ],
+        "alternatives": [],
+        "tentative_anchors": [],
+        "invalidation": null,
+        "sources": [
+          "https://tieba.baidu.com/p/3235442958?pid=55791290758#55791290758",
+          "https://imgsrc.baidu.com/forum/pic/item/f2828f8ba61ea8d3b0c0d422940a304e241f58aa.jpg"
+        ],
+        "note": "深证成指月线原图有 A–E、收敛边界与向上虚拟路径。原图无完整横轴日期，端点按形状与月箱顺序定位。2014 年 8 月 18 日作者回帖讨论形态倾斜，后者不作为 8 月 16 日的标签输入。",
+        "last": "2014-08-15",
+        "through": "2026-12-02",
+        "period": "month",
+        "market": "16cbf07861c418d6df51b626fde51456bc3fe0c51f5de59bca9f075673bf4abe"
+      },
+      "outcome": {
+        "end": "2014-11-20",
+        "change": 0.027975561238846147
+      }
+    },
+    {
+      "id": "sse-2014-09-03",
+      "author": "滴水003",
+      "symbol": "000001.SH",
+      "published": "2014-09-03",
+      "scope": "direction",
+      "previous_id": null,
+      "observation": {
+        "main": {
+          "families": [],
+          "wave": "unspecified",
+          "direction": "up",
+          "context_start": null
+        },
+        "anchors": [
+          {
+            "label": "1849低点",
+            "date": "2013-06-25",
+            "kind": "low",
+            "price": 1849.653
+          },
+          {
+            "label": "2270前高",
+            "date": "2013-09-12",
+            "kind": "high",
+            "price": 2270.268
+          }
+        ],
+        "alternatives": [],
+        "tentative_anchors": [],
+        "invalidation": null,
+        "sources": [
+          "https://tieba.baidu.com/p/3235442958?pid=56863288506#56863288506"
+        ],
+        "note": "作者将上证突破 2270 解读为较大周期高点与低点抬升，讨论者持反弹观点。作者说短期已接近通道上轨。没有明示当前浪位，故只评分大方向。原帖提到的同日已越线信息不能从盘前冻结日线取得。",
+        "last": "2014-09-02",
+        "through": "2026-03-31",
+        "period": "month",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2014-12-08",
+        "change": 0.3328317253930415
+      }
+    },
+    {
+      "id": "sse-2015-01-05",
+      "author": "滴水003",
+      "symbol": "000001.SH",
+      "published": "2015-01-05",
+      "scope": "anchors",
+      "previous_id": "sse-2014-09-03",
+      "observation": {
+        "main": {
+          "families": [
+            "zigzag"
+          ],
+          "wave": "B",
+          "direction": "up",
+          "context_start": "2007-10-16"
+        },
+        "anchors": [
+          {
+            "label": "大 A 起点",
+            "date": "2007-10-16",
+            "price": 6124.04,
+            "kind": "high"
+          },
+          {
+            "label": "大 A 终点／大 B 起点",
+            "date": "2008-10-28",
+            "price": 1664.93,
+            "kind": "low"
+          },
+          {
+            "label": "大 B 首次反弹高点",
+            "date": "2009-08-04",
+            "price": 3478.01,
+            "kind": "high"
+          }
+        ],
+        "alternatives": [],
+        "invalidation": null,
+        "sources": [
+          "https://tieba.baidu.com/p/3235442958?pid=62607696085#62607696085"
+        ],
+        "no_alternative": "作者给的是多个目标位，没有给同级别替代数浪。",
+        "no_level": "5000 是估计极限幅度，5100 的条件到 4 月才明确。",
+        "target_levels": [
+          3800,
+          3900,
+          4600,
+          5000
+        ],
+        "last": "2014-12-31",
+        "through": "2026-03-31",
+        "period": "month",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2015-04-09",
+        "change": 0.22347115337945644
+      }
+    },
+    {
+      "id": "sse-2015-04-29",
+      "author": "滴水003",
+      "symbol": "000001.SH",
+      "published": "2015-04-29",
+      "scope": "anchors",
+      "previous_id": "sse-2015-01-05",
+      "observation": {
+        "main": {
+          "families": [
+            "zigzag"
+          ],
+          "wave": "B",
+          "direction": "up",
+          "context_start": "2007-10-16"
+        },
+        "anchors": [
+          {
+            "label": "大 A 起点",
+            "date": "2007-10-16",
+            "price": 6124.04,
+            "kind": "high"
+          },
+          {
+            "label": "大 A 终点／大 B 起点",
+            "date": "2008-10-28",
+            "price": 1664.93,
+            "kind": "low"
+          },
+          {
+            "label": "大 B 首次反弹高点",
+            "date": "2009-08-04",
+            "price": 3478.01,
+            "kind": "high"
+          }
+        ],
+        "alternatives": [],
+        "invalidation": {
+          "price": 5100,
+          "operator": ">",
+          "basis": "extreme",
+          "source": "https://tieba.baidu.com/p/3235442958?pid=67681282070#67681282070",
+          "scope": "author_preferred_zigzag",
+          "basis_note": "原帖未要求收盘确认，主检验严格越线，收盘越线另列。"
+        },
+        "sources": [
+          "https://tieba.baidu.com/p/3235442958?pid=67681282070#67681282070",
+          "https://tieba.baidu.com/p/3235442958?pid=67680524409#67680524409",
+          "https://tieba.baidu.com/p/3235442958?pid=62607696085#62607696085"
+        ],
+        "no_alternative": "当天未找到作者明示的替代主浪，提前启动 C 来自跟帖者。跟帖写 1644，既有图和 1 月正文使用 1664，保留原帖差异。",
+        "third_party_alternatives": [
+          {
+            "wave": "C",
+            "direction": "down",
+            "speaker": "wuqi1157",
+            "authored": false
+          }
+        ],
+        "target_levels": [
+          4996,
+          5009
+        ],
+        "last": "2015-04-28",
+        "through": "2026-03-31",
+        "period": "month",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2015-07-28",
+        "change": -0.18167424933788934,
+        "breach": "2015-06-08"
+      }
+    },
+    {
+      "id": "sse-2015-07-15",
+      "author": "滴水003",
+      "symbol": "000001.SH",
+      "published": "2015-07-15",
+      "scope": "tentative",
+      "previous_id": "sse-2015-04-29",
+      "observation": {
+        "main": {
+          "families": [
+            "zigzag"
+          ],
+          "wave": "C",
+          "direction": "down",
+          "context_start": "2007-10-16"
+        },
+        "anchors": [
+          {
+            "label": "大A起点",
+            "date": "2007-10-16",
+            "kind": "high",
+            "price": 6124.044
+          },
+          {
+            "label": "大A终点",
+            "date": "2008-10-28",
+            "kind": "low",
+            "price": 1664.925
+          }
+        ],
+        "alternatives": [],
+        "tentative_anchors": [
+          {
+            "label": "B候选终点",
+            "date": "2015-06-12",
+            "kind": "high",
+            "price": 5178.191
+          }
+        ],
+        "invalidation": null,
+        "sources": [
+          "https://tieba.baidu.com/p/3235442958?pid=71460143952#71460143952"
+        ],
+        "note": "原楼日期为 7 月 13 日，作者说行情初呈大 C 下跌特征的楼中楼发于 7 月 15 日，并强调仍需后续确认。5178 用于匹配当时已经出现的潜在 B 终点，属暂定点，不与成熟硬标签混合解读。",
+        "last": "2015-07-14",
+        "through": "2026-03-31",
+        "period": "month",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2015-10-20",
+        "change": -0.12719038182570108
+      }
+    },
+    {
+      "id": "sse-2016-02-20",
+      "author": "滴水003",
+      "symbol": "000001.SH",
+      "published": "2016-02-20",
+      "scope": "proxy",
+      "previous_id": "sse-2015-07-15",
+      "observation": {
+        "main": {
+          "families": [
+            "wxy"
+          ],
+          "wave": "Y-C",
+          "direction": "down",
+          "context_start": "2015-06-12",
+          "mapping": "proxy_small_C_terminal_leg"
+        },
+        "anchors": [
+          {
+            "label": "大 A 起点",
+            "date": "2007-10-16",
+            "price": 6124.04,
+            "kind": "high"
+          },
+          {
+            "label": "大 A 终点／大 B 起点",
+            "date": "2008-10-28",
+            "price": 1664.93,
+            "kind": "low"
+          },
+          {
+            "label": "5178，后续下跌起点",
+            "date": "2015-06-12",
+            "price": 5178.19,
+            "kind": "high"
+          }
+        ],
+        "alternatives": [
+          {
+            "families": [
+              "zigzag"
+            ],
+            "wave": "C",
+            "direction": "down",
+            "context_start": "2007-10-16",
+            "id": "大C"
+          },
+          {
+            "families": [
+              "wxy",
+              "wxyxz"
+            ],
+            "wave": "X",
+            "direction": "down",
+            "context_start": null,
+            "id": "大型组合连接X"
+          }
+        ],
+        "invalidation": {
+          "price": 1664,
+          "operator": "<",
+          "basis": "extreme",
+          "source": "https://tieba.baidu.com/p/3235442958?pid=84333409986#84333409986",
+          "scope": "author_small_C_scenario",
+          "basis_note": "原帖未要求收盘确认，主检验严格越线，收盘越线另列。"
+        },
+        "sources": [
+          "https://tieba.baidu.com/p/3235442958?pid=84326449799#84326449799",
+          "https://tieba.baidu.com/p/3235442958?pid=84325960975#84325960975",
+          "https://tieba.baidu.com/p/3235442958?pid=84333409986#84333409986"
+        ],
+        "anchor_note": "1664 和 5178 为作者讨论的父浪边界，月线口径为研究映射。小 C 暂以双重三终段 Y-C 作为可计算代理，严格汇总单列。",
+        "target_ranges": {
+          "small_C": [
+            2000,
+            2200
+          ],
+          "large_C": [
+            1450,
+            1600
+          ]
+        },
+        "last": "2016-02-19",
+        "through": "2026-03-31",
+        "period": "month",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2016-05-20",
+        "change": -0.0120761351053017
+      }
+    },
+    {
+      "id": "szse-2024-02-03",
+      "author": "滴水003",
+      "symbol": "399001.SZ",
+      "published": "2024-02-03",
+      "scope": "parent",
+      "previous_id": "szse-2014-08-16",
+      "observation": {
+        "main": {
+          "families": [
+            "contracting_triangle",
+            "expanding_triangle"
+          ],
+          "wave": "post-E",
+          "direction": "down",
+          "context_start": null
+        },
+        "anchors": [
+          {
+            "label": "16293父运动起点",
+            "date": "2021-02-18",
+            "kind": "high",
+            "price": 16293.088
+          }
+        ],
+        "alternatives": [],
+        "tentative_anchors": [
+          {
+            "label": "当前下跌段已出现的低点",
+            "date": "2024-02-02",
+            "kind": "low",
+            "price": 7840.621
+          }
+        ],
+        "invalidation": null,
+        "sources": [
+          "https://tieba.baidu.com/p/8881742079?pid=149726234779#149726234779",
+          "https://tieba.baidu.com/p/8881742079?pid=149722492327#149722492327",
+          "https://tieba.baidu.com/p/8881742079?pid=149711531149#149711531149"
+        ],
+        "note": "作者以 2023 年 8 月附近三角形为条件，判断其后至 2024 年 2 月为该级别最后一段，保留三浪或五浪内部划法。周线和 post-E 为研究归一。7840 是未确认终点，原帖允许离极限尚有距离，按已见参考点另记。",
+        "last": "2024-02-02",
+        "through": "2026-12-02",
+        "period": "week",
+        "market": "16cbf07861c418d6df51b626fde51456bc3fe0c51f5de59bca9f075673bf4abe"
+      },
+      "outcome": {
+        "end": "2024-05-16",
+        "change": 0.19220447442983457
+      }
+    },
+    {
+      "id": "sse-2024-02-12",
+      "author": "滴水003",
+      "symbol": "000001.SH",
+      "published": "2024-02-12",
+      "scope": "anchors",
+      "previous_id": "sse-2016-02-20",
+      "observation": {
+        "main": {
+          "families": [
+            "wxy"
+          ],
+          "wave": "Y-C",
+          "direction": "up",
+          "context_start": "2008-10-28",
+          "components": [
+            "flat",
+            "zigzag",
+            "flat"
+          ]
+        },
+        "anchors": [
+          {
+            "label": "0",
+            "date": "2008-10-28",
+            "price": 1664.93,
+            "kind": "low"
+          },
+          {
+            "label": "W-A",
+            "date": "2009-08-04",
+            "price": 3478.01,
+            "kind": "high"
+          },
+          {
+            "label": "W-B",
+            "date": "2013-06-25",
+            "price": 1849.65,
+            "kind": "low"
+          },
+          {
+            "label": "W-C",
+            "date": "2015-06-12",
+            "price": 5178.19,
+            "kind": "high"
+          },
+          {
+            "label": "X-A",
+            "date": "2016-01-27",
+            "price": 2638.3,
+            "kind": "low"
+          },
+          {
+            "label": "X-B",
+            "date": "2018-01-29",
+            "price": 3587.03,
+            "kind": "high"
+          },
+          {
+            "label": "X-C",
+            "date": "2019-01-04",
+            "price": 2440.91,
+            "kind": "low"
+          },
+          {
+            "label": "Y-A",
+            "date": "2021-02-18",
+            "price": 3731.69,
+            "kind": "high"
+          },
+          {
+            "label": "Y-B",
+            "date": "2024-02-05",
+            "price": 2635.09,
+            "kind": "low"
+          }
+        ],
+        "alternatives": [
+          {
+            "families": [
+              "wxyxz"
+            ],
+            "wave": "Y-C",
+            "direction": "up",
+            "context_start": "2008-10-28",
+            "id": "图中小概率三重三"
+          }
+        ],
+        "invalidation": null,
+        "sources": [
+          "https://tieba.baidu.com/p/8881742079?pid=149769441638#149769441638",
+          "https://tieba.baidu.com/p/8881742079?pn=2&see_lz=1"
+        ],
+        "anchor_note": "按原图标记与日线极值定位。季线是由图中 X 大约 44 个月跨约 14～15 根蜡烛推定。",
+        "no_level": "图中 Y-B 为历史端点，无数值失效声明。后续回复中谈到 Y-C 完成后可能出现大 C 或 XX，日期晚于本截面。",
+        "last": "2024-02-08",
+        "through": "2026-03-31",
+        "period": "quarter",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2024-05-22",
+        "change": 0.10210987601464527
+      }
+    },
+    {
+      "id": "sse-2024-06-24",
+      "author": "滴水003",
+      "symbol": "000001.SH",
+      "published": "2024-06-24",
+      "scope": "boundary",
+      "previous_id": "sse-2024-02-12",
+      "observation": {
+        "main": null,
+        "anchors": [
+          {
+            "label": "0",
+            "date": "2008-10-28",
+            "price": 1664.93,
+            "kind": "low"
+          },
+          {
+            "label": "W-A",
+            "date": "2009-08-04",
+            "price": 3478.01,
+            "kind": "high"
+          },
+          {
+            "label": "W-B",
+            "date": "2013-06-25",
+            "price": 1849.65,
+            "kind": "low"
+          },
+          {
+            "label": "W-C",
+            "date": "2015-06-12",
+            "price": 5178.19,
+            "kind": "high"
+          },
+          {
+            "label": "X-A",
+            "date": "2016-01-27",
+            "price": 2638.3,
+            "kind": "low"
+          },
+          {
+            "label": "X-B",
+            "date": "2018-01-29",
+            "price": 3587.03,
+            "kind": "high"
+          },
+          {
+            "label": "X-C",
+            "date": "2019-01-04",
+            "price": 2440.91,
+            "kind": "low"
+          },
+          {
+            "label": "Y-A",
+            "date": "2021-02-18",
+            "price": 3731.69,
+            "kind": "high"
+          },
+          {
+            "label": "Y-B",
+            "date": "2024-02-05",
+            "price": 2635.09,
+            "kind": "low"
+          }
+        ],
+        "alternatives": [],
+        "invalidation": {
+          "price": 2440,
+          "operator": "<",
+          "basis": "extreme",
+          "source": "https://tieba.baidu.com/p/8881742079?pid=150335942593#150335942593",
+          "scope": "author_preferred_non_break_scenario",
+          "basis_note": "原帖未要求收盘确认，主检验严格越线，收盘越线另列。"
+        },
+        "sources": [
+          "https://tieba.baidu.com/p/8881742079?pid=150335942593#150335942593",
+          "https://tieba.baidu.com/p/8881742079?pid=149769441638#149769441638"
+        ],
+        "no_alternative": "作者明确表示跌破后暂不能识别浪型。6 月这条答复只给判断边界，未重述当下浪位。2 月原图端点作为当时已公开的历史参照，不计为本条新发的预测。",
+        "last": "2024-06-21",
+        "through": "2026-03-31",
+        "period": "week",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2024-09-20",
+        "change": -0.08716209860920343
+      }
+    },
+    {
+      "id": "sse-yhx-2024-12-28",
+      "author": "喻红星",
+      "symbol": "000001.SH",
+      "published": "2024-12-28",
+      "scope": "rounded",
+      "previous_id": null,
+      "observation": {
+        "main": {
+          "families": [
+            "impulse"
+          ],
+          "wave": "3",
+          "direction": "up",
+          "context_start": "2019-01-04"
+        },
+        "anchors": [
+          {
+            "date": "2019-01-04",
+            "kind": "low",
+            "price": 2440
+          },
+          {
+            "date": "2021-02-18",
+            "kind": "high",
+            "price": 3731
+          },
+          {
+            "date": "2024-02-05",
+            "kind": "low",
+            "price": 2635
+          }
+        ],
+        "sources": [
+          "https://finance.sina.com.cn/stock/roll/2024-12-28/doc-inecaqxx3892795.shtml"
+        ],
+        "note": "原文以年份与整数点位描述，日期由归档日线定位。周期为研究映射，不能按分币精度打分。",
+        "last": "2024-12-27",
+        "through": "2026-03-31",
+        "period": "month",
+        "market": "4a70515b44df8efdf1d3d731ccfe78e983f952641ac988330d5174b8e6780254"
+      },
+      "outcome": {
+        "end": "2025-04-07",
+        "change": -0.08928038887787626
+      }
+    }
+  ],
+  "experiments": {
+    "szse-2014-08-16": {
+      "previous": 2,
+      "production": 1,
+      "all_features": 4,
+      "shadow": 1,
+      "prior_pairs": 0,
+      "single": {
+        "third_expansion": 1,
+        "fifth_divergence": 1,
+        "alternation": 2,
+        "b_retracement": 2,
+        "c_drive": 3,
+        "contraction": 1
+      },
+      "first_place": [
+        "contracting_triangle post-E"
+      ]
+    },
+    "sse-2015-01-05": {
+      "previous": 1,
+      "production": 1,
+      "all_features": 1,
+      "shadow": 1,
+      "prior_pairs": 5,
+      "single": {
+        "third_expansion": 1,
+        "fifth_divergence": 1,
+        "alternation": 1,
+        "b_retracement": 1,
+        "c_drive": 1,
+        "contraction": 1
+      },
+      "first_place": [
+        "zigzag B"
+      ]
+    },
+    "sse-2015-04-29": {
+      "previous": 1,
+      "production": 1,
+      "all_features": 1,
+      "shadow": 1,
+      "prior_pairs": 10,
+      "single": {
+        "third_expansion": 1,
+        "fifth_divergence": 1,
+        "alternation": 1,
+        "b_retracement": 1,
+        "c_drive": 1,
+        "contraction": 1
+      },
+      "first_place": [
+        "zigzag B"
+      ]
+    },
+    "sse-2015-07-15": {
+      "previous": 1,
+      "production": 1,
+      "all_features": 1,
+      "shadow": 1,
+      "prior_pairs": 15,
+      "single": {
+        "third_expansion": 1,
+        "fifth_divergence": 1,
+        "alternation": 1,
+        "b_retracement": 1,
+        "c_drive": 1,
+        "contraction": 1
+      },
+      "first_place": [
+        "zigzag C"
+      ]
+    },
+    "sse-2024-02-12": {
+      "previous": 1,
+      "production": 1,
+      "all_features": 1,
+      "shadow": 1,
+      "prior_pairs": 15,
+      "single": {
+        "third_expansion": 1,
+        "fifth_divergence": 1,
+        "alternation": 1,
+        "b_retracement": 1,
+        "c_drive": 1,
+        "contraction": 1
+      },
+      "first_place": [
+        "wxy Y-C"
+      ]
+    },
+    "sse-yhx-2024-12-28": {
+      "previous": 1,
+      "production": 1,
+      "all_features": 1,
+      "shadow": 1,
+      "prior_pairs": 20,
+      "single": {
+        "third_expansion": 1,
+        "fifth_divergence": 1,
+        "alternation": 1,
+        "b_retracement": 1,
+        "c_drive": 1,
+        "contraction": 1
+      },
+      "first_place": [
+        "impulse 3",
+        "zigzag C"
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "case": "szse-2014-08-16",
+      "preferred": "contracting_triangle",
+      "other": "contracting_triangle",
+      "other_rank": 2,
+      "diff": {
+        "origin_extreme": -0.036971617141741575,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.001704411432409625,
+        "same_degree_balance": -0.058266354498189954,
+        "bounded_leg_prominence": 0.07942150129692727,
+        "local_recency": 0.0,
+        "shape_support": 0.2923601026636253,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": -0.26430613289075433,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.028333333333333335,
+        "nested_support": 0.0,
+        "duration_conflict": 0.0,
+        "peer_timing": 0.040492965112424575,
+        "extra_links": 0.0,
+        "cross_frame": -0.013623258521500203
+      }
+    },
+    {
+      "case": "szse-2014-08-16",
+      "preferred": "contracting_triangle",
+      "other": "contracting_triangle",
+      "other_rank": 3,
+      "diff": {
+        "origin_extreme": -0.036971617141741575,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.02578160902368798,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0,
+        "shape_support": 0.02407578251915926,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.0017333333333333506,
+        "nested_support": 0.0,
+        "duration_conflict": 0.010246282870291713,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": -0.01142377539035977
+      }
+    },
+    {
+      "case": "szse-2014-08-16",
+      "preferred": "contracting_triangle",
+      "other": "wxy",
+      "other_rank": 4,
+      "diff": {
+        "origin_extreme": -0.036971617141741575,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.04111533259614575,
+        "same_degree_balance": -0.058266354498189954,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.24276848660589298,
+        "shape_support": 0.21097554621262174,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": -0.26430613289075433,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.0023244444444444345,
+        "nested_support": 0.0,
+        "duration_conflict": 0.0,
+        "peer_timing": -0.06290176807990919,
+        "extra_links": 0.0,
+        "cross_frame": 0.030793774386367045
+      }
+    },
+    {
+      "case": "szse-2014-08-16",
+      "preferred": "contracting_triangle",
+      "other": "contracting_triangle",
+      "other_rank": 5,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.3673363463592463,
+        "same_degree_balance": -0.04217814132453912,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0,
+        "shape_support": 0.05475758293289551,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": -0.26430613289075433,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.020000000000000004,
+        "nested_support": 0.0,
+        "duration_conflict": 0.0,
+        "peer_timing": -0.04330974708238349,
+        "extra_links": 0.0,
+        "cross_frame": -0.004924295984929591
+      }
+    },
+    {
+      "case": "szse-2014-08-16",
+      "preferred": "contracting_triangle",
+      "other": "contracting_triangle",
+      "other_rank": 6,
+      "diff": {
+        "origin_extreme": -0.036971617141741575,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.12324199213415599,
+        "price_time_fit": -0.0665447588796193,
+        "same_degree_balance": -0.058266354498189954,
+        "bounded_leg_prominence": 0.07942150129692727,
+        "local_recency": 0.0,
+        "shape_support": 0.28327748409451925,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": -0.26430613289075433,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.02766666666666666,
+        "nested_support": 0.0,
+        "duration_conflict": 0.0,
+        "peer_timing": 0.0023059015780601266,
+        "extra_links": 0.0,
+        "cross_frame": 0.02041139931548923
+      }
+    },
+    {
+      "case": "sse-2015-01-05",
+      "preferred": "zigzag",
+      "other": "flat",
+      "other_rank": 2,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.3693820777907959,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.23350411032340895,
+        "shape_support": 0.0,
+        "segment_excursion": 0.0,
+        "flat_band": 0.00016646952463655076,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.0018267000000000144,
+        "nested_support": 0.8791796682528,
+        "duration_conflict": 0.3,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.005843265881066401
+      }
+    },
+    {
+      "case": "sse-2015-01-05",
+      "preferred": "zigzag",
+      "other": "zigzag",
+      "other_rank": 3,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.33953230161720227,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.23350411032340895,
+        "shape_support": 0.0,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.008413366666666672,
+        "nested_support": 0.8791796682528,
+        "duration_conflict": 0.3,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.06367896454571784
+      }
+    },
+    {
+      "case": "sse-2015-01-05",
+      "preferred": "zigzag",
+      "other": "zigzag",
+      "other_rank": 4,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.15457252650160558,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.23343271865961807,
+        "shape_support": 0.0,
+        "segment_excursion": 0.8295203334867403,
+        "flat_band": 0.0,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.0665467,
+        "nested_support": 0.8791796682528,
+        "duration_conflict": 0.12940912924769618,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.1113578066956733
+      }
+    },
+    {
+      "case": "sse-2015-01-05",
+      "preferred": "zigzag",
+      "other": "flat",
+      "other_rank": 5,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.0004698848880424489,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.23343271865961807,
+        "shape_support": 0.0,
+        "segment_excursion": 0.8295203334867403,
+        "flat_band": 0.23379573125691072,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.05996003333333333,
+        "nested_support": 0.8791796682528,
+        "duration_conflict": 0.12940912924769618,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.05352210803102188
+      }
+    },
+    {
+      "case": "sse-2015-01-05",
+      "preferred": "zigzag",
+      "other": "zigzag",
+      "other_rank": 6,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 1.0495003861909384,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.14428962403035328,
+        "same_degree_balance": 0.28228300786322535,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.23350411032340895,
+        "shape_support": 0.0,
+        "segment_excursion": 1.2,
+        "flat_band": 0.0,
+        "missed_role_extrema": 1.2,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.12369336666666667,
+        "nested_support": 0.8791796682528,
+        "duration_conflict": 0.3,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.1113578066956733
+      }
+    },
+    {
+      "case": "sse-2015-04-29",
+      "preferred": "zigzag",
+      "other": "flat",
+      "other_rank": 2,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.10243815312316507,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0004825223134683476,
+        "shape_support": 0.0,
+        "segment_excursion": 0.0,
+        "flat_band": 0.00016646952463655076,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.0006133000000000111,
+        "nested_support": 0.8787145479471998,
+        "duration_conflict": 0.012417805547467521,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.005843265881066401
+      }
+    },
+    {
+      "case": "sse-2015-04-29",
+      "preferred": "zigzag",
+      "other": "zigzag",
+      "other_rank": 3,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.07258837694957143,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0004825223134683476,
+        "shape_support": 0.0,
+        "segment_excursion": 0.0,
+        "flat_band": 0.0,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.005973366666666674,
+        "nested_support": 0.8787145479471998,
+        "duration_conflict": 0.12067841473640403,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.06367896454571784
+      }
+    },
+    {
+      "case": "sse-2015-04-29",
+      "preferred": "zigzag",
+      "other": "wxy",
+      "other_rank": 4,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.2987422166658775,
+        "same_degree_balance": 0.16467747286077483,
+        "bounded_leg_prominence": 0.37210117145548477,
+        "local_recency": 0.006462569670684815,
+        "shape_support": 0.16354809782421728,
+        "segment_excursion": 0.0,
+        "flat_band": 5.548984154551692e-05,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.054764477777777765,
+        "nested_support": 0.5145020574221999,
+        "duration_conflict": 0.1988273495044722,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.048116516940196086
+      }
+    },
+    {
+      "case": "sse-2015-04-29",
+      "preferred": "zigzag",
+      "other": "wxy",
+      "other_rank": 5,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.255511082993475,
+        "same_degree_balance": 0.18258683055627956,
+        "bounded_leg_prominence": 0.38560683528225065,
+        "local_recency": 0.006462569670684815,
+        "shape_support": 0.17594894371647443,
+        "segment_excursion": 0.22851626144769766,
+        "flat_band": 5.548984154551692e-05,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.038506700000000005,
+        "nested_support": 0.4372678956633332,
+        "duration_conflict": 0.1988273495044722,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.02991375242062494
+      }
+    },
+    {
+      "case": "sse-2015-04-29",
+      "preferred": "zigzag",
+      "other": "zigzag",
+      "other_rank": 6,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.11237139816602526,
+        "same_degree_balance": 0.0,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0008471302410104076,
+        "shape_support": 0.0,
+        "segment_excursion": 0.8295203334867403,
+        "flat_band": 0.0,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.06410669999999999,
+        "nested_support": 0.8787145479471998,
+        "duration_conflict": 0.12067841473640403,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.1113578066956733
+      }
+    },
+    {
+      "case": "sse-2024-02-12",
+      "preferred": "wxy",
+      "other": "contracting_triangle",
+      "other_rank": 2,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.06581439838070602,
+        "same_degree_balance": -0.0027234174860329974,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.15169200485288886,
+        "shape_support": 0.010926375421518114,
+        "segment_excursion": 0.0,
+        "flat_band": -5.548984154551692e-05,
+        "missed_role_extrema": 0.3,
+        "right_edge_buffer": -0.2,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.016888888888888898,
+        "nested_support": 0.5113054394859999,
+        "duration_conflict": -0.07332437325452934,
+        "peer_timing": 0.03564557780156334,
+        "extra_links": 0.0,
+        "cross_frame": -0.0024766292366777617
+      }
+    },
+    {
+      "case": "sse-2024-02-12",
+      "preferred": "wxy",
+      "other": "zigzag",
+      "other_rank": 3,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": -0.006599883766549741,
+        "same_degree_balance": -0.0027234174860329974,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0,
+        "shape_support": -0.03708209557541131,
+        "segment_excursion": 0.0,
+        "flat_band": -5.548984154551692e-05,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": 0.038044444444444436,
+        "nested_support": 0.5113054394859999,
+        "duration_conflict": -0.07332437325452934,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": 0.04772981796693496
+      }
+    },
+    {
+      "case": "sse-2024-02-12",
+      "preferred": "wxy",
+      "other": "flat",
+      "other_rank": 4,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.09200847607385709,
+        "same_degree_balance": -0.0027234174860329974,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": 0.0,
+        "shape_support": -0.03708209557541131,
+        "segment_excursion": 0.0,
+        "flat_band": 0.11900566325544538,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": 0.0,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.0208888888888889,
+        "nested_support": 0.5113054394859999,
+        "duration_conflict": -0.07332437325452934,
+        "peer_timing": 0.0,
+        "extra_links": 0.0,
+        "cross_frame": -0.008318824743716334
+      }
+    },
+    {
+      "case": "sse-2024-02-12",
+      "preferred": "wxy",
+      "other": "contracting_triangle",
+      "other_rank": 5,
+      "diff": {
+        "origin_extreme": 0.2630342893444275,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.19954237891041993,
+        "price_time_fit": 0.020749573260236964,
+        "same_degree_balance": -0.0027234174860329974,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.15169200485288886,
+        "shape_support": -0.008282855224689634,
+        "segment_excursion": 0.0,
+        "flat_band": -5.548984154551692e-05,
+        "missed_role_extrema": 0.0,
+        "right_edge_buffer": -0.2,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.03762222222222224,
+        "nested_support": 0.5113054394859999,
+        "duration_conflict": 0.03768761050298097,
+        "peer_timing": 0.0042813083538973,
+        "extra_links": 0.0,
+        "cross_frame": -0.03663852165793093
+      }
+    },
+    {
+      "case": "sse-2024-02-12",
+      "preferred": "wxy",
+      "other": "contracting_triangle",
+      "other_rank": 6,
+      "diff": {
+        "origin_extreme": 0.0,
+        "preceding_swing": 0.0,
+        "first_leg_strength": 0.0,
+        "price_time_fit": 0.14573178331256376,
+        "same_degree_balance": -0.0027234174860329974,
+        "bounded_leg_prominence": 0.0,
+        "local_recency": -0.15169200485288886,
+        "shape_support": 0.024280525811727766,
+        "segment_excursion": 0.0,
+        "flat_band": -5.548984154551692e-05,
+        "missed_role_extrema": 0.31204745028696435,
+        "right_edge_buffer": -0.2,
+        "soft_ceiling": 0.0,
+        "risk_decay": 0.0,
+        "child_structure": -0.013155555555555545,
+        "nested_support": 0.5113054394859999,
+        "duration_conflict": -0.07332437325452934,
+        "peer_timing": 0.1277748646318813,
+        "extra_links": 0.0,
+        "cross_frame": -0.0012448354579597046
+      }
+    }
+  ],
+  "weights": {
+    "origin_extreme": 0.00426396562803254,
+    "preceding_swing": 0.04717584282395686,
+    "first_leg_strength": 0.014930918428538359,
+    "price_time_fit": 0.0011766098318532143,
+    "same_degree_balance": 0.017102807459556717,
+    "bounded_leg_prominence": 0.04244723877279767,
+    "local_recency": -0.06303680437489989,
+    "shape_support": 0.0564186373228959,
+    "segment_excursion": 0.17505873822278262,
+    "flat_band": 0.016134904295497837,
+    "missed_role_extrema": 0.02860014249611207,
+    "right_edge_buffer": -0.026691337719147952,
+    "soft_ceiling": 0.0,
+    "risk_decay": 0.0,
+    "child_structure": 0.013067354533641457,
+    "nested_support": 0.48052099059469583,
+    "duration_conflict": 0.07321150597623928,
+    "peer_timing": 0.004261892770697417,
+    "extra_links": 0.0,
+    "cross_frame": 0.028314063066813954
+  }
+}

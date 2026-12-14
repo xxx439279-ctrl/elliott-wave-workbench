@@ -71,6 +71,10 @@ class Bridge:
             except Exception:
                 log.debug("Window no longer available",exc_info=True)
 
+    def casebook(self):
+        from casebook import build
+        return build(self._store)
+
     def catalog(self):
         return self._store.catalog()
 
@@ -149,12 +153,19 @@ def html(view):
 def main():
     parser=argparse.ArgumentParser()
     modes=parser.add_mutually_exclusive_group()
+    modes.add_argument("--equity-check",type=Path)
     modes.add_argument("--self-test",type=Path)
     modes.add_argument("--ui-self-test",type=Path)
     parser.add_argument("--data",type=Path, default=Path(os.environ.get("LOCALAPPDATA",Path.cwd()))/"ElliottWaveResearch")
     args=parser.parse_args()
     args.data.mkdir(parents=True,exist_ok=True)
     logging.basicConfig(filename=args.data/"desktop.log",level=logging.INFO,encoding="utf-8")
+    if args.equity_check:
+        store=MarketStore(ROOT/"assets",args.data)
+        store.sync("equity","603259.SH")
+        result,_=Research(store).analyze(dict(source="equity",symbol="603259.SH",period="month"))
+        args.equity_check.write_text(json.dumps(result,ensure_ascii=False,allow_nan=False),encoding="utf-8")
+        return
     if report:=args.self_test or args.ui_self_test:
         with TemporaryDirectory(dir=args.data,prefix="verification-") as directory:
             store=MarketStore(ROOT/"assets",Path(directory))
@@ -170,7 +181,7 @@ def main():
     store=MarketStore(ROOT/"assets",args.data)
     research=Research(store)
     bridge=Bridge(store,research)
-    bridge._window=webview.create_window("黄金波浪研究台 · 0.11.0",html=html(ROOT/"ui"),js_api=bridge,
+    bridge._window=webview.create_window("黄金波浪研究台 · 0.12.0",html=html(ROOT/"ui"),js_api=bridge,
                                         width=1510,height=960,min_size=(1030,690),background_color="#101824")
     bridge._window.events.closed+=bridge._close
     webview.start(gui="edgechromium" if sys.platform=="win32" else None,http_server=False)

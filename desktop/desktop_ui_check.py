@@ -87,9 +87,15 @@ def verify_window(store, research, page, bridge_type):
             wait("state.fittedId && candle.data().length > 8", "首次离线拟合")
             assert not webview.http.global_server
             assert js("location.protocol==='about:' && !performance.getEntriesByType('resource').some(r=>r.name.startsWith('http'))")
+            js("$('source').value='equity';$('source').dispatchEvent(new Event('change'))")
+            wait("state.symbol==='603259.SH' && $('empty').textContent.includes('同步')","个股数据入口")
             js("document.querySelector('#navTabs [data-value=cases]').click()")
+            js("document.querySelector('.decisions').click()")
+            wait("document.querySelectorAll('.caseHistory details').length>=10","历史决策库")
+            js("$('modalOk').click()")
             case("sse-2024-02-12")
             ready("000001.SH","2024-02-12")
+            assert js("document.querySelectorAll('.forest > details').length>=3")
             assert js("state.view.last_bar.ohlc[1]===2976.268 && $('ohlc').textContent.includes('2,976.27') && !!document.querySelector('#metadata .hot')")
             assert js("document.querySelector('#chart canvas').width>0 && $('overlay').width>0 && candle.data().at(-1).high===2976.268")
             baseline=js("state.view.pit_sha256")
@@ -168,7 +174,7 @@ def verify_window(store, research, page, bridge_type):
                 assert not output["ghost"] and max(output["days"])=="2015-06-12"
             assert not blocked.is_set()
             result.update({"no_local_http_server":True,"no_network_sources_called":True,"quarter_high":2976.268,
-                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,11],"pairwise_order":True,"nested_expansion":True,
+                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,11],"pairwise_order":True,"nested_expansion":True,"forests":True,"casebook":True,
                            "pit_playback":True,"reference_import":True,"chart_condition":True,"csv_mapping":True,"cross_source_alert":True,
                            "trial_and_reset":True,"seal_hashes":True,"ghost_isolation":True})
         except Exception as error:

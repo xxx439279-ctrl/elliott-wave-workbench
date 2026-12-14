@@ -31,6 +31,7 @@ ITEMS = (
     china("000001.SH", "上证指数", "sh000001", "000001.SS", archive=True),
     china("399001.SZ", "深证成指", "sz399001", "399001.SZ", archive=True),
     china("399006.SZ", "创业板指", "sz399006", "399006.SZ", archive=True),
+    Instrument("603259.SH", "药明康德", "内地个股", "Asia/Shanghai", "15:00", {"equity":"sh603259"}),
     china("000300.SH", "沪深 300", "sh000300", "000300.SS"),
     china("000688.SH", "科创 50", "sh000688", "000688.SS"),
     china("000905.SH", "中证 500", "sh000905", "000905.SS", archive=True),
@@ -48,6 +49,7 @@ ITEMS = (
 )
 SYMBOLS = {item.symbol: item for item in ITEMS}
 SOURCES = {
+    "equity": {"label":"A 股日线 · 新浪", "group":"内地", "live":True},
     "archive": {"label": "冻结归档", "group": "离线"},
     "tdx": {"label": "通达信", "group": "内地", "import": "day", "live": True},
     "ak": {"label": "AkShare", "group": "内地历史", "live": True},

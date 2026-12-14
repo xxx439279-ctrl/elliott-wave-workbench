@@ -40,7 +40,7 @@ def smoke(store,research):
                for event in invalid["hard_veto_events"] if event["boundary"]["scope"]=="author_scenario")
     deep,_=research.analyze(spec("szse-2014-08-16"))
     assert deep["symbol"]!=sse["symbol"] and deep["pit_sha256"]!=sse["pit_sha256"]
-    assert deep["engine"][1]["geometry"]=="tilted_converging_research"
+    assert deep["engine"][0]["geometry"]=="tilted_converging_research"
     c,_=research.analyze(spec("sse-2015-07-15"))
     assert c["engine"][0]["confirmed_points"][2]["date"]=="2015-06-12"
     assert any(point["provisional"] and round(point["price"])==5178 for point in c["reference"])

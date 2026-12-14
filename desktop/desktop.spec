@@ -1,9 +1,10 @@
 from pathlib import Path
 import json
-from PyInstaller.utils.hooks import collect_data_files, collect_submodules
+from PyInstaller.utils.hooks import collect_data_files, collect_submodules, collect_dynamic_libs
 
 base=Path(SPECPATH)
 datas=[(str(base/"assets"),"assets"),(str(base/"ui"),"ui")]
+datas+=collect_data_files("py_mini_racer")+collect_dynamic_libs("py_mini_racer")
 datas+=collect_data_files("akshare")+collect_data_files("webview")+collect_data_files("tzdata")
 hidden=collect_submodules("akshare")+collect_submodules("baostock")+collect_submodules("pytdx")
 hidden+=["webview.platforms.edgechromium","webview.platforms.winforms","yfinance"]

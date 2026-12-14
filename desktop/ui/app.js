@@ -77,6 +77,7 @@ function renderDirectory() {
   const items=state.catalog.instruments.filter(item=>state.source in item.codes);
   $('symbols').replaceChildren(...items.map(item=>option(item.symbol,item.label)));
   if(state.nav==='cases') {
+    target.append(button('作者决策库 · 事后复盘',showDecisions,'nav-row decisions'));
     for(const group of new Set(state.catalog.cases.map(item=>item.group))) {
       target.append(node('div',group,'group'));
       for(const item of state.catalog.cases.filter(item=>item.group===group)) {
@@ -223,6 +224,56 @@ function renderCandidates() {
     wrap.append(check,entry); items.append(wrap);
   }
 }
+async function showDecisions(){
+  const records=await api().casebook();
+  const list=node('section','','caseHistory');
+  const names={rounded:'整数映射',anchors:'端点',direction:'仅方向',parent:'父浪起点与方向',boundary:'仅边界',proxy:'代理',tentative:'暂定'};
+  const call=c=>c?`${c.families.join('/')||'未定型'} ${c.wave} ${c.direction==='up'?'↑':'↓'}`:'未给主浪';
+  for(const r of records){
+    const o=r.observation,b=node('details');
+    b.append(node('summary',`${r.published}  ${r.author} · ${r.symbol} · ${names[r.scope]}`));
+    const lines=[`主选 ${call(o.main)} · 可见行情截至 ${o.last}`,...(o.alternatives||[]).map(a=>'备选 '+call(a)),
+      ...(o.anchors||[]).map(p=>`${p.label||''} ${p.date} · ${fmt(p.price)}`),
+      ...(o.tentative_anchors||[]).map(p=>`暂定 ${p.date} · ${fmt(p.price)}`),
+      o.note,o.anchor_note,o.no_alternative,o.no_level,
+      o.invalidation?`作者条件 ${o.invalidation.operator} ${o.invalidation.price} · 首次触发 ${r.outcome.breach||'归档内未见'}`:'',
+      r.previous_id?'同作者上条 '+r.previous_id:'',
+      r.outcome.end?`事后 63 日 · ${r.outcome.end} · ${plus(r.outcome.change*100)}%`:'',...o.sources];
+    for(const line of lines.filter(Boolean))b.append(node('p',line));
+    list.append(b);
+  }
+  modal('作者决策库 · 仅供事后复盘',[list],()=>{});
+}
+function drawForest(row){
+  const section=node('section','','waveTree forest');
+  const frames={day:'日',week:'周',month:'月'};
+  const patterns={impulse:'推动',flat:'平台',zigzag:'锯齿',triangle:'收敛三角'};
+  const signals={third_expansion:'三浪速度扩张',fifth_divergence:'五浪速度衰减',alternation:'二四回撤差异',b_retracement:'B 回撤贴合',c_drive:'C 相对速度',contraction:'振幅收缩'};
+  function branch(a,title=''){
+    const item=node('details');
+    item.append(node('summary',`${title}${frames[a.frame]}线 · ${patterns[a.pattern]} · ${fmt(a.quality)}`));
+    for(const p of a.points)item.append(node('div',`${p.date} ${p.kind==='high'?'高':'低'} ${fmt(p.price)}`));
+    for(const c of a.children)item.append(branch(c.best,`第 ${c.leg} 段 · `));
+    return item;
+  }
+  section.append(node('strong',`独立数浪 · 跨周期 ${fmt(row.score_terms.cross_frame)} / 2`));
+  for(const [f,s] of Object.entries(state.view.frames)){
+    const group=node('details');
+    group.append(node('summary',`${frames[f]}线 · ${s.count} 个结构 · ${s.linked} 个有子段`));
+    for(const a of s.recent)group.append(branch(a,'近期完成 · '));
+    section.append(group);
+  }
+  if(!row.forest.links.length)section.append(node('div','暂无同端点、同角色的低级别方案'));
+  for(const link of row.forest.links){
+    const group=node('details');
+    group.append(node('summary',`${link.leg} 浪 · ${link.count} 种匹配，最多展示 3 种`));
+    for(const a of link.alternatives)group.append(branch(a));
+    section.append(group);
+  }
+  section.append(node('div','行为特征 · 仅观察，未计入得分'));
+  for(const [k,v] of Object.entries(row.forest.signals))section.append(node('div',signals[k]+' '+plus(v)));
+  $('targets').append(section);
+}
 function renderChoice(row) {
   const rival=state.view.engine[row.rank===1?1:0];
   const box=node('section','','waveTree choice');
@@ -239,7 +290,8 @@ function renderChoice(row) {
     const diff=Object.entries(row.score_terms).map(([k,v])=>[k,v-rival.score_terms[k]]);
     const signed=diff.sort((a,b)=>b[1]-a[1]);
     box.append(node('div',`对比 #${rival.rank} ${rival.family_label} ${rival.wave} · ${margin} 分`));
-    if(Math.abs(gap)<1)box.append(node('strong','分差不足 1 分 · 保留两案'));
+    if(gap===0)box.append(node('strong','同分并列 · 序号不代表优先级'));
+    else if(Math.abs(gap)<1)box.append(node('strong','分差不足 1 分 · 保留两案'));
     for(const [k,v] of [signed[0],signed.at(-1)])if(Math.abs(v)>=.005)
       box.append(node('div',`${v>0?'优势':'劣势'} · ${state.view.terms[k]||k} ${plus(v)}`));
   }
@@ -271,6 +323,7 @@ function renderSelected() {
   if(!row){draw();return;}
   renderChoice(row);
   renderTree(row);
+  drawForest(row);
   for(const target of row.projection.targets) {
     const box=node('div','','target-row');
     box.append(node('span',target.label),node('b',target.state||`${fmt(target.low)}–${fmt(target.high)}`),
@@ -522,7 +575,16 @@ for(const id of ['period','scale','navTabs','dockTabs'])$(id).addEventListener('
 });
 $('source').onchange=()=>{
   state.date=state.date||state.view?.as_of.slice(0,10)||'';
-  state.source=$('source').value;clearView();renderDirectory();fit();
+  state.source=$('source').value;
+  if(state.source==='equity'){
+    state.date='';state.period='month';active('period',state.period);$('asof').value='';
+    state.nav='universe';active('navTabs',state.nav);
+    useSymbol(state.catalog.instruments.find(x=>x.codes.equity).symbol);return;
+  }
+  if(state.source==='archive'&&!state.catalog.instruments.find(x=>x.symbol===state.symbol)?.codes.archive){
+    useSymbol(state.catalog.instruments.find(x=>x.codes.archive).symbol);return;
+  }
+  clearView();renderDirectory();fit();
 };
 $('symbol').onchange=()=>{
   const value=$('symbol').value.trim().toUpperCase();

@@ -1,4 +1,6 @@
-# 黄金波浪研究台 0.11.0
+# 黄金波浪研究台 0.12.0
+
+[药明康德首轮验证与算法说明](docs/0.12.0-equity.md) · [Windows 与离线交互报告](https://github.com/xxx439279-ctrl/elliott-wave-workbench/releases/tag/v0.12.0)
 
 [多方案取舍与消融验证](docs/0.11.0-selection.md) · [Windows 研究预览版](https://github.com/xxx439279-ctrl/elliott-wave-workbench/releases/tag/v0.11.0)
 

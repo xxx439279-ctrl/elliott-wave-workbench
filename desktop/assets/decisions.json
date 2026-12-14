@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sse-yhx-2024-12-28",
+    "symbol": "000001.SH",
+    "published": "2024-12-28",
+    "period": "month",
+    "author": "喻红星",
+    "sources": ["https://finance.sina.com.cn/stock/roll/2024-12-28/doc-inecaqxx3892795.shtml"],
+    "main": {"families":["impulse"], "wave":"3", "direction":"up", "context_start":"2019-01-04"},
+    "anchors": [
+      {"date":"2019-01-04","kind":"low","price":2440},
+      {"date":"2021-02-18","kind":"high","price":3731},
+      {"date":"2024-02-05","kind":"low","price":2635}
+    ],
+    "note":"原文以年份与整数点位描述，日期由归档日线定位。周期为研究映射，不能按分币精度打分。",
+    "scope":"rounded"
+  }
+]
