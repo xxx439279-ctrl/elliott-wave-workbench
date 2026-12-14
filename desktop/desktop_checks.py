@@ -31,7 +31,7 @@ def smoke(store,research):
     replay,_=research.analyze(spec("sse-2024-02-12",ghost=True))
     assert replay["ghost"] and replay["pit_sha256"]==sse["pit_sha256"] and replay["engine"]==sse["engine"]
     b=next(row for row in june["engine"] if row["wave"]=="B" and row["confirmed_points"][0]["date"]=="2007-10-16")
-    assert b["score"]==39.4914051 and b["rank"]==12 and b["without_band_rank"]==7
+    assert b["score"]==69.5227467 and b["rank"]==12 and b["without_band_rank"]==1
     assert not june["conditions"] and round(b["score_terms"]["risk_decay"],2)==-18.12
     duplicate={"symbol":"000001.SH","family":b["family"],"origin":"2007-10-16","wave":"B",
                "price":5100,"known_at":"2015-06-08T00:00:00+08:00","basis":"extreme","operator":">","source":"desktop_manual"}
@@ -40,9 +40,9 @@ def smoke(store,research):
                for event in invalid["hard_veto_events"] if event["boundary"]["scope"]=="author_scenario")
     deep,_=research.analyze(spec("szse-2014-08-16"))
     assert deep["symbol"]!=sse["symbol"] and deep["pit_sha256"]!=sse["pit_sha256"]
-    assert deep["engine"][3]["geometry"]=="tilted_converging_research"
+    assert deep["engine"][0]["geometry"]=="tilted_converging_research"
     c,_=research.analyze(spec("sse-2015-07-15"))
-    assert c["engine"][5]["confirmed_points"][2]["date"]=="2015-06-12"
+    assert c["engine"][1]["confirmed_points"][2]["date"]=="2015-06-12"
     assert any(point["provisional"] and round(point["price"])==5178 for point in c["reference"])
     imported=tdx_file(struct.pack("<IIIIIfII",20240208,288000,296500,287900,294000,42000,300,0))
     assert next(iter(imported.values()))==(2880.,2965.,2879.,2940.,300.)

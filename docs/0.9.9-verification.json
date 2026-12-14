@@ -1,0 +1,186 @@
+{
+  "ranking_sha256": "8b4a2702a162e65fbbba3eda2a44733a017665366e34faa48767f50f13c12dd7",
+  "development": {
+    "sse-2015-01-05": {
+      "perturbations": 30,
+      "worst": 3,
+      "old_published": 1,
+      "old_score": 5,
+      "unified": 3,
+      "exact_dates": null
+    },
+    "sse-2015-04-29": {
+      "perturbations": 30,
+      "worst": 3,
+      "old_published": 3,
+      "old_score": 16,
+      "unified": 3,
+      "exact_dates": null
+    },
+    "sse-2024-02-12": {
+      "perturbations": 30,
+      "worst": 2,
+      "old_published": 2,
+      "old_score": 8,
+      "unified": 2,
+      "exact_dates": 2
+    },
+    "szse-2014-08-16": {
+      "perturbations": 30,
+      "worst": 3,
+      "old_published": 4,
+      "old_score": 3,
+      "unified": 1,
+      "exact_dates": 1
+    },
+    "sse-2015-07-15": {
+      "perturbations": 30,
+      "worst": 2,
+      "old_published": 6,
+      "old_score": 31,
+      "unified": 2,
+      "exact_dates": 2
+    }
+  },
+  "direction": {
+    "hits": {
+      "unified": 8,
+      "old": 7,
+      "classic": 6
+    },
+    "cases": [
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2020-06-30",
+        "predictions": {
+          "unified": "up",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "up",
+        "end": "2020-09-25"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2021-06-30",
+        "predictions": {
+          "unified": "up",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "down",
+        "end": "2021-09-29"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2022-06-30",
+        "predictions": {
+          "unified": "down",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "down",
+        "end": "2022-09-28"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2023-06-30",
+        "predictions": {
+          "unified": "down",
+          "old": "down",
+          "classic": null
+        },
+        "actual": "down",
+        "end": "2023-09-27"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2024-06-30",
+        "predictions": {
+          "unified": "down",
+          "old": "down",
+          "classic": "down"
+        },
+        "actual": "up",
+        "end": "2024-09-27"
+      },
+      {
+        "symbol": "399006.SZ",
+        "cutoff": "2025-06-30",
+        "predictions": {
+          "unified": "down",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "up",
+        "end": "2025-09-25"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2020-06-30",
+        "predictions": {
+          "unified": "up",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "up",
+        "end": "2020-09-25"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2021-06-30",
+        "predictions": {
+          "unified": "up",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "up",
+        "end": "2021-09-29"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2022-06-30",
+        "predictions": {
+          "unified": "up",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "down",
+        "end": "2022-09-28"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2023-06-30",
+        "predictions": {
+          "unified": "down",
+          "old": "down",
+          "classic": "down"
+        },
+        "actual": "down",
+        "end": "2023-09-27"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2024-06-30",
+        "predictions": {
+          "unified": "up",
+          "old": "down",
+          "classic": "down"
+        },
+        "actual": "up",
+        "end": "2024-09-27"
+      },
+      {
+        "symbol": "000905.SH",
+        "cutoff": "2025-06-30",
+        "predictions": {
+          "unified": "up",
+          "old": "up",
+          "classic": "up"
+        },
+        "actual": "up",
+        "end": "2025-09-25"
+      }
+    ]
+  }
+}

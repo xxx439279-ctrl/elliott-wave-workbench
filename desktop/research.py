@@ -5,10 +5,9 @@ from dataclasses import replace
 from datetime import date, timedelta
 from hashlib import sha256
 from itertools import combinations
-from math import isfinite, log
+from math import isfinite
 from pathlib import Path
 from importlib import import_module
-from statistics import median
 from tempfile import NamedTemporaryFile
 import json
 import os
@@ -20,11 +19,11 @@ from market import checked, csv_bytes, last_trading_bound
 from elliott_wave.engine import pit_forecast
 from elliott_wave.engine.features import leg_amplitude
 from elliott_wave.engine.geometry import _project_price
-from elliott_wave.engine.pit_boundaries import rank_with_ceiling, watch_price
+from elliott_wave.engine.pit_boundaries import watch_price
 from elliott_wave.engine.pit_forecast import describe_point, observe_revised
 from elliott_wave.engine.pit_market import aggregate, cutoff_time, freeze_sessions, input_digest, period_number
 from elliott_wave.engine.pit_policy import AuthorVeto, retracement_level
-from elliott_wave.engine.pit_ranking import protected_order
+from ranking import VERSION, ranked, unified_pool
 from elliott_wave.engine.pit_upgrade import read_policy
 
 
@@ -34,7 +33,9 @@ FAMILIES = {"impulse":"推动浪", "flat":"平台", "zigzag":"锯齿", "wxy":"�
             "ending_diagonal":"终结斜纹"}
 TERMS = {"price_time_fit":"价时比例拟合", "same_degree_balance":"同级比例均衡", "same_role_component_balance":"组合的同级平衡",
          "bounded_leg_prominence":"幅度饱和", "local_recency":"近端活跃度", "right_edge_buffer":"右侧确认缓冲",
-         "soft_ceiling":"收盘确认罚分", "risk_decay":"连续预警扣分", "scenario_repeat_penalty":"同阶段重复展示罚分"}
+         "soft_ceiling":"收盘确认罚分", "risk_decay":"连续预警扣分", "origin_extreme":"起点极值覆盖",
+         "preceding_swing":"前序反向摆动", "first_leg_strength":"首段强度", "shape_support":"形态支持",
+         "segment_excursion":"段内越界", "flat_band":"平台比例扣分", "missed_role_extrema":"遗漏极值扣分"}
 AUDIT_LABELS={"risk":{"CLEAR":"正常","PREWARNING":"预警","CONFIRMED":"收盘触发"},
               "route":{"ordinary":"常规枚举","tilted_triangle":"倾斜三角形补充枚举",
                        "noncontiguous_terminal_abc":"非邻接 ABC 补充枚举"}}
@@ -84,9 +85,9 @@ def trace_engine(bars, observed, actions, top, policy, symbol, as_of, vetoes):
     return result, recorded["layers"], recorded["candidates"]
 
 
-def score_rank_map(candidates, top):
+def score_rank_map(candidates):
     counterfactual = [{**row,"score":round(row["score"]-row["score_terms"].get("risk_decay",0),7)} for row in candidates]
-    without = rank_with_ceiling(counterfactual, top, protected_order)
+    without = ranked(counterfactual)
     return {candidate_id(row):row["rank"] for row in without}
 
 
@@ -142,7 +143,7 @@ def projection(row, observed, bars, scale, interval):
             "confirm":confirm,"origin":last, "arithmetic_or_log":scale}
 
 
-def relabel(row, bars, risk_ranks, raw_ranks, observed, period, scale):
+def relabel(row, bars, risk_ranks, observed, period, scale):
     start_dates=[bar.first_session.isoformat() for bar in bars]
     points=[]
     for point in row["confirmed_points"]:
@@ -153,10 +154,8 @@ def relabel(row, bars, risk_ranks, raw_ranks, observed, period, scale):
     key=candidate_id(row)
     no_band=risk_ranks.get(key)
     pairwise={**row["score_terms"]}
-    if penalty:=row.get("scenario_repeat_penalty"):
-        pairwise["scenario_repeat_penalty"]=-penalty
     route=row.get("recovery_route") or "ordinary"
-    return {**row, "key":key,"confirmed_points":points,"before_dedup_rank":raw_ranks.get(key),
+    return {**row, "key":key,"confirmed_points":points,
             "without_band_rank":no_band,"band_rank_delta":row["rank"]-no_band if no_band else None,
             "route":route,"family_label":FAMILIES.get(row["family"],row["family"]),"pairwise_terms":pairwise,
             "risk_deduction":-sum(row["score_terms"].get(key,0) for key in ("risk_decay","soft_ceiling")),
@@ -210,26 +209,21 @@ class Research:
         if not 1<=top<=25:
             raise ValueError("候选数量须为 1–25。")
         result,layers,pool=trace_engine(bars,observed,actions,top,policy,symbol,known,vetoes)
-        if "amplitude_knee" in trial and saturation != .30:
-            for row in pool:
-                p=row["confirmed_points"]
-                amplitude=median(abs(log(b["price"]/a["price"])) for a,b in zip(p,p[1:]))
-                change=12*min(1,amplitude/saturation)-row["score_terms"]["bounded_leg_prominence"]
-                row["score"]=round(row["score"]+change,7)
-                row["score_terms"]={**row["score_terms"],"bounded_leg_prominence":12*min(1,amplitude/saturation)}
-            result["engine"]=rank_with_ceiling(pool,top,protected_order)
-        no_band=score_rank_map(pool,max(top,len(pool)))
-        ranks={}
-        for rank,row in enumerate(sorted(pool,key=lambda r:(-r["score"],r["family"],r["wave"],r["direction"],r["detector"])),1):
-            ranks.setdefault(candidate_id(row),rank)
-        result["engine"]=[relabel(row,bars,no_band,ranks,observed,period,scale) for row in result["engine"]]
-        tracking=None
-        if track_key:=request.get("track_key"):
-            track=next((r for r in result["engine"] if r["key"]==track_key),None)
-            if not track:
-                track=next((r for r in rank_with_ceiling(pool,len(pool),protected_order) if candidate_id(r)==track_key),None)
+        scored = unified_pool(bars, pool, saturation, scale)
+        active = [row for row in scored if row["status"] == "ACTIVE"]
+        ordered = ranked(active)
+        no_band = score_rank_map(active)
+        result["ranking_version"] = VERSION
+        result["engine"] = [relabel(row, bars, no_band, observed, period, scale) for row in ordered[:top]]
+        diagnostics = ranked(row for row in scored if row["status"] == "SOFT_INVALIDATED")
+        for row in diagnostics:
+            row["diagnostic_order"] = row.pop("rank")
+        result["soft_invalidation_events"] = diagnostics[:8]
+        tracking = None
+        if track_key := request.get("track_key"):
+            track = next((row for row in ordered if candidate_id(row) == track_key), None)
             if track:
-                tracking={"rank":track["rank"],"score":track["score"],"without":no_band.get(track_key)}
+                tracking = {"rank": track["rank"], "score": track["score"], "without": no_band.get(track_key)}
         mark={}
         for name,pivots,_ in layers:
             for point in pivots:

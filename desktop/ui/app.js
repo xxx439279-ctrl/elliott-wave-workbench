@@ -376,7 +376,7 @@ function plotOptions() {return {animation:false,textStyle:{color:'#bac9da',fontS
 function renderPair() {
   const rows=state.paired.map(key=>state.view?.engine.find(row=>row.key===key)).filter(Boolean);
   pairPlot.clear();
-  $('pairText').textContent=rows.length===2?`#${rows[0].rank} − #${rows[1].rank} · 模型分差 ${plus(rows[0].score-rows[1].score)} · 展示分差 ${plus(rows[0].display_score-rows[1].display_score)}`:'在榜单中勾选两个候选查看分差。';
+  $('pairText').textContent=rows.length===2?`#${rows[0].rank} − #${rows[1].rank} · 统一分差 ${plus(rows[0].score-rows[1].score)}`:'在榜单中勾选两个候选查看分差。';
   if(rows.length!==2)return;
   const a=rows[0].pairwise_terms,b=rows[1].pairwise_terms;
   const values=[...new Set([...Object.keys(a),...Object.keys(b)])].map(key=>[state.view.terms[key]||key,(a[key]||0)-(b[key]||0)]);

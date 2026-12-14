@@ -107,7 +107,7 @@ def verify_window(store, research, page, bridge_type):
             assert js("state.view.symbol==='000001.SH' && $('instrumentSymbol').textContent==='000001.SH' && candle.data().at(-1).high===2976.268")
             js("$('timeline').value=1000; $('timeline').dispatchEvent(new Event('input')); document.querySelector('[data-case=\"sse-2015-06-08-replay\"]').click()")
             ready("000001.SH","2015-06-08")
-            assert js("state.view.engine[11].risk_deduction>18.11 && state.view.engine[11].without_band_rank===7")
+            assert js("state.view.engine[11].risk_deduction>18.11 && state.view.engine[11].without_band_rank===1")
             js("document.querySelectorAll('#candidates .candidate')[11].click(); document.querySelectorAll('#candidates input')[11].click(); document.querySelectorAll('#candidates input')[0].click()")
             assert js("selected().rank===12 && $('targets').textContent.includes('18.12') && pairPlot.getOption().series[0].data.length>3")
             assert js("pairPlot.getOption().series[0].data.every((d,i,a)=>!i||Math.abs(a[i-1].value)>=Math.abs(d.value))")
@@ -116,7 +116,7 @@ def verify_window(store, research, page, bridge_type):
             js("$('playButton').click()")
             ready("000001.SH","2015-06-08")
             js("$('playButton').click()")
-            assert js("timelinePlot.getOption().series[1].data.includes(12) && timelinePlot.getOption().series[2].data.includes(7)")
+            assert js("timelinePlot.getOption().series[1].data.includes(12) && timelinePlot.getOption().series[2].data.includes(1)")
             js("$('referenceImport').click()")
             wait("state.manualRef?.[0].label==='QA 参考' && $('reference').checked","参考真值导入")
             js("document.querySelectorAll('#candidates .candidate')[11].click(); $('line').click(); showInvalidation({point:{y:candle.priceToCoordinate(5100)}})")
@@ -162,7 +162,7 @@ def verify_window(store, research, page, bridge_type):
                 assert not output["ghost"] and max(output["days"])=="2015-06-12"
             assert not blocked.is_set()
             result.update({"no_local_http_server":True,"no_network_sources_called":True,"quarter_high":2976.268,
-                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[7,12],"pairwise_order":True,
+                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,12],"pairwise_order":True,
                            "pit_playback":True,"reference_import":True,"chart_condition":True,"csv_mapping":True,"cross_source_alert":True,
                            "trial_and_reset":True,"seal_hashes":True,"ghost_isolation":True})
         except Exception as error:
