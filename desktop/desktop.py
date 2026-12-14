@@ -170,7 +170,7 @@ def main():
     store=MarketStore(ROOT/"assets",args.data)
     research=Research(store)
     bridge=Bridge(store,research)
-    bridge._window=webview.create_window("黄金波浪研究台 · 0.9.9",html=html(ROOT/"ui"),js_api=bridge,
+    bridge._window=webview.create_window("黄金波浪研究台 · 0.10.0",html=html(ROOT/"ui"),js_api=bridge,
                                         width=1510,height=960,min_size=(1030,690),background_color="#101824")
     bridge._window.events.closed+=bridge._close
     webview.start(gui="edgechromium" if sys.platform=="win32" else None,http_server=False)

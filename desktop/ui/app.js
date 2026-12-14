@@ -223,10 +223,31 @@ function renderCandidates() {
     wrap.append(check,entry); items.append(wrap);
   }
 }
+function renderTree(row) {
+  const reason={pending:'等待方向确认',short:'日线不足',outside:'区间越界',limit:'已到深度上限',unresolved:'无合规细分'};
+  const pattern={impulse:'五浪推动',flat:'平台',zigzag:'锯齿'};
+  const tree=node('section','','waveTree');
+  tree.append(node('strong',`内部细分 · ${fmt(row.score_terms.child_structure)} / 2`));
+  function branch(wave, prefix) {
+    const key=prefix+wave.label;
+    const box=node('details');
+    const title=node('summary',`${key} · ${wave.expected} 段${wave.open?' · 进行中':''} · ${Math.round(wave.quality*100)}%`);
+    const span=p=>p?`${p.date}  ${fmt(p.price)}`:'待定';
+    box.append(title,node('div',span(wave.start)),node('div','→ '+span(wave.end)),
+      node('div',pattern[wave.pattern]||reason[wave.state]));
+    box.wave=wave;
+    box.addEventListener('toggle',()=>draw());
+    for(const child of wave.children)box.append(branch(child,key+'.'));
+    return box;
+  }
+  for(const wave of row.subdivisions)tree.append(branch(wave,''));
+  $('targets').append(tree);
+}
 function renderSelected() {
   const row=selected();$('targets').replaceChildren();$('selectedRank').textContent=row?`#${row.rank} · ${row.projection.stage}`:'';
   candle.applyOptions({autoscaleInfoProvider:forecastAutoscale});
   if(!row){draw();return;}
+  renderTree(row);
   for(const target of row.projection.targets) {
     const box=node('div','','target-row');
     box.append(node('span',target.label),node('b',target.state||`${fmt(target.low)}–${fmt(target.high)}`),
@@ -308,6 +329,15 @@ function draw() {
   path(row.confirmed_points,chartColors.blue,[],true);
   const terminal=row.forming_point;
   if(terminal){const p={...terminal,label:row.wave,provisional:true};path([row.confirmed_points.at(-1),p],chartColors.blue,[4,5],false);}
+  for(const el of document.querySelectorAll('.waveTree details[open]')) {
+    if(!el.getClientRects().length || !el.wave.children.length)continue;
+    const children=el.wave.children;
+    path([el.wave.start,...children.map(c=>c.end)],chartColors.green,[3,2],false);
+    for(const child of children.slice(0,-1)){
+      const [a,b]=coord(child.end);
+      if(Number.isFinite(a)&&Number.isFinite(b))text(child.label,[a+3,b+11],chartColors.green);
+    }
+  }
   if(Number.isFinite(cut)&&cut>=0&&cut<width) {
     ctx.fillStyle='#60769012';ctx.fillRect(cut,0,width-cut,h);
     line([cut,0],[cut,h],'#627b9b77',[3,5]);text('PIT',[cut+4,14],chartColors.light);

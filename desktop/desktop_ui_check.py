@@ -131,6 +131,11 @@ def verify_window(store, research, page, bridge_type):
             wait("state.fittedId && state.view.request.source==='csv'","导入后自动拟合")
             case("sse-2015-04-29")
             ready("000001.SH","2015-04-29")
+            js("document.querySelectorAll('#candidates .candidate')[2].click()")
+            js("document.querySelectorAll('.waveTree > details > summary')[1].click()")
+            assert js("document.querySelector('.waveTree details[open] details').textContent.includes('2009-08-04')")
+            js("document.querySelector('.waveTree details[open] details summary').click()")
+            assert js("document.querySelectorAll('.waveTree details[open]').length===2")
             js("document.querySelector('#scale [data-value=log]').click()")
             wait("state.fittedId && state.view.scale==='log'","对数坐标拟合")
             js("$('source').value='csv';$('source').dispatchEvent(new Event('change'))")
@@ -162,7 +167,7 @@ def verify_window(store, research, page, bridge_type):
                 assert not output["ghost"] and max(output["days"])=="2015-06-12"
             assert not blocked.is_set()
             result.update({"no_local_http_server":True,"no_network_sources_called":True,"quarter_high":2976.268,
-                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,12],"pairwise_order":True,
+                           "stale_reply_and_slider_cancelled":True,"source_switch_keeps_pit_and_scale":True,"june8_ranks":[1,12],"pairwise_order":True,"nested_expansion":True,
                            "pit_playback":True,"reference_import":True,"chart_condition":True,"csv_mapping":True,"cross_source_alert":True,
                            "trial_and_reset":True,"seal_hashes":True,"ghost_isolation":True})
         except Exception as error:

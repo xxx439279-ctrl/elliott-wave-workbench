@@ -1,0 +1,202 @@
+{
+  "sha256": "f452a1d3c624da2c89040e250df3de7f9cd884bb50209e72c14e5f79c021526d",
+  "development": {
+    "sse-2015-01-05": {
+      "old_flat": null,
+      "new_flat": null,
+      "expanded": 3,
+      "wave_rank": 3,
+      "wave_worst": 3,
+      "worst": 3,
+      "trials": 30,
+      "nodes_checked": 1588,
+      "children_score": 1.683867,
+      "open_children": [
+        {
+          "date": "2009-08-04",
+          "price": 3478.01,
+          "kind": "high"
+        },
+        {
+          "date": "2013-06-25",
+          "price": 1849.653,
+          "kind": "low"
+        },
+        {
+          "date": "2014-12-31",
+          "price": 3239.357,
+          "kind": "high"
+        }
+      ]
+    },
+    "sse-2015-04-29": {
+      "old_flat": null,
+      "new_flat": null,
+      "expanded": 3,
+      "wave_rank": 3,
+      "wave_worst": 3,
+      "worst": 3,
+      "trials": 30,
+      "nodes_checked": 8562,
+      "children_score": 1.689867,
+      "open_children": [
+        {
+          "date": "2009-08-04",
+          "price": 3478.01,
+          "kind": "high"
+        },
+        {
+          "date": "2013-06-25",
+          "price": 1849.653,
+          "kind": "low"
+        },
+        {
+          "date": "2015-04-28",
+          "price": 4572.391,
+          "kind": "high"
+        }
+      ]
+    },
+    "sse-2024-02-12": {
+      "old_flat": 2,
+      "new_flat": 3,
+      "expanded": 3,
+      "wave_rank": 3,
+      "wave_worst": 3,
+      "worst": 3,
+      "trials": 30,
+      "nodes_checked": 11461,
+      "children_score": 0.9657777777777777,
+      "open_children": []
+    },
+    "szse-2014-08-16": {
+      "old_flat": 1,
+      "new_flat": 2,
+      "expanded": 2,
+      "wave_rank": 2,
+      "wave_worst": 3,
+      "worst": 8,
+      "trials": 30,
+      "nodes_checked": 20134,
+      "children_score": 1.1433333333333333,
+      "open_children": []
+    },
+    "sse-2015-07-15": {
+      "old_flat": 2,
+      "new_flat": 2,
+      "expanded": 2,
+      "wave_rank": 2,
+      "wave_worst": 2,
+      "worst": 2,
+      "trials": 30,
+      "nodes_checked": 12545,
+      "children_score": 1.2328,
+      "open_children": []
+    }
+  },
+  "direction": {
+    "cases": [
+      {
+        "symbol": "399006.SZ",
+        "end": "2020-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": "down",
+        "actual": "up"
+      },
+      {
+        "symbol": "399006.SZ",
+        "end": "2021-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": "down",
+        "actual": "up"
+      },
+      {
+        "symbol": "399006.SZ",
+        "end": "2022-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": null,
+        "actual": "up"
+      },
+      {
+        "symbol": "399006.SZ",
+        "end": "2023-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": "down",
+        "actual": "down"
+      },
+      {
+        "symbol": "399006.SZ",
+        "end": "2024-03-31",
+        "recursive": "up",
+        "old": "up",
+        "classic": "up",
+        "actual": "down"
+      },
+      {
+        "symbol": "399006.SZ",
+        "end": "2025-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": "up",
+        "actual": "up"
+      },
+      {
+        "symbol": "000905.SH",
+        "end": "2020-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": "down",
+        "actual": "up"
+      },
+      {
+        "symbol": "000905.SH",
+        "end": "2021-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": "down",
+        "actual": "up"
+      },
+      {
+        "symbol": "000905.SH",
+        "end": "2022-03-31",
+        "recursive": "down",
+        "old": "down",
+        "classic": "down",
+        "actual": "up"
+      },
+      {
+        "symbol": "000905.SH",
+        "end": "2023-03-31",
+        "recursive": "up",
+        "old": "up",
+        "classic": "up",
+        "actual": "down"
+      },
+      {
+        "symbol": "000905.SH",
+        "end": "2024-03-31",
+        "recursive": "up",
+        "old": "up",
+        "classic": "up",
+        "actual": "down"
+      },
+      {
+        "symbol": "000905.SH",
+        "end": "2025-03-31",
+        "recursive": "up",
+        "old": "up",
+        "classic": "up",
+        "actual": "up"
+      }
+    ],
+    "hits": {
+      "recursive": 2,
+      "old": 2,
+      "classic": 3
+    }
+  }
+}

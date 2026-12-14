@@ -3,3 +3,9 @@
 @media(max-width:1230px){.brand small,.inline.search,.top .inline:first-of-type{font-size:9px}.top{gap:5px}.tools button{padding-inline:5px}.brand{font-size:14px;margin-right:2px}main{grid-template-columns:145px minmax(390px,1fr) 250px}main.left-closed{grid-template-columns:38px minmax(390px,1fr) 250px}}
 #canvasPane{isolation:isolate}#overlay{z-index:3}#hover,#empty{z-index:4}
 #ohlc{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:10px;overflow:hidden;text-overflow:ellipsis}
+
+.waveTree{padding:8px 6px;color:#75dfd2;font-size:12px;line-height:1.7;grid-column:1/-1}
+.waveTree summary{cursor:pointer;color:#d7e2fa;padding:3px 0}
+.waveTree summary:hover,.waveTree details[open]>summary{color:#75dfd2}
+.waveTree details details{border-left:1px solid #385361;padding-left:6px}
+.waveTree details div{color:#a8bbcf;font-variant-numeric:tabular-nums}

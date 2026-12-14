@@ -23,7 +23,8 @@ from elliott_wave.engine.pit_boundaries import watch_price
 from elliott_wave.engine.pit_forecast import describe_point, observe_revised
 from elliott_wave.engine.pit_market import aggregate, cutoff_time, freeze_sessions, input_digest, period_number
 from elliott_wave.engine.pit_policy import AuthorVeto, retracement_level
-from ranking import VERSION, ranked, unified_pool
+from ranking import ranked, unified_pool
+from subdivision import VERSION, recursive_pool
 from elliott_wave.engine.pit_upgrade import read_policy
 
 
@@ -34,7 +35,7 @@ FAMILIES = {"impulse":"推动浪", "flat":"平台", "zigzag":"锯齿", "wxy":"�
 TERMS = {"price_time_fit":"价时比例拟合", "same_degree_balance":"同级比例均衡", "same_role_component_balance":"组合的同级平衡",
          "bounded_leg_prominence":"幅度饱和", "local_recency":"近端活跃度", "right_edge_buffer":"右侧确认缓冲",
          "soft_ceiling":"收盘确认罚分", "risk_decay":"连续预警扣分", "origin_extreme":"起点极值覆盖",
-         "preceding_swing":"前序反向摆动", "first_leg_strength":"首段强度", "shape_support":"形态支持",
+         "preceding_swing":"前序反向摆动", "first_leg_strength":"首段强度", "shape_support":"形态支持", "child_structure":"子浪完整性",
          "segment_excursion":"段内越界", "flat_band":"平台比例扣分", "missed_role_extrema":"遗漏极值扣分"}
 AUDIT_LABELS={"risk":{"CLEAR":"正常","PREWARNING":"预警","CONFIRMED":"收盘触发"},
               "route":{"ordinary":"常规枚举","tilted_triangle":"倾斜三角形补充枚举",
@@ -209,7 +210,7 @@ class Research:
         if not 1<=top<=25:
             raise ValueError("候选数量须为 1–25。")
         result,layers,pool=trace_engine(bars,observed,actions,top,policy,symbol,known,vetoes)
-        scored = unified_pool(bars, pool, saturation, scale)
+        scored = recursive_pool(unified_pool(bars, pool, saturation, scale), observed, scale)
         active = [row for row in scored if row["status"] == "ACTIVE"]
         ordered = ranked(active)
         no_band = score_rank_map(active)

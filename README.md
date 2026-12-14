@@ -1,4 +1,6 @@
-# 黄金波浪研究台 0.9.9
+# 黄金波浪研究台 0.10.0
+
+[递归子浪、评分和独立复验](docs/0.10.0-recursion.md) · [Windows x64](https://github.com/xxx439279-ctrl/elliott-wave-workbench/releases/tag/v0.10.0)
 
 [桌面版统一评分、对照研究与验证结果](docs/0.9.9-ranking.md)
 
